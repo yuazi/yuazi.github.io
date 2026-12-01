@@ -33,6 +33,9 @@ The material overlaps with the [[/notes/lectures/mlp/index|MPL course]] on trans
 - [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|(y-06) Pretraining and Scaling]]  
    Next-token versus masked-token objectives and why decoders won, concept lattices from BERT, multi-token prediction, training compute with 6ND, AdamW versus Muon, learning-rate schedules and annealing, mixed precision down to FP8, loss spikes and QK-norm, data, tensor, pipeline and expert parallelism, mid-training and context extension with RoPE, power-law scaling, Chinchilla's 20 tokens per parameter and training longer for cheap serving, emergence as a metric effect, long-horizon execution, in-context learning, and evaluating base models.
 
+- [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|(y-07) Post-Training I: The Aligned Assistant]]  
+   Base model versus assistant, chat templates, SFT with loss on the answer only, instruction data and Tülu 3, LoRA and counting its parameters, catastrophic forgetting, task vectors and the chat vector, RLHF as in InstructGPT (reward model, Bradley-Terry loss, PPO with a KL leash, reward hacking and sycophancy), DPO and why it matches RLHF, SimPO, KTO and ORPO, Constitutional AI, safety training and evolutionary soups, red teaming, GCG, PAIR and many-shot jailbreaks, constitutional classifiers, emergent misalignment, and evaluating assistants with BLEU, Elo win rates, LLM judges and two safety error rates.
+
 ## Assessment Map
 
 | Component       | Weight / Gate          | Notes                                                                                                         |
