@@ -11,7 +11,7 @@ tags:
 date: 2026-11-24
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/05-from-attention-to-modern-llms|Previous: (y-05) From Attention to Modern LLMs]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/05-from-attention-to-modern-llms|Previous: (y-05) From Attention to Modern LLMs]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Next: (y-07) Post-Training I: The Aligned Assistant]]
 
 ## Mental Model First
 
@@ -770,4 +770,4 @@ The next lecture is post-training I: instruction tuning (SFT), LoRA and model me
 
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/05-from-attention-to-modern-llms|Previous: (y-05) From Attention to Modern LLMs]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/05-from-attention-to-modern-llms|Previous: (y-05) From Attention to Modern LLMs]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Next: (y-07) Post-Training I: The Aligned Assistant]]
