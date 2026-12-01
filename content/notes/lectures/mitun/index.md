@@ -45,6 +45,11 @@ date: 2026-10-20
 - [[/notes/lectures/mitun/ue-uebungsklausur-fotonix|(y-ÜK) Übungsklausur: Fallbeispiel Fotonix]]  
    Musterlösungen zu allen fünf ÜK-Aufgaben am Fall Fotonix: die sechs Quellen unternehmerischer Gelegenheit, die Effectuation-Schritte 1 bis 9, Value Proposition Canvas, vier verbesserte Bausteine des Business Model Canvas und seine Schwächen, Ambidextrie mit zwei Führungsmaßnahmen, Venture Capital gegen Business Angel sowie Rollen, Netzeffekte und Boundary Resources eines Passbild-Ökosystems.
 
+## Klausurvorbereitung
+
+- [[/notes/lectures/mitun/klausurvorbereitung|(y-KV) Klausurvorbereitung: Altklausur WS 2025/26]]  
+   Das Gedächtnisprotokoll der Klausur vom 10.02.2026 (Fallstudie osapiens) Aufgabe für Aufgabe den Kapiteln zugeordnet, mit Antwortbausteinen aus der Vorlesung: Gelegenheit, Softwareökosystem, die fünf Formen der Koopkurrenz, Value Proposition Canvas, Stähler, Preisfindung, Investoren nach Managementleistung und Kapitaleinsatz, Rule of 40, Skalierung, DORA-Metriken und Boundary Resources.
+
 ## Prüfungsübersicht
 
 | Bestandteil        | Gewicht       | Hinweise                                                                                                |
