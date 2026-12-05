@@ -26,7 +26,7 @@ date: 2026-10-20
    Geschäftsmodell nach Wirtz und Stähler, Abgrenzung zu Strategie (Schallmo) und Prozessen, die neun Bausteine des Business Model Canvas, der Canvas im Effectuation-Prozess, seine Bewertung und Google 2012, die vier generischen Geschäftsmodelle für IT-Produkte mit ihren Wertschöpfungsketten, Everything-as-a-Service und die Einordnung von KI-Anbietern.
 
 - [[/notes/lectures/mitun/03b-devops|(y-03b) DevOps zur Umsetzung software-intensiver Geschäftsmodelle]]  
-   Workshop der OMM Solutions GmbH: ein Bauspiel mit Dev- und Ops-Abteilung in zwei Runden, DevOps als organisatorischer Wandel, die Reichweite von agiler Entwicklung, CI, Continuous Delivery und Deployment, Ziele, Prinzipien und die Eisberg-Metapher, die drei Dimensionen des Kundenwerts und die Toolkette von Jira über GitLab bis Kubernetes (Folien 2025/26).
+   Workshop der OMM Solutions GmbH: ein Bauspiel mit Dev- und Ops-Abteilung in zwei Runden, DevOps als organisatorischer Wandel, die Reichweite von agiler Entwicklung, CI, Continuous Delivery und Deployment, Ziele, Prinzipien und die Eisberg-Metapher, die drei Dimensionen des Kundenwerts, die vier DORA-Metriken, Tests, Container und Infrastructure as Code, die Toolkette von Jira über GitLab bis Kubernetes und KI im Software-Engineering (DORA Report 2025, verschobene Engpässe, OMMs KI-Pipeline mit menschlichen Gates).
 
 - [[/notes/lectures/mitun/04-team-und-fuehrung|(y-04) Team und Führung]]  
    Das Timmons-Modell, Erfolgsfaktoren und Gründungsteams, Manager-Rollen nach Scheer, Gründerpersönlichkeit und Gründungsmotive (DSM 2026), Team-Building, IT-Fachkräftemangel und Hiring-Probleme (Bitkom 2026), KI im Produktentstehungsprozess und die Diskussion um Junior-Stellen, Führungsstile nach Tannenbaum und Schmidt, Intrapreneurship, Ambidextrous und transformationale Führung, selbstorganisierte Teams, Vergütung, ESOP und VSOP mit Vesting und Leaver-Regeln, OKR und Vision.
@@ -38,7 +38,7 @@ date: 2026-10-20
    Wachstum, Skalierbarkeit und Skalierung, Determinanten skalierbarer Geschäftsmodelle, die Dimensionen Produkt, Prozess und Organisation, Microservices und Prime Video, Boundary Resources und Entwicklerportale, DORA-Metriken, DevOps Evolution Model, Golden Paths und Spotify Technology, Brooks's und Conway's Law, Spotify-Modell, LeSS, SAFe, gestufter Support und die DevOps-Toolchain.
 
 - [[/notes/lectures/mitun/07-vermarktung|(y-07) Vermarktung]]  
-   Die vier Ebenen der Marketingkonzeption mit Ansoff-Matrix und Segmentierung, Software als Konsum-, Vertrauens- oder Investitionsgut, der erweiterte Marketing-Mix, Feature Fatigue und Pareto-Fokussierung, virales Marketing, Preisfindung per Triangulation und Cost-plus für Cloud-Produkte, Vertriebstrichter und B2B-SaaS-Vertrieb, Freemium und Free Trial (Folien 2025/26).
+   Die vier Ebenen der Marketingkonzeption mit Ansoff-Matrix (KI-Beispiele), Segmentierung und dem Strategieprofil von Microsoft 365 Copilot, Software als Konsum-, Vertrauens- oder Investitionsgut, der erweiterte Marketing-Mix, Feature Fatigue und Pareto-Fokussierung, virales Marketing, Preisfindung per Triangulation und Cost-plus für Cloud-Produkte, Vertriebswege bis zu Cloud-Marktplätzen, Vertriebstrichter und B2B-SaaS-Vertrieb, Freemium und Free Trial für einen KI-Service und Product-Led Growth.
 
 ## Übungsnotizen
 
