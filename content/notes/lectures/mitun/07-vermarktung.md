@@ -21,7 +21,7 @@ date: 2026-10-31
 - Software-intensive Produkte sind je nach Geschäftsmodell Konsum-, Vertrauens- oder Investitionsgüter. Klassisches Marketing passt vor allem zum Lizenzgeschäft, Projekt- und Systemservicegeschäft brauchen Dienstleistungs- und Industriegütermarketing.
 - Der Marketing-Mix erweitert sich für Dienstleistungen um Process Management, Personnel und Physical Evidence. Beim Produkt zählt Fokussierung, weil zu viele Features den Kundenwert senken.
 - Kommunikation setzt bei Software stark auf Online- und virales Marketing. Der Preis folgt der Produktstrategie und wird aus Wert, Wettbewerb und Kosten trianguliert, bei Cloud-Produkten mit einer Cost-plus-Rechnung bis zum Mindestpreis.
-- Freemium und Free Trial machen den Wert der Software erlebbar (Physical Evidence), mit unterschiedlichen Konversionsraten und Zielmärkten.
+- Freemium und Free Trial machen den Wert der Software erlebbar (Physical Evidence), Freemium mit großer Reichweite und dem Risiko der Kannibalisierung, Free Trial mit höherer Konversion und begrenzter Reichweite.
 
 ## 1. Inhalt und Lernziele
 
@@ -37,36 +37,45 @@ Das Kapitel behandelt die Ebenen der strategischen Marketingkonzeption für IT-U
 
 ## 2. Ebenen der strategischen Marketingkonzeption
 
-![[pictures/mitun/07/Lecture07_Pg006_Ebenen_Der_Strategischen_Marketingkonzeption.png]]
+![[pictures/mitun/07/Lecture07_Pg007_Ebenen_Der_Strategischen_Marketingkonzeption.png]]
 
 <p class="image-caption">Vier Ebenen der strategischen Marketingkonzeption (nach Becker 1998).</p>
 
-| Ebene              | Festlegung                                             | Basisoption                                                         |
-| :----------------- | :----------------------------------------------------- | :------------------------------------------------------------------ |
-| Marktfeld          | Produkt-Markt-Kombination                              | gegenwärtige oder neue Produkte in gegenwärtigen oder neuen Märkten |
-| Marktstimulierung  | Art und Weise der Marktbeeinflussung                   | Preiswettbewerb oder Qualitätswettbewerb                            |
-| Marktparzellierung | Art bzw. Grad der Differenzierung der Marktbearbeitung | Massenmarkt oder Segmentierung                                      |
-| Marktareal         | Markt- bzw. Absatzraum                                 | regionale, nationale oder internationale Absatzpolitik              |
+| Ebene              | Festlegung                                             | Optionen                                                                               |
+| :----------------- | :----------------------------------------------------- | :------------------------------------------------------------------------------------- |
+| Marktfeld          | Produkt-Markt-Kombination                              | Marktdurchdringung, Marktentwicklung, Produktentwicklung, Diversifikation              |
+| Marktstimulierung  | Art und Weise der Marktbeeinflussung                   | Präferenzstrategie (Qualitätswettbewerb) oder Preis-Mengen-Strategie (Preiswettbewerb) |
+| Marktparzellierung | Art bzw. Grad der Differenzierung der Marktbearbeitung | Massenmarktstrategie oder Segmentierungsstrategie                                      |
+| Marktareal         | Markt- bzw. Absatzraum                                 | lokal, regional, überregional, national, multinational, international, Weltmarkt       |
+
+Die vier Ebenen bauen aufeinander auf. Wählt man für ein Produkt auf jeder Ebene eine Option, ergibt sich sein Strategieprofil.
 
 ### Marktfeld: Ansoff-Matrix
 
-![[pictures/mitun/07/Lecture07_Pg007_Marktfeld_Ansoff_Matrix.png]]
+![[pictures/mitun/07/Lecture07_Pg008_Marktfeld_Ansoff_Matrix.png]]
 
-<p class="image-caption">Produkt-Markt-Matrix nach Ansoff mit Beispielen (nach Meffert u. a. 2019).</p>
+<p class="image-caption">Produkt-Markt-Matrix nach Ansoff mit Beispielen aus dem KI-Umfeld (nach Meffert u. a. 2019).</p>
 
-Die Ansoff-Matrix kombiniert gegenwärtige und neue Produkte mit gegenwärtigen und neuen Märkten. Marktdurchdringung verkauft bestehende Produkte stärker im bestehenden Markt. Marktentwicklung bringt bestehende Produkte in neue Märkte, auf der Folie Facebook für Senioren und für neue Ländermärkte. Produktentwicklung bietet neue Produkte im bestehenden Markt an, etwa Office 365 als Cloud-Version von Office. Diversifikation kombiniert neue Produkte mit neuen Märkten, wie Apple mit der Watch.
+Die Ansoff-Matrix kombiniert gegenwärtige und neue Produkte mit gegenwärtigen und neuen Märkten. Die Folie gibt für jedes Feld ein Beispiel aus dem KI-Umfeld:
+
+| Strategie          | Idee                                                   | Beispiel                                                           |
+| :----------------- | :----------------------------------------------------- | :----------------------------------------------------------------- |
+| Marktdurchdringung | bestehendes Produkt, bestehender Markt: mehr verkaufen | DeepSeek gewährt 2026 befristet 75 % Rabatt auf sein Modell V4-Pro |
+| Marktentwicklung   | bestehendes Produkt, neuer Markt                       | ChatGPT Edu bringt 2024 das bestehende Produkt an Hochschulen      |
+| Produktentwicklung | neues Produkt, bestehender Markt                       | Microsoft 365 Copilot (2023) für bestehende Microsoft-365-Kunden   |
+| Diversifikation    | neues Produkt, neuer Markt                             | OpenAI kauft 2025 den Hardware-Entwickler io                       |
 
 ### Marktstimulierung
 
-![[pictures/mitun/07/Lecture07_Pg008_Marktstimulierung.png]]
+![[pictures/mitun/07/Lecture07_Pg009_Marktstimulierung.png]]
 
 <p class="image-caption">Marktstimulierungsstrategien (nach Becker 2006).</p>
 
-Der Markt teilt sich in einen oberen, mittleren und unteren Markt mit entsprechenden Preis- und Qualitätslagen, auf der Folie mit Apple, LG und Huawei als Beispielen. Im oberen und mittleren Markt kaufen Markenkäufer, für sie passt die Präferenzstrategie. Im unteren Markt kaufen Preiskäufer, für sie passt die Preis-Mengen-Strategie.
+Der Markt teilt sich in einen oberen, mittleren und unteren Markt mit entsprechenden Preis- und Qualitätslagen, auf der Folie mit Apple im oberen, Samsung und Motorola im mittleren und Xiaomi im unteren Markt. Im oberen und mittleren Markt kaufen Markenkäufer, für sie passt die Präferenzstrategie. Im unteren Markt kaufen Preiskäufer, für sie passt die Preis-Mengen-Strategie.
 
 ### Marktparzellierung
 
-![[pictures/mitun/07/Lecture07_Pg009_Marktparzellierung.png]]
+![[pictures/mitun/07/Lecture07_Pg010_Marktparzellierung.png]]
 
 <p class="image-caption">Vollabdeckung oder Segmentierung (Homburg und Krohmer 2009).</p>
 
@@ -82,7 +91,7 @@ Grundsätzlich entscheidet ein Unternehmen zwischen Vollabdeckung und Segmentier
 
 ### Marktareal
 
-![[pictures/mitun/07/Lecture07_Pg010_Marktareal.png]]
+![[pictures/mitun/07/Lecture07_Pg011_Marktareal.png]]
 
 <p class="image-caption">Marktarealstrategien (Kreutzer 2008).</p>
 
@@ -90,7 +99,7 @@ Domestic Marketing bearbeitet den kompletten Inlandsmarkt (national) oder Teile 
 
 ### Verschiedenartigkeit software-intensiver Produkte
 
-![[pictures/mitun/07/Lecture07_Pg011_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
+![[pictures/mitun/07/Lecture07_Pg012_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
 
 <p class="image-caption">Konsum-, Vertrauens- und Investitionsgüter.</p>
 
@@ -101,21 +110,32 @@ Domestic Marketing bearbeitet den kompletten Inlandsmarkt (national) oder Teile 
 | Entwicklung und Marketing/Vertrieb klar getrennt                 | Marketing und Vertrieb schwer trennbar                        | Entwicklung, Vertrieb und Marketing schwer trennbar  |
 | oft spontane Entscheidung oder Gewohnheit                        | persönlicher Kontakt und Einschätzung entscheiden             |                                                      |
 
-![[pictures/mitun/07/Lecture07_Pg012_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
+![[pictures/mitun/07/Lecture07_Pg013_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
 
 <p class="image-caption">Marketingarten je Geschäftsmodell (Herzwurm und Pietsch 2009).</p>
 
 Herkömmliches Marketing lässt sich nicht immer übertragen. Nach Herzwurm und Pietsch (2009) passt klassisches Marketing vor allem zum Lizenzgeschäft. Das Geschäft mit Lizenz plus Service braucht alle drei Marketingarten, das Projektgeschäft vor allem Industriegütermarketing, das Systemservicegeschäft vor allem Dienstleistungsmarketing (zu den Geschäftsmodellen siehe [[/notes/lectures/mitun/03-geschaeftsmodell|Kapitel 3]]).
 
+### Quick Check: Strategieprofil von Microsoft 365 Copilot
+
+![[pictures/mitun/07/Lecture07_Pg014_Quick_Check_Strategieprofil.png]]
+
+<p class="image-caption">Welches Strategieprofil nach Becker hat Microsoft 365 Copilot?</p>
+
+Microsoft 365 Copilot ist ein KI-Assistent in Word, Excel, Outlook und anderen Programmen. Er ist seit 1. November 2023 für Unternehmenskunden allgemein verfügbar und kostet 30 $ je Nutzer und Monat zusätzlich zur Lizenz. Die Folie fragt nach seiner Wahl auf allen vier Ebenen.
+
+> [!tip]- Lösungsskizze (eigene Überlegung, nicht von der Folie)
+> Marktfeld: Produktentwicklung, ein neues Produkt für bestehende Microsoft-365-Kunden (so ordnet es auch die Ansoff-Folie ein). Marktstimulierung: Präferenzstrategie, ein Aufpreis von 30 $ statt Preiswettbewerb. Marktparzellierung: Segmentierung, zunächst nur Unternehmenskunden. Marktareal: Weltmarkt, da Microsoft 365 global vertrieben wird.
+
 ## 3. Marketing-Mix für software-intensive Produkte
 
-![[pictures/mitun/07/Lecture07_Pg014_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg016_Marketing_Mix_F_R_Software_Intensive.png]]
 
 <p class="image-caption">Keynotes von Apple (2023) und Mercedes-Benz (2021).</p>
 
 Die Vermarktung software-intensiver Produkte ist mehr als eine aufwendige Keynote wie Apples iPhone-15-Präsentation 2023 oder die Vorstellung des MBUX Hyperscreen von Mercedes-Benz 2021.
 
-![[pictures/mitun/07/Lecture07_Pg015_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg017_Marketing_Mix_F_R_Software_Intensive.png]]
 
 <p class="image-caption">Die 4P für software-intensive Produkte.</p>
 
@@ -126,7 +146,7 @@ Die Vermarktung software-intensiver Produkte ist mehr als eine aufwendige Keynot
 | Promotion | klassische Werbemedien, Webseiten, Testversionen, Demos, Referenzen, Multiplikatoren (Experten, Influencer, Blogger) |
 | Place     | AppStore oder Marketplace, Datenträger, Downloads, OTA-Updates, Direktvertrieb, OEM, Systemhaus, Partner             |
 
-![[pictures/mitun/07/Lecture07_Pg016_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg018_Marketing_Mix_F_R_Software_Intensive.png]]
 
 <p class="image-caption">Erweiterung des Marketing-Mix für Dienstleistungen (Herzwurm und Pietsch 2009).</p>
 
@@ -136,7 +156,7 @@ Für Dienstleistungen kommen drei P dazu: Process Management, Personnel und Phys
 
 ### Die Wirkung zu vieler Features
 
-![[pictures/mitun/07/Lecture07_Pg018_Die_Wirkung_Zu_Vieler_Features.png]]
+![[pictures/mitun/07/Lecture07_Pg021_Die_Wirkung_Zu_Vieler_Features.png]]
 
 <p class="image-caption">Kundenreaktion in Abhängigkeit von der Zahl der Features (Rust u. a. 2006).</p>
 
@@ -144,7 +164,7 @@ Rust u. a. (2006) zeigen drei Kurven über der Zahl der Features. Der Erstkauf i
 
 ### Pareto-Diagramm für die Produktfokussierung
 
-![[pictures/mitun/07/Lecture07_Pg019_Pareto_Diagramm_F_R_Die_Produktfokussierung.png]]
+![[pictures/mitun/07/Lecture07_Pg022_Pareto_Diagramm_F_R_Die_Produktfokussierung.png]]
 
 <p class="image-caption">ABC-Einteilung der Produktfunktionen (Herzwurm und Pietsch 2009).</p>
 
@@ -152,18 +172,18 @@ Sortiert man die Produktfunktionen nach ihrem Anforderungsgewicht und kumuliert 
 
 ### Ausschöpfen von Leistungspotenzialen
 
-![[pictures/mitun/07/Lecture07_Pg020_Aussch_Pfen_Von_Leistungspotenzialen.png]]
+![[pictures/mitun/07/Lecture07_Pg023_Aussch_Pfen_Von_Leistungspotenzialen.png]]
 
 <p class="image-caption">Maßnahmen zum Erhalt und Ausbau von Leistungspotenzialen (Tomczak u. a. 2007).</p>
 
-| Maßnahme        | Ansatz                                      | Beispiel bei Software                                                              |
-| :-------------- | :------------------------------------------ | :--------------------------------------------------------------------------------- |
-| Variation       | Verpackung                                  | GUI, Werbung                                                                       |
-| Revitalisierung | Relaunch                                    | strategische Produktkonzepte, Marketingkampagnen (iPhone 2007 bis 2020)            |
-| Differenzierung | Produktkonfiguration, ergänzende Leistungen | Low-End- und High-End-Varianten (Windows Home und Enterprise), Consulting, Support |
-| Upselling       | zusätzliche und höherwertige Produkte       | Modulerweiterungen (Apple Watch), Produkt- und Support-Upgrades (AppleCare)        |
-| Bundling        | Leistungspakete                             | Upgrade-Pakete, Samples (Humble Bundle)                                            |
-| Multiplikation  | Plattform                                   | App Stores, Marketplaces, APIs                                                     |
+| Maßnahme        | Ansatz                                      | Beispiel bei Software                                                                                                                     |
+| :-------------- | :------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------- |
+| Variation       | Verpackung                                  | GUI, Werbung                                                                                                                              |
+| Revitalisierung | Relaunch                                    | strategische Produktkonzepte, Marketingkampagnen (iPhone 2007 bis 2020)                                                                   |
+| Differenzierung | Produktkonfiguration, ergänzende Leistungen | Low-End- und High-End-Varianten (Windows Home und Enterprise), Consulting, Support                                                        |
+| Upselling       | zusätzliche und höherwertige Produkte       | Modulerweiterungen (AppleCare, Apple Watch), Produkt- und Support-Upgrades (gestaffelte Editionen von Salesforce Lightning, 25 bis 300 €) |
+| Bundling        | Leistungspakete                             | Upgrade-Pakete, Samples (SAP Leonardo)                                                                                                    |
+| Multiplikation  | Plattform                                   | App Stores, Marketplaces, APIs (Apple App Store, Google Play)                                                                             |
 
 Variation und Revitalisierung erhalten bestehende Leistungspotenziale, Differenzierung, Upselling, Bundling und Multiplikation bauen sie aus.
 
@@ -171,7 +191,7 @@ Variation und Revitalisierung erhalten bestehende Leistungspotenziale, Differenz
 
 ### Kommunikationspolitische Instrumente
 
-![[pictures/mitun/07/Lecture07_Pg022_Kommunikationspolitische_Instrumente.png]]
+![[pictures/mitun/07/Lecture07_Pg025_Kommunikationspolitische_Instrumente.png]]
 
 <p class="image-caption">Kommunikationspolitische Instrumente (Schmalen und Pechtl 2019).</p>
 
@@ -179,7 +199,7 @@ Die Instrumente sind Mediawerbung (Printmedien, Fernsehen, Hörfunk, Kino, Auße
 
 ### Online- und virales Marketing
 
-![[pictures/mitun/07/Lecture07_Pg023_Online_Und_Virales_Marketing.png]]
+![[pictures/mitun/07/Lecture07_Pg026_Online_Und_Virales_Marketing.png]]
 
 <p class="image-caption">Online-Marketing, virales Marketing und Guerilla-Marketing (Kuckertz 2015).</p>
 
@@ -189,7 +209,7 @@ Beim klassischen Online-Marketing zahlt das Unternehmen pro Werbekontakt. Beim v
 
 ### Produktstrategie bestimmt Preisstrategie
 
-![[pictures/mitun/07/Lecture07_Pg025_Produktstrategie_Bestimmt_Preisstrategie.png]]
+![[pictures/mitun/07/Lecture07_Pg029_Produktstrategie_Bestimmt_Preisstrategie.png]]
 
 <p class="image-caption">Von der Produkt- und Marketingstrategie zur Preisstrategie (nach Homburg u. a. 2012a).</p>
 
@@ -197,7 +217,7 @@ Die Produkt- und Marketingstrategie legt fest, ob ein Unternehmen strategisch in
 
 ### Preisfindung durch Triangulation
 
-![[pictures/mitun/07/Lecture07_Pg026_Preisfindung_Durch_Triangulation.png]]
+![[pictures/mitun/07/Lecture07_Pg030_Preisfindung_Durch_Triangulation.png]]
 
 <p class="image-caption">Wert-, wettbewerbs- und kostenbasierte Preisfindung (nach Buchberger 2018, Homburg u. a. 2012).</p>
 
@@ -211,7 +231,7 @@ Im Listenpreis müssen eingebaute Mengen- und Staffelrabatte, im Vertrieb verhan
 
 ### Kostenstruktur von Cloud-Produkten
 
-![[pictures/mitun/07/Lecture07_Pg027_Kostenstruktur_Von_Cloud_Produkten.png]]
+![[pictures/mitun/07/Lecture07_Pg031_Kostenstruktur_Von_Cloud_Produkten.png]]
 
 <p class="image-caption">Cost-plus-Ansatz für Cloud-basierte Softwareprodukte mit vereinfachtem Beispiel.</p>
 
@@ -233,15 +253,24 @@ Wie viel zusätzliche Marge über dem Mindestpreis bleibt, hängt vom tatsächli
 
 ### Vertriebswege
 
-![[pictures/mitun/07/Lecture07_Pg029_Vertriebswege.png]]
+![[pictures/mitun/07/Lecture07_Pg033_Vertriebswege.png]]
 
-<p class="image-caption">Direkter und indirekter Vertrieb (Schmalen und Pechtl 2009).</p>
+<p class="image-caption">Typische Vertriebswege je Produkt und Geschäftsmodell.</p>
 
-Im direkten Vertrieb verkauft der Hersteller selbst, über Geschäftsführung, Außendienst, Vertriebsinnendienst, Niederlassungen, Fabrikverkauf, Messen oder das Internet. Im indirekten Vertrieb laufen Verkäufe über Absatzhelfer (Handelsvertreter, Kommissionäre, Makler), werksgebundenen Vertrieb (Vertragshändler, Franchisenehmer) oder Absatzmittler (Groß- und Einzelhandel). Welche Vertriebspartner passen, bestimmen Produkt und Geschäftsmodell.
+Welcher Vertriebsweg passt, hängt von Produkt und Geschäftsmodell ab. Die Folie zeigt typische Muster:
+
+| Produkt / Geschäftsmodell               | Vertriebsweg                                          | Beispiel                                                                                                                            |
+| :-------------------------------------- | :---------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
+| Self-Service-SaaS, Apps                 | direkt über das Internet und indirekt über App Stores | Miro, Apple und Google App Store                                                                                                    |
+| Standardsoftware für Unternehmen        | indirekt über Absatzmittler (Systemhäuser)            | Microsoft SharePoint über Bechtle oder Cancom                                                                                       |
+| ERP und komplexe, individuelle Lösungen | direkt plus Implementierungspartner                   | SAP mit Accenture                                                                                                                   |
+| Cloud- und KI-Dienste                   | Cloud-Marktplätze                                     | Anthropic erzielte 2025 laut Börsenprospekt (S-1) 47 % des Umsatzes über die Marktplätze von AWS, Google und Microsoft (2023: 11 %) |
+
+Direkt verkauft der Hersteller selbst; indirekt laufen Verkäufe über Absatzmittler wie Systemhäuser, App Stores oder Marktplätze (Schmalen und Pechtl 2009).
 
 ### Der Vertriebstrichter
 
-![[pictures/mitun/07/Lecture07_Pg030_Der_Vertriebstrichter.png]]
+![[pictures/mitun/07/Lecture07_Pg034_Der_Vertriebstrichter.png]]
 
 <p class="image-caption">Der Vertriebstrichter (Herzwurm und Pietsch 2009).</p>
 
@@ -249,7 +278,7 @@ Der Vertriebstrichter hat drei Ebenen entlang des Verkaufszyklus. Auf der ersten
 
 ### B2B-Marketing- und Salesprozess für SaaS
 
-![[pictures/mitun/07/Lecture07_Pg031_B2b_Marketing_Und_Salesprozess_F_R.png]]
+![[pictures/mitun/07/Lecture07_Pg035_B2b_Marketing_Und_Salesprozess_F_R.png]]
 
 <p class="image-caption">Phasen und Rollen im B2B-SaaS-Vertrieb (Auth0 2020, Buchberger 2018).</p>
 
@@ -268,29 +297,42 @@ SDR und BDR (Sales bzw. Business Development Representatives) konzentrieren sich
 
 ### Freemium und Free Trial
 
-![[pictures/mitun/07/Lecture07_Pg033_Freemium_Und_Free_Trial.png]]
+![[pictures/mitun/07/Lecture07_Pg037_Freemium_Und_Free_Trial.png]]
 
 <p class="image-caption">Freemium (Miro) und Free Trial (UiPath).</p>
 
-| Freemium                            | Free Trial                           |
-| :---------------------------------- | :----------------------------------- |
-| kostenfreie Nutzung ohne Befristung | kostenfreie Nutzung, befristet       |
-| eingeschränkter Funktionsumfang     | in der Regel voller Funktionsumfang  |
-| Konversionsrate etwa 1 bis 10%      | Konversionsrate über 30%             |
-| gewöhnlich im B2C-Markt             | gewöhnlich im B2B-Markt              |
-| Self-Service                        | teilweise vom Sales-Team unterstützt |
+|          | Freemium                                                                                       | Free Trial                                                                            |
+| :------- | :--------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
+| Prinzip  | kostenlos, unbefristet, eingeschränkter Funktionsumfang                                        | kostenlos, befristet, in der Regel voller Funktionsumfang                             |
+| Typisch  | Self-Service, breite Nutzerbasis (B2C, Product-Led Growth im B2B)                              | B2B, teils mit Unterstützung durch den Vertrieb                                       |
+| Vorteil  | große Reichweite (viral, Netzeffekte), reale Nutzungsdaten für Weiterentwicklung und Upselling | höhere Konversion, volles Produkterlebnis, schneller Lock-in durch eingebrachte Daten |
+| Risiko   | Kannibalisierung (die Gratisversion ist "gut genug"), Gratisnutzer verursachen Kosten          | Registrierung als Einstiegshürde, begrenzte Reichweite                                |
+| Beispiel | Miro                                                                                           | UiPath                                                                                |
 
-Miro bietet etwa einen dauerhaft kostenlosen Plan neben bezahlten Stufen, UiPath eine 60-Tage-Testversion seines Studio.
+Die Gegenüberstellung folgt Pono (2018).
 
-![[pictures/mitun/07/Lecture07_Pg034_Freemium_Und_Free_Trial.png]]
+### Übungsaufgabe: Freemium oder Free Trial für einen KI-Service?
 
-<p class="image-caption">Vor- und Nachteile von Freemium und Free Trial.</p>
+![[pictures/mitun/07/Lecture07_Pg038_Uebungsaufgabe_Freemium_Oder_Free_Trial.png]]
 
-Freemium erreicht früh im Entscheidungsprozess eine große Kundenbasis, kann die Konkurrenz unterbieten und liefert Nutzungsdaten. Dafür müssen zahlende Kunden die Kosten der Gratisnutzer tragen, und der eingeschränkte Funktionsumfang kann die User Experience schmälern. Ein Free Trial kann in der Testphase schnell Lock-in erzeugen, zeigt die volle User Experience und setzt durch die Befristung einen Anreiz, das Produkt wirklich zu nutzen. Die begrenzte Dauer beschränkt aber die Reichweite, und Nutzer müssen meist persönliche Daten angeben. Als Lesetipp nennt die Vorlesung Product-Led Growth.
+<p class="image-caption">Optionale Übungsaufgabe zu einem KI-Assistenten.</p>
+
+Ein Start-up bringt einen KI-Assistenten auf den Markt, der Texte zusammenfasst und Fragen zu Dokumenten beantwortet. Jede Anfrage verursacht Inferenzkosten. In Zweiergruppen (5 Minuten, danach Plenum) ist zu klären: Freemium oder Free Trial, begründet mit Kosten, Zielgruppe und Produkt; wie das kostenlose Angebot konkret aussieht (Limits, Dauer, Funktionsumfang); und was die Lage von klassischer Software wie Miro unterscheidet.
+
+> [!tip]- Lösungsskizze (eigene Überlegung, nicht von der Folie)
+> Der Unterschied zu Miro liegt in den Grenzkosten: Bei klassischer SaaS kostet ein weiterer Gratisnutzer fast nichts, beim KI-Service kostet jede Anfrage Inferenz. Ein unbegrenztes Freemium würde die Gratisnutzer teuer machen, was die Folie als Risiko von Freemium nennt. Naheliegend ist ein Free Trial oder ein Freemium mit harten Limits, etwa einer festen Zahl von Anfragen pro Monat, kleineren Dokumenten oder einem günstigeren Modell in der Gratisstufe.
+
+### Lesetipp: Product-Led Growth
+
+![[pictures/mitun/07/Lecture07_Pg039_Lesetipp_Product_Led_Growth.png]]
+
+<p class="image-caption">Wes Bush (2019): Product-Led Growth.</p>
+
+Bei Product-Led Growth (Bush 2019) verkauft sich das Produkt selbst: Es gewinnt, bindet und erweitert Kunden. Der Einstieg kommt ohne Hürde über Freemium, Free Trial oder eine interaktive Demo. Welches Modell passt, prüft Bush (2022) mit dem MOAT-Raster; die meisten Zusammenfassungen lesen die Buchstaben als Market strategy, Ocean conditions (Wettbewerbslage), Audience und Time-to-value, die Quellen weichen hier leicht ab. Die Folie verknüpft das mit Physical Evidence, Freemium und Free Trial und dem viralen Marketing (Hotmail).
 
 ## 9. Rückblick auf das Modul
 
-![[pictures/mitun/07/Lecture07_Pg038_R_Ckblick_Auf_Das_Modul.png]]
+![[pictures/mitun/07/Lecture07_Pg041_R_Ckblick_Auf_Das_Modul.png]]
 
 <p class="image-caption">Lernziele des Moduls im Rückblick.</p>
 
@@ -305,7 +347,7 @@ Nach dem Modul sollen Studierende Konzepte und Methoden für das Management von 
 - Promotion: Virales Marketing verbreitet Botschaften kostenlos über die Nutzer.
 - Price: Der Preis folgt der Produktstrategie und wird aus Wert, Wettbewerb und Kosten trianguliert. Cost-plus führt von den Erbringungskosten über Provision und Marge zum Mindest- und Listenpreis.
 - Place: Direkter und indirekter Vertrieb, der Vertriebstrichter und ein B2B-SaaS-Prozess vom Lead bis zum Customer Success.
-- Physical Evidence: Freemium (unbefristet, eingeschränkt, B2C, 1 bis 10% Konversion) und Free Trial (befristet, voll, B2B, über 30%).
+- Physical Evidence: Freemium (unbefristet, eingeschränkt, Self-Service, große Reichweite, Kannibalisierungsrisiko) und Free Trial (befristet, voll, B2B, höhere Konversion, begrenzte Reichweite). Bei KI-Diensten machen Inferenzkosten Gratisnutzer teuer.
 
 ## Selbsttest
 
@@ -317,7 +359,7 @@ Nach dem Modul sollen Studierende Konzepte und Methoden für das Management von 
 2. Ordnen Sie Beispiele in die Ansoff-Matrix ein.
 
 > [!success]- Antwort
-> Marktdurchdringung: bestehendes Produkt im bestehenden Markt stärker verkaufen. Marktentwicklung: bestehendes Produkt in neuen Märkten, etwa Facebook-Kurse für Senioren oder neue Länder. Produktentwicklung: neues Produkt im bestehenden Markt, etwa Office 365. Diversifikation: neues Produkt in neuem Markt, etwa die Apple Watch.
+> Marktdurchdringung: bestehendes Produkt im bestehenden Markt stärker verkaufen, etwa DeepSeeks befristeter Rabatt von 75 % auf V4-Pro. Marktentwicklung: bestehendes Produkt in neuen Märkten, etwa ChatGPT Edu für Hochschulen. Produktentwicklung: neues Produkt im bestehenden Markt, etwa Microsoft 365 Copilot für bestehende Kunden. Diversifikation: neues Produkt in neuem Markt, etwa OpenAIs Kauf des Hardware-Entwicklers io.
 
 3. Warum lässt sich herkömmliches Marketing nicht immer auf Software übertragen?
 
@@ -342,7 +384,7 @@ Nach dem Modul sollen Studierende Konzepte und Methoden für das Management von 
 7. Wann eignet sich Freemium, wann ein Free Trial?
 
 > [!success]- Antwort
-> Freemium eignet sich für den B2C-Markt mit Self-Service: Es erreicht viele Nutzer früh und liefert Nutzungsdaten, konvertiert aber nur 1 bis 10%, und zahlende Kunden tragen die Kosten der Gratisnutzer. Ein Free Trial eignet sich für B2B mit Vertriebsunterstützung: voller Funktionsumfang, Dringlichkeit durch die Befristung und über 30% Konversion, aber begrenzte Reichweite.
+> Freemium eignet sich für Self-Service und eine breite Nutzerbasis (B2C, Product-Led Growth im B2B): große Reichweite über virale und Netzeffekte und reale Nutzungsdaten, aber das Risiko, dass die Gratisversion gut genug ist, und Kosten durch Gratisnutzer. Ein Free Trial eignet sich für B2B, teils mit Vertrieb: volles Produkterlebnis, höhere Konversion und schneller Lock-in durch eingebrachte Daten, aber die Registrierung ist eine Hürde und die Reichweite begrenzt.
 
 ---
 
