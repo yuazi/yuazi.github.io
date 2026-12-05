@@ -12,7 +12,7 @@ date: 2026-10-31
 [[/notes/lectures/mitun/index|Zurück zum MITUN-Index]] | [[/notes/lectures/mitun/03-geschaeftsmodell|Zurück: (y-03) Geschäftsmodell]] | [[/notes/lectures/mitun/04-team-und-fuehrung|Weiter: (y-04) Team und Führung]]
 
 > [!note] Foliengrundlage
-> Kapitel 3.3 ist ein Workshop der OMM Solutions GmbH (Stuttgart), gehalten von Andreas Enenkel. Diese Notiz basiert auf dem Foliensatz aus dem Wintersemester 2025/26 (Stand 11/2025). Sobald die Folien für 2026/27 vorliegen, wird sie daran angepasst.
+> Kapitel 3.3 ist ein Workshop der OMM Solutions GmbH (Stuttgart), gehalten von Andreas Enenkel. Diese Notiz basiert auf dem Foliensatz aus dem Wintersemester 2026/27 (Workshop vom 13. November 2026). Die drei Werkzeugfolien zu Code, CI/CD und Infrastruktur in Abschnitt 5 stammen aus dem Foliensatz 2025/26, weil der neue Satz nur noch die Übersicht zeigt.
 
 ## Mentales Modell
 
@@ -73,7 +73,7 @@ Die Ansätze decken unterschiedlich viel der Kette ab. Agile Entwicklung reicht 
 
 ### Ziele
 
-![[pictures/mitun/03b/Lecture03b_Pg014_Vier_Ziele.png]]
+![[pictures/mitun/03b/Lecture03b_Pg018_Vier_Ziele.png]]
 
 <p class="image-caption">Ziele von DevOps.</p>
 
@@ -96,7 +96,7 @@ Die Prinzipien sind Kollaboration und Integration, Automatisierung, Feedback-Sch
 
 ### Was DevOps nicht ist
 
-![[pictures/mitun/03b/Lecture03b_Pg016_Was_Devops_Ist_Und_Nicht_Ist.png]]
+![[pictures/mitun/03b/Lecture03b_Pg020_Was_Devops_Ist_Und_Nicht_Ist.png]]
 
 <p class="image-caption">Abgrenzung von DevOps (Halstenberg u. a. 2020, Kim u. a. 2016).</p>
 
@@ -114,7 +114,7 @@ Nach Halstenberg u. a. (2020) und Kim u. a. (2016) räumt die Folie mit verbreit
 
 <p class="image-caption">Alle drei Dimensionen müssen erfüllt sein, damit für den Kunden zuverlässig Wert entsteht.</p>
 
-Auf das Dreieck von Alt u. a. (2017) bezogen heißt das: Die agile Entwicklung stellt sicher, dass das Ergebnis zu den Kundenanforderungen passt. Continuous Delivery stellt sicher, dass der Kunde die neueste stabile Version zeitnah testen und nutzen kann. Der Betrieb stellt sicher, dass die Software die qualitativen Anforderungen erfüllt und auf der Infrastruktur läuft. Fehlt eine Dimension, entsteht kein verlässlicher Wert.
+Auf das Dreieck von Alt u. a. (2017) bezogen heißt das: Die agile Entwicklung stellt sicher, dass das Ergebnis zu den Kundenanforderungen passt. Continuous Delivery stellt sicher, dass der Kunde die neueste stabile Version zeitnah testen und nutzen kann. Der Betrieb stellt sicher, dass die Software die qualitativen Anforderungen erfüllt und auf der Infrastruktur läuft.
 
 ## 4. Hands-on Teil 2
 
@@ -128,7 +128,7 @@ Vor dem zweiten Durchlauf diskutieren die Teams zehn Minuten die Prinzipien und 
 
 ### Die vier DORA-Metriken
 
-![[pictures/mitun/03b/Lecture03b_Pg023_Dora_Metriken.png]]
+![[pictures/mitun/03b/Lecture03b_Pg027_Dora_Metriken.png]]
 
 <p class="image-caption">Die vier DORA-Metriken, übertragen auf das Campus-Bauspiel.</p>
 
@@ -207,7 +207,7 @@ Für release, deploy und operate kombiniert OMM mehrere Werkzeuge:
 
 ### Tests, Container und Infrastructure as Code
 
-![[pictures/mitun/03b/Lecture03b_Pg029_Tests_Container_Iac.png]]
+![[pictures/mitun/03b/Lecture03b_Pg032_Tests_Container_Iac.png]]
 
 <p class="image-caption">Was die Pipeline verlässlich macht.</p>
 
@@ -223,10 +223,9 @@ Für release, deploy und operate kombiniert OMM mehrere Werkzeuge:
 
 <p class="image-caption">Kernbefunde des DORA Reports 2025 und des State of DevOps Reports 2026.</p>
 
-Der DORA Report 2025 (State of AI-assisted Software Development) fasst KI als Verstärker: Sie macht gute Teams besser und macht Schwächen sichtbarer.
+Der DORA Report 2025 (State of AI-assisted Software Development) beschreibt KI als Verstärker, der gute Teams besser und Schwächen sichtbarer macht.
 
 - Rund 90 % der Befragten nutzen KI in der Softwareentwicklung.
-- KI verstärkt die vorhandenen Stärken und Schwächen einer Organisation.
 - Mehr Code in kürzerer Zeit belastet Review, Test und Betrieb.
 - Nutzen entsteht nur mit einer Plattform, kleinen Batches und klaren Prozessen.
 
@@ -239,13 +238,13 @@ Der State of DevOps Report 2026 von Perforce kommt zu einem ähnlichen Schluss: 
 
 <p class="image-caption">KI vervielfacht den Output in der Mitte des Prozesses.</p>
 
-KI kann Engpässe verschieben. Sie vervielfacht den Output bei der Implementierung, während die Kapazität für Test und Review gleich bleibt. Zwei Folgen: Die Spezifikation muss deutlich präziser sein, denn eine vage Spezifikation erzeugt falschen Code, nur schneller. Und ohne automatisierte Tests wird die Qualitätssicherung zum nachgelagerten Engpass. Der DevOps-Bezug: den ganzen Fluss verbessern, nicht nur einen Schritt.
+KI kann Engpässe verschieben. Sie vervielfacht den Output bei der Implementierung, während die Kapazität für Test und Review gleich bleibt. Zwei Folgen: Die Spezifikation muss deutlich präziser sein, denn eine vage Spezifikation erzeugt falschen Code, nur schneller. Und ohne automatisierte Tests wird die Qualitätssicherung zum nachgelagerten Engpass. Aus DevOps-Sicht muss deshalb der ganze Fluss schneller werden, nicht nur ein Schritt.
 
 ![[pictures/mitun/03b/Lecture03b_Pg036_Ki_Entlang_Des_Entwicklungszyklus.png]]
 
 <p class="image-caption">KI-Hebel in jeder Phase des Entwicklungszyklus bei OMM.</p>
 
-Jede Phase hat ihren KI-Hebel: Konzepte und frühe Prototypen in der Ideenphase, Konsistenz, Priorisierung und ein erster Implementierungsentwurf in der Planung, Codegenerierung und Datenabruf im Sprint, automatisierte Tests und Verifikation im Review, Bugs und TODOs aus Nutzerfeedback im Betrieb. Best Practices werden als Artefakt abgelegt, damit der KI-Agent sie in jeder Phase nutzen kann. Den größten Effekt hat das Zusammenspiel der Phasen, nicht die Beschleunigung einer einzelnen.
+Jede Phase hat ihren KI-Hebel: Konzepte und frühe Prototypen in der Ideenphase, Konsistenz, Priorisierung und ein erster Implementierungsentwurf in der Planung, Codegenerierung und Datenabruf im Sprint, automatisierte Tests und Verifikation im Review, Bugs und TODOs aus Nutzerfeedback im Betrieb. Best Practices werden als Artefakt abgelegt, damit der KI-Agent sie in jeder Phase nutzen kann. Den größten Effekt hat das Zusammenspiel der Phasen.
 
 ![[pictures/mitun/03b/Lecture03b_Pg037_Ki_Pipeline_Bei_Omm.png]]
 

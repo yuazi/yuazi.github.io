@@ -13,7 +13,7 @@ date: 2026-10-31
 [[/notes/lectures/mitun/index|Zurück zum MITUN-Index]] | [[/notes/lectures/mitun/06-skalierung|Zurück: (y-06) Skalierung]]
 
 > [!note] Foliengrundlage
-> Diese Notiz basiert auf dem Foliensatz aus dem Wintersemester 2025/26. Sobald die Folien für 2026/27 vorliegen, wird sie daran angepasst.
+> Diese Notiz basiert auf dem Foliensatz aus dem Wintersemester 2026/27.
 
 ## Mentales Modell
 
@@ -291,7 +291,7 @@ Der Vertriebstrichter hat drei Ebenen entlang des Verkaufszyklus. Auf der ersten
 | Roll-out              | Kunde        | Customer Success Manager | Customizing und Implementierung |
 | Customer Success      | Kunde        | Customer Success Manager | Upselling und Kundenbindung     |
 
-SDR und BDR (Sales bzw. Business Development Representatives) konzentrieren sich darauf, Interessenten und Kunden zu finden.
+SDR und BDR (Sales bzw. Business Development Representatives) suchen Interessenten und neue Kunden.
 
 ## 8. Physical Evidence
 
