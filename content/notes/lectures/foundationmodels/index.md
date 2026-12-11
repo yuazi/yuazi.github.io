@@ -36,6 +36,9 @@ The material overlaps with the [[/notes/lectures/mlp/index|MPL course]] on trans
 - [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|(y-07) Post-Training I: The Aligned Assistant]]  
    Base model versus assistant, chat templates, SFT with loss on the answer only, instruction data and Tülu 3, LoRA and counting its parameters, catastrophic forgetting, task vectors and the chat vector, RLHF as in InstructGPT (reward model, Bradley-Terry loss, PPO with a KL leash, reward hacking and sycophancy), DPO and why it matches RLHF, SimPO, KTO and ORPO, Constitutional AI, safety training and evolutionary soups, red teaming, GCG, PAIR and many-shot jailbreaks, constitutional classifiers, emergent misalignment, and evaluating assistants with BLEU, Elo win rates, LLM judges and two safety error rates.
 
+- [[/notes/lectures/foundationmodels/08-post-training-reasoning|(y-08) Post-Training II: Reasoning]]  
+   Chain of thought as serial computation, zero-shot CoT and self-consistency, reinforcement learning with verifiable rewards, Lean as a proof checker, policy gradient, where checks and intent drift apart, DeepSeek-R1-Zero and the four-stage R1 pipeline, distillation into small students, GRPO advantages by hand, DAPO, Dr. GRPO and GSPO, sequential and parallel test-time compute and its cost, pass@k and cons@k, small benchmarks, contamination and unfaithful reasoning traces.
+
 ## Assessment Map
 
 | Component       | Weight / Gate          | Notes                                                                                                         |

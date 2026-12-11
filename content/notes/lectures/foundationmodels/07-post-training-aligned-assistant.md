@@ -12,7 +12,7 @@ tags:
 date: 2026-12-01
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|Previous: (y-06) Pretraining and Scaling]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|Previous: (y-06) Pretraining and Scaling]] | [[/notes/lectures/foundationmodels/08-post-training-reasoning|Next: (y-08) Post-Training II: Reasoning]]
 
 ## Mental Model First
 
@@ -679,4 +679,4 @@ The next lecture is post-training II, reasoning models: rewards, GRPO and DeepSe
 
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|Previous: (y-06) Pretraining and Scaling]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|Previous: (y-06) Pretraining and Scaling]] | [[/notes/lectures/foundationmodels/08-post-training-reasoning|Next: (y-08) Post-Training II: Reasoning]]
