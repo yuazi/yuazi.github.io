@@ -9,7 +9,7 @@ tags:
 date: 2026-11-24
 ---
 
-[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/04-vertraege-verhandlungen-und-beziehungsmanagement|Theorie dazu: (y-04) Verträge, Verhandlungen und Beziehungsmanagement]]
+[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/04-vertraege-verhandlungen-und-beziehungsmanagement|Theorie dazu: (y-04) Verträge, Verhandlungen und Beziehungsmanagement]] | [[/notes/lectures/supplychainmanagement/ue-03-fallstudien-sc-steuerung|Weiter: (y-ü03) Fallstudien zur SC-Steuerung]]
 
 > [!note] Grundlage
 > Diese Notiz fasst die Übungsfolien UE 07-08 zu Kapitel 3 (Steuerung der Supply Chain, Maja Baldes, 24.11.2026) zusammen. Am 24.11. wird das Spiel vorbereitet, am 01.12. gespielt und beobachtet. Das Verhandlungsspiel selbst liegt nur im ILIAS-Kurs, weil seine Weitergabe an Dritte untersagt ist. Hier stehen deshalb nur der Aufbau, die Rollen und die Leitfragen.
@@ -300,4 +300,4 @@ Literatur zu den Lerneinheiten 07 und 08: Heussen (Hrsg., 2014), Handbuch Vertra
 
 ---
 
-[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/04-vertraege-verhandlungen-und-beziehungsmanagement|Theorie dazu: (y-04) Verträge, Verhandlungen und Beziehungsmanagement]]
+[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/04-vertraege-verhandlungen-und-beziehungsmanagement|Theorie dazu: (y-04) Verträge, Verhandlungen und Beziehungsmanagement]] | [[/notes/lectures/supplychainmanagement/ue-03-fallstudien-sc-steuerung|Weiter: (y-ü03) Fallstudien zur SC-Steuerung]]

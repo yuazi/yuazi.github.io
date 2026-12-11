@@ -17,7 +17,7 @@ date: 2026-11-28
 - Mit Lerneinheit 08 beginnt Kapitel 4, "Kontrolle in der Supply Chain". Kontrolle heißt hier: Soll mit Ist vergleichen, entscheiden, ob eine Abweichung tolerierbar ist, und daraus Steuerungsmaßnahmen ableiten.
 - Large (2016) unterscheidet die direkte Kontrolle der Handlungen selbst von der indirekten Kontrolle ihrer Wirkung. In einer Supply Chain stößt die direkte Kontrolle schnell an Grenzen, weil die Handlungen bei anderen Unternehmen stattfinden.
 - Vier Instrumente setzen das um. Kennzahlen machen komplexe Sachverhalte schnell lesbar. Supply Chain Event Management (SCEM) meldet Störungen in Echtzeit. Kosten- und Performancemanagement überwachen die Wirkung, also unternehmensübergreifende Kosten und Leistungen.
-- Risikomanagement und Resilienz sind die umfassenderen, frühzeitigen Kontrollkonzepte. Sie folgen in [[/notes/lectures/supplychainmanagement/09-supply-chain-risikomanagement|Lerneinheit 09]] und Lerneinheit 10.
+- Risikomanagement und Resilienz sind die umfassenderen, frühzeitigen Kontrollkonzepte. Sie folgen in [[/notes/lectures/supplychainmanagement/09-supply-chain-risikomanagement|Lerneinheit 09]] und [[/notes/lectures/supplychainmanagement/10-supply-chain-resilienz|Lerneinheit 10]].
 
 ## Leitfragen
 

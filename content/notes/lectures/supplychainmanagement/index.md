@@ -43,6 +43,15 @@ date: 2026-10-20
 - [[/notes/lectures/supplychainmanagement/09-supply-chain-risikomanagement|(y-09) Supply Chain Risikomanagement]]  
    Allianz Risk Barometer 2025, Risiko gegen Unsicherheit, die SCRM-Definition nach Ho et al., neun Risikokategorien, der vierstufige Risikomanagement-Prozess mit sechs Mitigationsstrategien, Prewave, die Studien von Fan et al. und El Baz und Ruel, Ericsson nach dem Brand bei Philips und Maßnahmen in der COVID-19-Krise.
 
+- [[/notes/lectures/supplychainmanagement/10-supply-chain-resilienz|(y-10) Supply Chain Resilienz]]  
+   Resilienz-Definitionen nach Merriam-Webster und Hohenstein, Resilienz- gegen Risikomanagement, die acht Phasen nach Sheffi und Rice mit dem Resilienz-Dreieck, proaktive und reaktive Eigenschaften, Ivanovs Strategien nach Visibilität, Agilität und Robustheit, die Studien von Brusset und Teller und Mandal et al., Puffern und Überbrücken in der COVID-19-Krise, Antifragilität nach Taleb und Nikookar et al. und Ericssons Entwicklung bis nach dem Erdbeben 2011.
+
+- [[/notes/lectures/supplychainmanagement/11-oekologische-nachhaltigkeit|(y-11) Ökologische Nachhaltigkeit und Supply Chain Management]]  
+   Brundtland-Definition und SDGs, Treiber, Motivatoren und Barrieren, Sustainable SCM nach Carter und Rogers, Green SCM nach Srivastava, Umweltstrategien nach Hart und Orsato, GSCM-Praktiken nach Herrmann et al., die Performance-Studie von Green et al., Green Washing, der Green Bullwhip-Effekt, das Supply Chain Position Paradox und die Circular Economy.
+
+- [[/notes/lectures/supplychainmanagement/12-soziale-nachhaltigkeit|(y-12) Soziale Nachhaltigkeit und Supply Chain Management]]  
+   Carrolls CSR-Pyramide, soziale Probleme und Maßnahmen nach Yawar und Seuring, Herausforderungen der Umsetzung, IKEA IWAY, die Studie von Zhang et al. zu sozialen Praktiken und Wettbewerbsfähigkeit, Supplier Diversity in drei Phasen, Rana Plaza und das Lieferkettengesetz mit IHK-Bilanz 2024.
+
 ## Übungsnotizen
 
 - [[/notes/lectures/supplychainmanagement/ue-01-beer-game-und-fallstudien|(y-ü01) Beer Game und Fallstudien zur SC-Planung]]  
@@ -50,6 +59,9 @@ date: 2026-10-20
 
 - [[/notes/lectures/supplychainmanagement/ue-02-verhandlungsspiel|(y-ü02) Verhandlungsspiel zur SC-Steuerung]]  
    Definition und Merkmale einer Verhandlung, Verhandlungsformen, die fünf Ablaufschritte, Negotiation Check und Machtmatrix, Battle Plan, Big 5 und Verhandlungsstile, FBI- und Co-Negotiating-Konzept, Reservations- und Aspirationslösung mit ZOPA, Power Based gegen Value Based Negotiating, der Vorbereitungsreport sowie Rollen, Fälle und Leitfragen des Verhandlungsspiels.
+
+- [[/notes/lectures/supplychainmanagement/ue-03-fallstudien-sc-steuerung|(y-ü03) Fallstudien zur SC-Steuerung: dm und HP]]  
+   Arbeitsauftrag und Leitfragen der Fallstudien dm und HP (UE 09-10) mit der passenden Theorie: Herausforderungen des SCM, Probleme zwischen Lieferanten, VMI mit Vor- und Nachteilen, Outsourcing, Logistikdienstleister und das Verhältnis zu den Partnern.
 
 ## Vorlesungsplan (Stand 22.09.2026)
 

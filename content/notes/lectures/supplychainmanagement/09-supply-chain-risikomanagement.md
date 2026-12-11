@@ -9,11 +9,11 @@ tags:
 date: 2026-11-28
 ---
 
-[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Zurück: (y-08) Kontrollinstrumente in der Supply Chain]]
+[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Zurück: (y-08) Kontrollinstrumente in der Supply Chain]] | [[/notes/lectures/supplychainmanagement/10-supply-chain-resilienz|Weiter: (y-10) Supply Chain Resilienz]]
 
 ## Mentales Modell
 
-- Supply Chain Risikomanagement (SCRM) ist das erste der beiden umfassenden, frühzeitigen Kontrollkonzepte aus [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Lerneinheit 08]]. Das zweite, Supply Chain Resilienz, folgt am 12.12.2026.
+- Supply Chain Risikomanagement (SCRM) ist das erste der beiden umfassenden, frühzeitigen Kontrollkonzepte aus [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Lerneinheit 08]]. Das zweite, Supply Chain Resilienz, folgt in [[/notes/lectures/supplychainmanagement/10-supply-chain-resilienz|Lerneinheit 10]].
 - Risiko heißt hier Wahrscheinlichkeit mal Auswirkung. Von Ungewissheit unterscheidet es sich dadurch, dass man den möglichen Ereignissen Wahrscheinlichkeiten zuordnen kann.
 - Der SCRM-Prozess hat vier Schritte: Risiken identifizieren, bewerten, mindern und kontrollieren. Er ist ein Regelkreis und läuft immer wieder von vorn.
 - Die Risiken einer Supply Chain lassen sich in neun Kategorien einteilen, von Nachfrage- bis Transportrisiken. Für die Minderung gibt es reaktive und proaktive Maßnahmen und sechs Mitigationsstrategien von Vermeidung bis Akzeptanz.
@@ -302,4 +302,4 @@ Leicht (2023) hat kleine und mittlere B2C-Unternehmen in Deutschland gefragt, wa
 
 ---
 
-[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Zurück: (y-08) Kontrollinstrumente in der Supply Chain]]
+[[/notes/lectures/supplychainmanagement/index|Zurück zum SCM-Index]] | [[/notes/lectures/supplychainmanagement/08-kontrollinstrumente|Zurück: (y-08) Kontrollinstrumente in der Supply Chain]] | [[/notes/lectures/supplychainmanagement/10-supply-chain-resilienz|Weiter: (y-10) Supply Chain Resilienz]]
