@@ -28,6 +28,9 @@ date: 2026-10-20
 - [[/notes/lectures/ai4iot/04-daten-und-modellbereitstellung|(y-04) Daten- und Modellbereitstellung]]  
    Die Bausteine von Sensor bis MLOps, vier Anbietertraditionen, OPC UA, MQTT, Kafka und Lambda-Architektur, Konsolidierung, Föderation und Propagation, Data Warehouse, Data Lake und Lakehouse, Data Catalog und Feature Store, Data Fabric und Data Mesh, IDS, Gaia-X, Catena-X und Datengenossenschaften sowie DevOps, DataOps und MLOps.
 
+- [[/notes/lectures/ai4iot/05-trustworthiness-iiot|(y-05) Trustworthiness in IIoT-Umgebungen]]  
+   KRITIS-Störungen laut BSI, Bedrohungen auf allen Ebenen der IIoT-Architektur, die fünf Eigenschaften nach IIC (Safety, Security, Reliability, Resilience, Privacy), Robustness und Resilience nach Ratasich et al., Schutzziele und Datenzustände, BSI IT-Grundschutz, DSGVO, Isolation, Risikomanagement nach ISO 31000, KI-Risiken und die Risiko-Tabelle für den Case.
+
 ## Prüfungsübersicht
 
 | Bestandteil         | Termin     | Hinweise                                                                            |
