@@ -39,6 +39,9 @@ The material overlaps with the [[/notes/lectures/mlp/index|MPL course]] on trans
 - [[/notes/lectures/foundationmodels/08-post-training-reasoning|(y-08) Post-Training II: Reasoning]]  
    Chain of thought as serial computation, zero-shot CoT and self-consistency, reinforcement learning with verifiable rewards, Lean as a proof checker, policy gradient, where checks and intent drift apart, DeepSeek-R1-Zero and the four-stage R1 pipeline, distillation into small students, GRPO advantages by hand, DAPO, Dr. GRPO and GSPO, sequential and parallel test-time compute and its cost, pass@k and cons@k, small benchmarks, contamination and unfaithful reasoning traces.
 
+- [[/notes/lectures/foundationmodels/09-llm-systems|(y-09) LLM Systems: Inference, Retrieval and Agents]]  
+   Why decoding is memory-bound, batching, quantisation and speculative decoding, the RAG pipeline with sparse, dense and hybrid retrieval and where it fails, SCAIR over a factory knowledge graph, agents as a model in a loop with a harness, context management, MCP, agentic RL, FutureSim and the Brier skill score, indirect prompt injection and the lethal trifecta, agent benchmarks, pass@k vs. pass^k, and the full course cycle.
+
 ## Assessment Map
 
 | Component       | Weight / Gate          | Notes                                                                                                         |
