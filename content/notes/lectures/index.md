@@ -30,6 +30,9 @@ Lecture notes from my master's courses, one hub per course.
 > [!abstract] [[notes/lectures/digitalmarketing/index|(y) Digital Marketing Strategies and Business Models]]
 > How digital channels, data and AI turn demand into revenue: LLM visibility, SEO, SEA and social, lead nurturing, KPI funnels and data-driven business models, with an AI-augmented business case. The notes are password-protected because the slides are confidential.
 
+> [!abstract] [[notes/lectures/appliedmarketresearch/index|(y) Applied Market Research & AI]]
+> From a marketing decision to empirical evidence: research questions and hypotheses, surveys and sampling, measurement, reliability and validity, regression, moderation and mediation, experiments and group comparisons, AI as a tool, data generator and research subject, and research reports (notes in German).
+
 > [!abstract] [[notes/lectures/markstrat/index|(y) Digital Markstrat]]
 > The marketing strategy simulation: eight periods of segmentation, positioning, marketing mix and digital channels, scored by the Share Price Index (notes in German).
 
