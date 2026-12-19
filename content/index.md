@@ -16,7 +16,7 @@ This is where I write things down while I'm learning them. Some notes are polish
 ## What's growing here
 
 - [[touchdesigner/index|(y) TouchDesigner Wiki]]: reference for real-time visual programming, with a learning path from zero.
-- [[notes/index|(y) Notes]]: lecture notes, reference notes on quantum computing, machine learning, chaos, shaders and film photography, terminal tools, taekwondo, fencing and kickboxing.
+- [[notes/index|(y) Notes]]: lecture notes, terminal tools, sports (taekwondo, fencing, kickboxing), and reference notes on quantum computing, machine learning, chaos, shaders, and film photography.
 - [[work/index|(y) Work]]: projects and experiments.
 - [[calendar/index|(y) Calendar]]: a month-by-month log of what I've been learning and building.
 - [[film|Film]]: collages from my 35mm rolls.
@@ -25,7 +25,7 @@ This is where I write things down while I'm learning them. Some notes are polish
 
 ## How to navigate
 
-Search, in the sidebar, finds any page, and the explorer under it follows the same order as the hub pages. Wikilinks inside notes point to related pages, and the graph view draws those connections. [[tags/index|Tags]] group notes by topic, and longer notes have a table of contents.
+Search in the sidebar finds any page. Beneath it, the explorer follows the same order as the hub pages. Wikilinks point to related notes and show up as connections in the graph view. [[tags/index|Tags]] group notes by topic, and longer notes have a table of contents.
 
 ---
 
