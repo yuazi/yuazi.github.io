@@ -10,7 +10,7 @@ date: 2026-10-24
 
 Hey, I'm Yusuf Abdul Aziz.
 
-I'm an M.Sc. Information Systems student at the University of Stuttgart. I mostly build Python tools, data and ML workflows, and TypeScript web projects, plus a native macOS app lately. Since July 2026, I've been a PIM working student (Werkstudent) at BTS GmbH.
+I'm an M.Sc. Information Systems student at the University of Stuttgart. I mostly build Python tools, data and ML workflows, TypeScript web projects, and lately a native macOS app. Since July 2026, I've been a PIM working student (Werkstudent) at BTS GmbH.
 
 This site, the (y)usage Garden, is where I publish project notes, technical references, and longer writeups on what I'm learning and building.
 
