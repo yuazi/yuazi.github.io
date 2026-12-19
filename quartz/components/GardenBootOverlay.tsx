@@ -9,7 +9,29 @@ const GardenBootOverlay: QuartzComponent = () => {
   return <></>
 }
 
-GardenBootOverlay.css = style
+GardenBootOverlay.css =
+  style +
+  `
+dialog#garden-boot-overlay {
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+#garden-boot-overlay::backdrop {
+  background: transparent;
+}
+
+.gb-enter {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+`
 GardenBootOverlay.beforeDOMLoaded = preloadScript
 GardenBootOverlay.afterDOMLoaded = script
 
