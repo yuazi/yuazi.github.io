@@ -50,7 +50,7 @@ const SPIN_PER_FRAME = 0.0003
 const TILT = 0.6
 const TRAIL_BANDS = 16 // one stroke per alpha band instead of one per segment
 const TAU = Math.PI * 2
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)")
 
 // ── Parameters ────────────────────────────────────────────────────────────────
 const groupOf = (name: Name) => name.split(".")[0] as Group
@@ -210,8 +210,9 @@ function render(): void {
 }
 
 let last = 0
+let frameId: number | undefined
 function frame(now: number): void {
-  requestAnimationFrame(frame)
+  frameId = requestAnimationFrame(frame)
   // shortcut: caps at ~60 fps by skipping frames (90 Hz screens get 45), use time-based steps if that shows.
   if (now - last < 15) return
   last = now
@@ -233,6 +234,15 @@ function paintStill(): void {
   for (let i = 0; i < trail; i++) stepAll(true)
   ctx.clearRect(0, 0, W, H)
   render()
+}
+
+function syncAnimation(): void {
+  if (document.hidden || motionPreference.matches || !canvas.isConnected) {
+    if (frameId !== undefined) cancelAnimationFrame(frameId)
+    frameId = undefined
+  } else {
+    frameId ??= requestAnimationFrame(frame)
+  }
 }
 
 // ── Settings panel ────────────────────────────────────────────────────────────
@@ -284,7 +294,7 @@ function set(name: Name, value: number): void {
 }
 
 function changed(group?: Group): void {
-  if (reduceMotion) paintStill()
+  if (motionPreference.matches) paintStill()
   else respawn(group)
 }
 
@@ -295,7 +305,7 @@ panel.addEventListener("input", (e) => {
   const name = (e.target as HTMLInputElement).name as Name
   set(name, parseFloat((e.target as HTMLInputElement).value))
   save(name, v[name])
-  if (reduceMotion || PARAMS[name].respawn) changed(groupOf(name))
+  if (motionPreference.matches || PARAMS[name].respawn) changed(groupOf(name))
 })
 
 panel.querySelector(".lorenz-reset-btn")!.addEventListener("click", () => {
@@ -332,10 +342,12 @@ document.addEventListener("prenav", () => {
   canvas.remove()
   btn.remove()
   panel.remove()
+  syncAnimation()
 })
 document.addEventListener("nav", () => {
   document.body.append(canvas, btn, panel)
   document.body.classList.toggle("lorenz-focus", focusOn) // the patch resets body's class
+  syncAnimation()
 })
 
 let resizeTimer: ReturnType<typeof setTimeout> | undefined
@@ -343,19 +355,24 @@ window.addEventListener("resize", () => {
   clearTimeout(resizeTimer)
   resizeTimer = setTimeout(() => {
     resize()
-    if (reduceMotion) paintStill()
+    if (motionPreference.matches) paintStill()
   }, 150)
 })
 document.addEventListener("themechange", () => {
-  if (reduceMotion) paintStill()
+  if (motionPreference.matches) paintStill()
+})
+document.addEventListener("visibilitychange", syncAnimation)
+motionPreference.addEventListener("change", () => {
+  syncAnimation()
+  if (motionPreference.matches) paintStill()
 })
 
 document.body.append(canvas, btn, panel)
 resize()
-if (reduceMotion) {
+if (motionPreference.matches) {
   paintStill()
 } else {
   respawn()
   for (let i = 0; i < WARMUP_STEPS; i++) stepAll(false)
-  requestAnimationFrame(frame)
+  syncAnimation()
 }

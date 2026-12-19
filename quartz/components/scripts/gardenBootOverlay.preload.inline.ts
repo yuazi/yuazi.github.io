@@ -2,6 +2,7 @@ const GARDEN_BOOT_PRELOAD_SESSION_KEY = "gardenBooted"
 const GARDEN_BOOT_PRELOAD_OVERLAY_ID = "garden-boot-overlay"
 
 function shouldPreloadGardenBootOverlay() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false
   try {
     return sessionStorage.getItem(GARDEN_BOOT_PRELOAD_SESSION_KEY) !== "true"
   } catch {

@@ -158,19 +158,25 @@ type MeshPoint = {
 }
 type MeshEdge = { start: MeshPoint; end: MeshPoint; distance: number }
 
+const bootMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)")
+const boundRestartTriggers = new WeakSet<HTMLElement>()
+let gardenBooted = false
+
 const hasGardenBooted = () => {
   try {
-    return sessionStorage.getItem(CFG.SESSION_KEY) === "true"
+    return gardenBooted || sessionStorage.getItem(CFG.SESSION_KEY) === "true"
   } catch {
-    return false
+    return gardenBooted
   }
 }
 const markGardenBooted = () => {
+  gardenBooted = true
   try {
     sessionStorage.setItem(CFG.SESSION_KEY, "true")
   } catch {}
 }
 const clearGardenBooted = () => {
+  gardenBooted = false
   try {
     sessionStorage.removeItem(CFG.SESSION_KEY)
   } catch {}
@@ -179,13 +185,12 @@ const clearGardenBooted = () => {
 const clamp = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi)
 
 function readStoredNumber(key: string, fallback: number) {
-  const v = parseFloat(localStorage.getItem(key) ?? "")
-  return Number.isFinite(v) ? v : fallback
-}
-
-function readStoredInt(key: string, fallback: number) {
-  const v = parseInt(localStorage.getItem(key) ?? "", 10)
-  return Number.isFinite(v) ? v : fallback
+  try {
+    const v = parseFloat(localStorage.getItem(key) ?? "")
+    return Number.isFinite(v) ? v : fallback
+  } catch {
+    return fallback
+  }
 }
 
 function createSeededRandom(seed: number) {
@@ -362,6 +367,7 @@ function createTrackerState(): TrackerState {
   layer.className = GB.layer
   const hud = document.createElement("div")
   hud.className = GB.hud
+  hud.setAttribute("aria-hidden", "true")
   const hudTitle = document.createElement("div")
   hudTitle.className = GB.hudTitle
   hudTitle.textContent = "tracking data"
@@ -404,7 +410,7 @@ function pushHudSample(state: TrackerState, record: TrackerRecord, sampleIndex: 
   state.hudRows[0].textContent = line
 }
 
-async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
+function hydrateTracker(state: TrackerState) {
   const lorenzParams: LorenzParams = {
     sigma: readStoredNumber("lorenz.sigma", LORENZ_DEFAULTS.sigma),
     rho: readStoredNumber("lorenz.rho", LORENZ_DEFAULTS.rho),
@@ -412,7 +418,7 @@ async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
     dt: readStoredNumber("lorenz.dt", LORENZ_DEFAULTS.dt),
     particles: Math.max(
       CFG.OVERLAY_MIN_PARTICLES,
-      readStoredInt("lorenz.particles", LORENZ_DEFAULTS.particles),
+      Math.trunc(readStoredNumber("lorenz.particles", LORENZ_DEFAULTS.particles)),
     ),
   }
   const random = createSeededRandom(29)
@@ -429,8 +435,6 @@ async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
   for (let i = 0; i < CFG.WARMUP_STEPS; i++) {
     for (const p of mainParticles) stepLorenz(p, lorenzParams, false)
   }
-
-  if (signal.aborted) return
 
   const svg = svgEl("svg")
   svg.classList.add(GB.fx)
@@ -510,9 +514,8 @@ async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
   let width = window.innerWidth,
     height = window.innerHeight,
     rotZ = -0.72
-  let frameId = 0,
-    active = true,
-    lastFrameTime = performance.now()
+  let frameId: number | undefined
+  let lastFrameTime = performance.now()
   let lastHudTime = 0,
     hudIdx = 0
 
@@ -523,7 +526,6 @@ async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
   }
 
   const renderFrame = (time: number) => {
-    if (!active) return
     const deltaMs = Math.min(32, Math.max(10, time - lastFrameTime || 16.667))
     const fs = deltaMs / 16.667
     lastFrameTime = time
@@ -684,11 +686,23 @@ async function hydrateTracker(state: TrackerState, signal: AbortSignal) {
     frameId = window.requestAnimationFrame(renderFrame)
   }
 
+  const pause = () => {
+    if (frameId !== undefined) window.cancelAnimationFrame(frameId)
+    frameId = undefined
+  }
+  const syncVisibility = () => {
+    if (document.hidden) pause()
+    else if (frameId === undefined) {
+      lastFrameTime = performance.now()
+      frameId = window.requestAnimationFrame(renderFrame)
+    }
+  }
   window.addEventListener("resize", handleResize)
-  frameId = window.requestAnimationFrame(renderFrame)
+  document.addEventListener("visibilitychange", syncVisibility)
+  syncVisibility()
   state.stop = () => {
-    active = false
-    window.cancelAnimationFrame(frameId)
+    pause()
+    document.removeEventListener("visibilitychange", syncVisibility)
     window.removeEventListener("resize", handleResize)
   }
 }
@@ -747,15 +761,15 @@ async function runSequence(logEl: HTMLElement, state: TrackerState, signal: Abor
 }
 
 function restartOverlay() {
+  if (bootMotionPreference.matches || document.getElementById(CFG.OVERLAY_ID)) return
   clearGardenBooted()
-  document.getElementById(CFG.OVERLAY_ID)?.remove()
   initOverlay()
 }
 
 function bindRestartTriggers() {
   for (const trigger of document.querySelectorAll<HTMLElement>(CFG.RESTART_SELECTOR)) {
-    if (trigger.dataset.gbRestartBound === "true") continue
-    trigger.dataset.gbRestartBound = "true"
+    if (boundRestartTriggers.has(trigger)) continue
+    boundRestartTriggers.add(trigger)
     if (!trigger.hasAttribute("tabindex")) trigger.tabIndex = 0
     if (!trigger.hasAttribute("role")) trigger.setAttribute("role", "button")
     const restart = (e: Event) => {
@@ -772,19 +786,21 @@ function bindRestartTriggers() {
 
 function initOverlay() {
   const existing = document.getElementById(CFG.OVERLAY_ID)
-  if (hasGardenBooted()) {
+  if (existing instanceof HTMLDialogElement) return
+  if (bootMotionPreference.matches || hasGardenBooted()) {
     existing?.remove()
     return
   }
   if (!document.body) return
-  if (existing instanceof HTMLElement && existing.dataset.bootMounted === "true") return
-
   const prevOverflow = document.body.style.overflow
-  const overlay = existing instanceof HTMLDivElement ? existing : document.createElement("div")
+  const overlay = document.createElement("dialog")
   overlay.id = CFG.OVERLAY_ID
-  overlay.dataset.bootMounted = "true"
-  overlay.removeAttribute("style")
-  if (overlay.parentElement !== document.body) document.body.appendChild(overlay)
+  overlay.setAttribute("aria-label", "Garden boot sequence")
+  const enter = document.createElement("button")
+  enter.type = "button"
+  enter.className = "gb-enter"
+  enter.autofocus = true
+  enter.textContent = "Enter the garden"
 
   const state = createTrackerState()
   const shell = document.createElement("div")
@@ -792,31 +808,58 @@ function initOverlay() {
   const log = document.createElement("div")
   log.className = GB.log
   shell.appendChild(log)
-  overlay.replaceChildren(state.layer, state.hud, shell)
+  overlay.append(state.layer, state.hud, shell, enter)
+  document.body.appendChild(overlay)
+  existing?.remove()
+  overlay.showModal()
   document.body.style.overflow = "hidden"
 
   const controller = new AbortController()
-  let exited = false
-
-  void hydrateTracker(state, controller.signal)
-
-  const exitOverlay = () => {
-    if (exited) return
-    exited = true
-    controller.abort()
-    state.stop()
-    markGardenBooted()
-    window.removeEventListener("keydown", exitOverlay)
-    overlay.removeEventListener("click", exitOverlay)
-    overlay.classList.add("is-exiting")
-    window.setTimeout(() => {
-      document.body.style.overflow = prevOverflow
-      overlay.remove()
-    }, CFG.EXIT_BG_FADE_MS)
+  let fadeTimer: number | undefined
+  const finish = () => {
+    window.clearTimeout(fadeTimer)
+    document.removeEventListener("prenav", finish)
+    bootMotionPreference.removeEventListener("change", onMotionChange)
+    exit(true)
+    document.body.style.overflow = prevOverflow
+    overlay.close()
+    overlay.remove()
   }
 
-  window.addEventListener("keydown", exitOverlay)
-  overlay.addEventListener("click", exitOverlay, { passive: true })
+  const exit = (immediately: boolean) => {
+    if (!controller.signal.aborted) {
+      controller.abort()
+      state.stop()
+      markGardenBooted()
+    }
+    if (!immediately && fadeTimer === undefined) {
+      overlay.classList.add("is-exiting")
+      fadeTimer = window.setTimeout(finish, CFG.EXIT_BG_FADE_MS)
+    }
+  }
+  const onMotionChange = () => {
+    if (bootMotionPreference.matches) finish()
+  }
+  document.addEventListener("prenav", finish)
+  bootMotionPreference.addEventListener("change", onMotionChange)
+  overlay.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Tab" ||
+      event.key === "Shift" ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.altKey
+    )
+      return
+    event.preventDefault()
+    exit(false)
+  })
+  overlay.addEventListener("cancel", (event) => {
+    event.preventDefault()
+    exit(false)
+  })
+  overlay.addEventListener("click", () => exit(false))
+  hydrateTracker(state)
   runSequence(log, state, controller.signal)
 }
 
