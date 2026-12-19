@@ -50,6 +50,18 @@
   }
 }
 
+// 44px touch target on phones; the panel moves up to clear the bigger button.
+@media #{$mobile} {
+  #lorenz-settings-btn {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  #lorenz-settings-panel {
+    bottom: 4.5rem;
+  }
+}
+
 // ── Focus mode ────────────────────────────────────────────────────────────────
 body.lorenz-focus {
   // Hide all page chrome, keep only the canvas + settings button/panel

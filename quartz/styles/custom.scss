@@ -43,14 +43,6 @@
   border-radius: 2px;
 }
 
-// Settings button: 44px touch target on phones.
-@media #{$mobile} {
-  #lorenz-settings-btn {
-    width: 2.75rem;
-    height: 2.75rem;
-  }
-}
-
 // Honor reduced motion: no smooth scroll, no transitions or animations.
 @media (prefers-reduced-motion: reduce) {
   html {

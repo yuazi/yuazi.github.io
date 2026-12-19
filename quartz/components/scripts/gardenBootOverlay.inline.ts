@@ -767,6 +767,7 @@ function restartOverlay() {
 }
 
 function bindRestartTriggers() {
+  if (bootMotionPreference.matches) return // restart is a no-op then; keep the text plain
   for (const trigger of document.querySelectorAll<HTMLElement>(CFG.RESTART_SELECTOR)) {
     if (boundRestartTriggers.has(trigger)) continue
     boundRestartTriggers.add(trigger)

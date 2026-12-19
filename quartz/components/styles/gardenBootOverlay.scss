@@ -264,3 +264,24 @@
     }
   }
 }
+
+// Native <dialog> resets: the overlay styles above own size and layout.
+dialog#garden-boot-overlay {
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+#garden-boot-overlay::backdrop {
+  background: transparent;
+}
+
+.gb-enter {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
