@@ -188,7 +188,7 @@ Worked example, Llama 3 8B on 15 T tokens:
 
 Check for Llama 3 405B: $6 \times 405\,\text{B} \times 15.6\,\text{T} = 3.8 \cdot 10^{25}$.
 
-Unit 2 check: training costs about 6 FLOPs per parameter and token, generation about 2, because the backward pass needs two gradients per weight matrix (answer A). For one matrix $y = xW$:
+Unit 2 check: training costs about 6 FLOPs per parameter and token, generation about 2, because the backward pass needs two gradients per weight matrix (answer D). For one matrix $y = xW$:
 
 | Pass       | Product                                                        | FLOPs per weight and token |
 | :--------- | :------------------------------------------------------------- | -------------------------: |
@@ -196,7 +196,7 @@ Unit 2 check: training costs about 6 FLOPs per parameter and token, generation a
 | Backward 1 | $\partial L / \partial x = (\partial L / \partial y)\, W^\top$ |                          2 |
 | Backward 2 | $\partial L / \partial W = x^\top (\partial L / \partial y)$   |                          2 |
 
-Backward 1 passes the error to the layer below and backward 2 gives the weight gradient. A product with a weight matrix costs 2 FLOPs per weight (multiply and add), so training costs $2 + 2 + 2 = 6$ and generation, forward only, costs 2. The distractors fail for clear reasons. The optimizer runs once per step, and a step covers millions of tokens, so its cost per token is negligible (B). Precision only changes how fast each FLOP runs, so the count stays the same (C). Training reads the true text and scores every position in one pass (teacher forcing), so nothing is generated (D). With a fixed budget $C = 6ND$, doubling $N$ halves $D$, which is the trade-off of Unit 4.
+Backward 1 passes the error to the layer below and backward 2 gives the weight gradient. A product with a weight matrix costs 2 FLOPs per weight (multiply and add), so training costs $2 + 2 + 2 = 6$ and generation, forward only, costs 2. The distractors fail for clear reasons. The optimizer runs once per step, and a step covers millions of tokens, so its cost per token is negligible (B). Precision only changes how fast each FLOP runs, so the count stays the same (C). Training reads the true text and scores every position in one pass (teacher forcing), so nothing is generated (A). With a fixed budget $C = 6ND$, doubling $N$ halves $D$, which is the trade-off of Unit 4.
 
 ### Optimizers: AdamW and Muon
 
@@ -273,13 +273,37 @@ Annealing means the learning rate goes to zero while the model sees the best dat
 | fp16       | 1 / 5 / 10                 | 65,504            |            about 3 |
 | FP8 (E4M3) | 1 / 4 / 3                  | 448               |            about 1 |
 
-The exponent sets the range and the mantissa the number of digits. Adding 0.001 to a weight of 1 shows why the master weights stay in fp32. In bf16 the spacing of numbers near 1 is $2^{-7} = 0.0078$, so $1 + 0.001$ rounds back to 1 and the update is lost; fp32 gives 1.001. Mixed precision therefore does the matrix products in bf16 or FP8 and keeps the sums, the master weights and the optimizer state in fp32 (Micikevicius et al., 2018). bf16 is preferred over fp16 because it has the range of fp32, so nothing overflows; fp16 overflows above 65,504 and needs loss scaling.
+The exponent sets the range and the mantissa the number of digits. bf16 is preferred over fp16 because it has the range of fp32, so nothing overflows; fp16 overflows above 65,504 and needs loss scaling.
+
+![[pictures/foundationmodels/06/Lecture06_Pg023_One_Training_Step_Three_Precisions.webp]]
+
+<p class="image-caption">One training step: products in bf16 or FP8, sums, gradients and weight updates in fp32.</p>
+
+Mixed precision multiplies in low precision and adds small amounts to large ones in fp32 (Micikevicius et al., 2018). The master weights stay in fp32, and every step starts with a fresh bf16 or FP8 copy of them. Two examples show why the additions need fp32:
+
+- Sums inside a product: adding 0.01 a thousand times gives 10.0 in fp32, but bf16 gets stuck at 4.0. A bf16 number has 8 significant bits, so between 4 and 8 there are only 128 values, 0.031 apart, and 4.01 rounds back to 4.
+- Weight updates: near 1 the spacing of bf16 is $2^{-7} = 0.0078$, so $1 + 0.001$ rounds back to 1 and the update is lost; fp32 gives 1.001.
 
 DeepSeek-V3 (§3.3) was the first FP8 training at this scale. It uses FP8 only for the big products, with a scale factor per block of 128 (activations per 1 × 128 tile, weights per 128 × 128 block), because a single outlier would otherwise ruin the scale of a whole tensor. Embedding, output head, MoE gating, normalization and attention stay in bf16 or fp32. On H100 tensor cores FP8 products run about twice as fast as bf16.
 
+![[pictures/foundationmodels/06/Lecture06_Pg024_How_Low_Can_It_Go.webp]]
+
+<p class="image-caption">FP4 has eight magnitudes. A scale factor per block keeps one outlier from ruining the small numbers.</p>
+
+A 4-bit float (FP4) only has the magnitudes 0, 0.5, 1, 1.5, 2, 3, 4 and 6. The range comes from a scale factor that a block of numbers shares, the largest value in the block divided by 6. In the toy example with 8 numbers, the outlier 4.8 sets one common scale, and 0.12 and 0.07 both become 0. With one scale per block of four, the small numbers survive (0.12 becomes 0.1, 0.07 becomes 0.08).
+
+| Format (bits)  | Training: matrix products    | Inference: stored weights  |
+| :------------- | :--------------------------- | :------------------------- |
+| bf16 (16)      | Standard                     | Most open-weight models    |
+| FP8 (8)        | DeepSeek-V3 (block 128)      | DeepSeek-V3 (as trained)   |
+| FP4 (4)        | NVFP4: 12 B model (block 16) | gpt-oss experts (block 32) |
+| Ternary (1.58) | Needs 16-bit shadow weights  | BitNet b1.58: −1, 0, +1    |
+
+The weights that receive the updates stay in high precision in every case.
+
 ### Stability: Why Loss Spikes Happen
 
-![[pictures/foundationmodels/06/Lecture06_Pg023_Loss_Spikes.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg025_Loss_Spikes.webp]]
 
 <p class="image-caption">Growing query and key weights make the softmax one-hot, and the loss spikes.</p>
 
@@ -302,7 +326,7 @@ PaLM 540B had about 20 spikes. The team restarted about 100 steps before each sp
 
 ### Splitting a Model Across GPUs
 
-![[pictures/foundationmodels/06/Lecture06_Pg024_Splitting_A_Model_Across_GPUs.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg026_Splitting_A_Model_Across_GPUs.webp]]
 
 <p class="image-caption">Four ways to share the work. Every large run combines them.</p>
 
@@ -313,13 +337,13 @@ PaLM 540B had about 20 spikes. The team restarted about 100 steps before each sp
 | Pipeline    | Consecutive layers (L1 to 8, L9 to 16, ...) |
 | Expert      | Some of the experts of an MoE               |
 
-On top of that, ZeRO (2020) shards the optimizer states across GPUs so that no GPU stores all of them. Megatron-LM (2021) combines tensor, pipeline and data parallelism.
+Plain data parallelism repeats the same update on every GPU, so each one stores the full optimizer state. For 7 B parameters with Adam (12 bytes each: fp32 weight, $m$ and $v$) that is 84 GB, more than the 80 GB of the GPU. ZeRO (2020) lets each of the 4 GPUs update only a quarter of the weights, 21 GB each. Megatron-LM (2021) combines tensor, pipeline and data parallelism.
 
 ## 4. Mid-Training and Long Context
 
 ### Mid-Training: The Best Data Comes Last
 
-![[pictures/foundationmodels/06/Lecture06_Pg028_Mid_Training.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg030_Mid_Training.webp]]
 
 <p class="image-caption">A short phase between pretraining and post-training, 1 to 5% of the tokens.</p>
 
@@ -332,7 +356,7 @@ Late updates are not overwritten by later training, so the best data goes last.
 
 ### Why the Context Cannot Simply Be Extended
 
-![[pictures/foundationmodels/06/Lecture06_Pg029_Why_Context_Cannot_Simply_Be_Extended.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg031_Why_Context_Cannot_Simply_Be_Extended.webp]]
 
 <p class="image-caption">With RoPE, positions beyond the trained length produce rotation angles the model never saw.</p>
 
@@ -344,7 +368,7 @@ RoPE rotates dimension pair $j$ by $m \theta_j$ at position $m$, with $\theta_j 
 
 ### Long-Context Training in Practice
 
-![[pictures/foundationmodels/06/Lecture06_Pg030_Long_Context_Training_In_Practice.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg032_Long_Context_Training_In_Practice.webp]]
 
 <p class="image-caption">Llama 3 went from 8k to 128k tokens in six stages.</p>
 
@@ -363,7 +387,7 @@ Unit 3 check: a model trained on 8k tokens gets a 32k prompt with no other chang
 
 ### Loss Falls as a Power Law in Compute
 
-![[pictures/foundationmodels/06/Lecture06_Pg035_Loss_Power_Law_In_Compute.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg037_Loss_Power_Law_In_Compute.webp]]
 
 <p class="image-caption">A straight line on log-log axes over eight orders of magnitude, from the published fit of Kaplan et al. (2020).</p>
 
@@ -375,7 +399,7 @@ The same kind of law holds in model size and in data size. Every 10× more compu
 
 ### What a Power Law Means
 
-![[pictures/foundationmodels/06/Lecture06_Pg036_What_A_Power_Law_Means.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg038_What_A_Power_Law_Means.webp]]
 
 <p class="image-caption">Predictable, and diminishing in the loss.</p>
 
@@ -387,7 +411,7 @@ Unit 5 asks whether diminishing loss means diminishing usefulness.
 
 ### Paper Spotlight: Chinchilla
 
-![[pictures/foundationmodels/06/Lecture06_Pg037_Chinchilla.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg039_Chinchilla.webp]]
 
 <p class="image-caption">Hoffmann et al. (NeurIPS 2022): most large models were undertrained.</p>
 
@@ -402,7 +426,7 @@ For a fixed budget, data matters as much as parameters.
 
 ### Iso-FLOP Curves
 
-![[pictures/foundationmodels/06/Lecture06_Pg038_Iso_FLOP_Curves.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg040_Iso_FLOP_Curves.webp]]
 
 <p class="image-caption">At fixed compute, a model that is too small underfits and one that is too large sees too little data. The dots mark the best N per budget.</p>
 
@@ -412,11 +436,11 @@ $$
 L(N, D) = E + \frac{A}{N^\alpha} + \frac{B}{D^\beta}, \qquad D = \frac{C}{6N}
 $$
 
-$E$ is the irreducible loss of the text, the second term the penalty for too few parameters and the third the penalty for too little data. Along one budget $C$, more parameters means fewer tokens, so each curve has a minimum. From $10^{20}$ to $10^{24}$ FLOPs the minimum moves right, from below $10^9$ to a few times $10^{10}$ parameters, and down, from a loss of about 2.6 to about 1.9.
+$E = 1.82$ is the loss that remains however large $N$ and $D$ get (fitted, not measured), the second term the penalty for too few parameters and the third the penalty for too little data. Along one budget $C$, more parameters means fewer tokens, so each curve has a minimum. From $10^{20}$ to $10^{24}$ FLOPs the minimum moves right, from just below $10^9$ to about $10^{11}$ parameters, and down, from a loss of about 2.6 to just under 2.0.
 
 ### Compute-Optimal Sizing by Hand
 
-![[pictures/foundationmodels/06/Lecture06_Pg039_Compute_Optimal_Sizing_By_Hand.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg041_Compute_Optimal_Sizing_By_Hand.webp]]
 
 <p class="image-caption">A budget of 10²⁴ FLOPs gives about 91 B parameters on 1.8 T tokens.</p>
 
@@ -434,7 +458,7 @@ So $N \propto \sqrt{C}$ and $D \propto \sqrt{C}$: 10× more compute gives a mode
 
 ### Compute-Optimal Versus Cheap to Run
 
-![[pictures/foundationmodels/06/Lecture06_Pg040_Compute_Optimal_Vs_Cheap_To_Run.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg042_Compute_Optimal_Vs_Cheap_To_Run.webp]]
 
 <p class="image-caption">Three models with the same loss. The red dots mark where the smaller model becomes cheaper in total.</p>
 
@@ -460,7 +484,7 @@ The speaker notes add caveats. The fit is extrapolated to 2,320 tokens per param
 
 ### What Scaling Laws Are Used For
 
-![[pictures/foundationmodels/06/Lecture06_Pg041_What_Scaling_Laws_Are_Used_For.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg043_What_Scaling_Laws_Are_Used_For.webp]]
 
 <p class="image-caption">Planning instruments for training runs.</p>
 
@@ -473,7 +497,7 @@ A lower loss does not guarantee a new ability: a 1% lower loss can mean nothing,
 
 ### When Data Runs Out
 
-![[pictures/foundationmodels/06/Lecture06_Pg042_When_Data_Runs_Out.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg044_When_Data_Runs_Out.webp]]
 
 <p class="image-caption">Repeating data works up to a point.</p>
 
@@ -485,7 +509,7 @@ Unit 4 check: if the compute budget grows 10×, the compute-optimal model grows 
 
 ### Emergent, or a Mirage?
 
-![[pictures/foundationmodels/06/Lecture06_Pg046_Emergent_Or_A_Mirage.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg048_Emergent_Or_A_Mirage.webp]]
 
 <p class="image-caption">Exact match jumps with scale while the number of wrong digits falls steadily.</p>
 
@@ -501,7 +525,7 @@ Exact match cannot tell 3 wrong digits from 1, and the error count can. Scored b
 
 ### Why Exact Match Jumps
 
-![[pictures/foundationmodels/06/Lecture06_Pg047_Why_Exact_Match_Jumps.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg049_Why_Exact_Match_Jumps.webp]]
 
 <p class="image-caption">If each of 5 digits is right with probability p, the whole sum is right with p⁵.</p>
 
@@ -516,7 +540,7 @@ The error count falls linearly as $p$ rises, while $p^5$ stays tiny and then cli
 
 ### Our Work: The Illusion of Diminishing Returns
 
-![[pictures/foundationmodels/06/Lecture06_Pg049_Illusion_Of_Diminishing_Returns.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg051_Illusion_Of_Diminishing_Returns.webp]]
 
 <p class="image-caption">Paper spotlight (Sinha, Arun, Goel, Staab and Geiping, ICLR 2026): measuring long-horizon execution in LLMs.</p>
 
@@ -530,7 +554,7 @@ $$
 
 ### Horizon Length Versus Step Accuracy
 
-![[pictures/foundationmodels/06/Lecture06_Pg050_Horizon_Length_Vs_Step_Accuracy.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg052_Horizon_Length_Vs_Step_Accuracy.webp]]
 
 <p class="image-caption">Task length that succeeds half the time, H = ln 0.5 / ln p.</p>
 
@@ -544,7 +568,7 @@ Each extra "9" of step accuracy multiplies the horizon by ten.
 
 ### Long Tasks Fail in Execution
 
-![[pictures/foundationmodels/06/Lecture06_Pg051_Execution_Fails_Not_Knowledge.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg053_Execution_Fails_Not_Knowledge.webp]]
 
 <p class="image-caption">Key-value addition gives the model the plan and the dictionary, so only execution is tested.</p>
 
@@ -553,24 +577,24 @@ The task: a dictionary such as apple = −82, grape = 56 is given, and each turn
 - The first step is near-perfect, yet Qwen3-32B drops below 50% accuracy within 15 turns.
 - Larger models execute many more turns.
 - Self-conditioning: the model's own past errors in the context cause new ones, and scale does not fix this.
-- Thinking helps (a later lecture covers it). In a single turn, GPT-5 executes 2,176 steps and Gemini 2.5 Pro 120.
+- Thinking helps ([[/notes/lectures/foundationmodels/08-post-training-reasoning|lecture 8]]). In a single turn, GPT-5 executes 2,176 steps and Gemini 2.5 Pro 120.
 
 Long tasks fail through compounding execution errors. Because of self-conditioning, real steps are not independent, so long-task success can fall even faster than $p^k$.
 
-Unit 5 check: on 30-step tasks scored all-or-nothing, a new model solves 30% and its predecessor 2%. Probably no new ability emerged; a small gain per step was compounded 30 times (answer A).
+Unit 5 check: on 30-step tasks scored all-or-nothing, a new model solves 30% and its predecessor 2%. Probably no new ability emerged; a small gain per step was compounded 30 times (answer D).
 
 |             | Per step right | Whole task right ($p^{30}$) | Wrong steps |
 | :---------- | -------------: | --------------------------: | ----------: |
 | Predecessor |     $p = 0.88$ |                          2% |         3.6 |
 | New model   |     $p = 0.96$ |                         29% |         1.2 |
 
-Eight points better per step gives 13× more solved tasks. To check, measure accuracy per step across models: smooth growth means no new ability, only multiplication. The end-to-end jump alone cannot show that something new appeared, because $p^{30}$ predicts it (B, C). D gets it backwards: all-or-nothing scoring gives no partial credit, which is why it hides progress and then jumps.
+Eight points better per step gives 13× more solved tasks. To check, measure accuracy per step across models: smooth growth means no new ability, only multiplication. The end-to-end jump alone cannot show that something new appeared, because $p^{30}$ predicts it (B, C). A gets it backwards: all-or-nothing scoring gives no partial credit, which is why it hides progress and then jumps.
 
 ## 7. In-Context Learning
 
 ### Paper Spotlight: GPT-3
 
-![[pictures/foundationmodels/06/Lecture06_Pg055_GPT3_Few_Shot_Learners.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg057_GPT3_Few_Shot_Learners.webp]]
 
 <p class="image-caption">Brown et al. (NeurIPS 2020): learning from the prompt without weight updates.</p>
 
@@ -585,7 +609,7 @@ A large base model can be programmed by examples in its context.
 
 ### Few-Shot Prompting a Base Model
 
-![[pictures/foundationmodels/06/Lecture06_Pg056_Few_Shot_Prompting_A_Base_Model.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg058_Few_Shot_Prompting_A_Base_Model.webp]]
 
 <p class="image-caption">The base model copies format and task from the examples. Shown live with Qwen2.5-0.5B (base).</p>
 
@@ -601,7 +625,7 @@ The base model continues with "Käse". Zero-shot, without examples, it often ram
 
 ### Why Does In-Context Learning Work?
 
-![[pictures/foundationmodels/06/Lecture06_Pg057_Why_In_Context_Learning_Works.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg059_Why_In_Context_Learning_Works.webp]]
 
 <p class="image-caption">Three complementary views.</p>
 
@@ -613,7 +637,7 @@ The flip side from Unit 5 is that the model also conditions on its own errors. P
 
 ### Base Model Versus Chat Model
 
-![[pictures/foundationmodels/06/Lecture06_Pg058_Base_Vs_Chat_Model.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg060_Base_Vs_Chat_Model.webp]]
 
 <p class="image-caption">A base model continues text. It does not answer questions.</p>
 
@@ -627,7 +651,7 @@ To evaluate a base model, score each answer option by its log-likelihood under t
 
 ### Benchmarks for Base Models
 
-![[pictures/foundationmodels/06/Lecture06_Pg059_Benchmarks_For_Base_Models.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg061_Benchmarks_For_Base_Models.webp]]
 
 <p class="image-caption">What common benchmarks test, and in which format.</p>
 
@@ -638,11 +662,11 @@ To evaluate a base model, score each answer option by its log-likelihood under t
 | ARC       | Grade-school science         | Multiple choice       |
 | GSM8K     | Grade-school math            | Free answer, a number |
 
-The same model on the same benchmark gets different scores depending on the prompt, the number of shots, and cloze versus A-to-D scoring. OLMES (Gu et al., 2024) fixes these choices so that results become comparable.
+The same model on the same benchmark gets different scores depending on the prompt, the number of shots, and cloze versus A-to-D scoring. OLMES (Gu et al., 2024) runs a model in several versions of a benchmark and takes the best one, so that results become comparable.
 
 ### The Score Depends on the Setup
 
-![[pictures/foundationmodels/06/Lecture06_Pg060_Score_Depends_On_Setup.webp]]
+![[pictures/foundationmodels/06/Lecture06_Pg062_Score_Depends_On_Setup.webp]]
 
 <p class="image-caption">Four questions to ask before trusting a number.</p>
 
@@ -655,14 +679,25 @@ The slide's advice is to report this setup along with every score.
 
 Unit 6 check: a base model scores 25% on 4-option MMLU when asked zero-shot, chat style. That is chance level and possibly a format problem (answer B). A base model may not answer with a letter at all. Try few-shot examples or score the options by log-likelihood, and only then compare with other models. A base model should be tested as text continuation, the format it was trained on.
 
-## 8. Recap
+![[pictures/foundationmodels/06/Lecture06_Pg067_Near_Chance_The_Format_Sets_The_Score.webp]]
 
-1. Objectives: with next-token prediction every position is a lesson, and the causal mask makes training and generation cheap.
-2. Compute: $C \approx 6ND$.
-3. Mid-training: anneal on the best data, then extend the context.
-4. Scaling laws: loss follows power laws; about 20 tokens per parameter for training cost, more if the model will be served a lot.
-5. Long horizons: small gains per step become large gains per task.
-6. In context: base models learn from the prompt.
+<p class="image-caption">Near 25% the score measures the answer format: a gap of 1 point is only 1.9 standard errors.</p>
+
+The deck repeats the question with two models: X scores 26% and Y 27%, both zero-shot and chat style. Neither is better (answer C). MMLU has 14,042 test questions, so the standard error of the gap is about 0.5 points, and 1 point is only 1.9 standard errors. Even a real gap could come from the format. A model that always answers "C" scores the share of C in the answer key, and a reply without a letter counts as wrong. The fix is to score each option by its log-likelihood with 5 examples in the prompt.
+
+## Summary
+
+![[pictures/foundationmodels/06/Lecture06_Pg065_Recap_Pretraining_And_Scaling.webp]]
+
+<p class="image-caption">Six ideas to keep from the lecture.</p>
+
+- GPT turns every position into a prediction target, BERT only the roughly 15% masked ones. The causal mask also lets a decoder cache the past, so training gives more signal per token and generation is cheap.
+- Training costs $C \approx 6ND$ FLOPs: 2 forward and 4 backward per parameter and token. Llama 3 8B on 15 T tokens needs $7.2 \cdot 10^{23}$ FLOPs.
+- A run multiplies in bf16 or FP8 and adds in fp32, warms the learning rate up and decays it to zero, bounds the attention scores against loss spikes, and splits the model by data, tensors, layers and experts.
+- Mid-training puts the best data last, while the learning rate decays. A longer context needs adjusted RoPE positions and further training on long documents.
+- Loss falls by about 11% for every 10× more compute. For a fixed training budget, model and data grow together, $N \propto \sqrt{C}$ and $D \propto \sqrt{C}$ with about 20 tokens per parameter. Models that serve many tokens should be smaller and trained longer.
+- A task of $k$ steps succeeds with $p^k$, so small gains per step look like sudden abilities. The horizon $\ln s / \ln p$ grows from 7 steps at 90% accuracy to 693 at 99.9%.
+- A base model continues text and learns a task from examples in its prompt, without a weight update. Test it in that format, and distrust scores near chance.
 
 The next lecture is post-training I: instruction tuning (SFT), LoRA and model merging, RLHF (InstructGPT), DPO, safety and jailbreaks, and evaluating assistants (BLEU and why it fails, win rates, LLM-as-judge).
 
