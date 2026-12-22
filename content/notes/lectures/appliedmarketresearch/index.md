@@ -40,6 +40,17 @@ date: 2026-12-17
 - [[/notes/lectures/appliedmarketresearch/09-forschungsbericht-studienkritik|(y-09) Forschungsbericht und Studienkritik]]  
    Aufbau eines Berichts, Befundsätze, Ergebnisgrafiken, der Co-Branding-Fall mit unsicherer Interaktion und zwei indirekten Pfaden, Studienkritik und Preprints.
 
+## Prüfungsvorbereitung
+
+- [[/notes/lectures/appliedmarketresearch/pruefungsvorbereitung|(y-PV) Prüfungsvorbereitung: Teampräsentation und Fachdiskussion]]  
+   Punkteverteilung, Checkliste, fünf Rechenübungen und acht mögliche Fragen der Fachdiskussion.
+
+## Prüfungsübersicht
+
+| Bestandteil      | Termin     | Hinweise                                                               |
+| :--------------- | :--------- | :--------------------------------------------------------------------- |
+| Teampräsentation | 18.01.2027 | 15 Minuten Vortrag, 5 Minuten Fachdiskussion, eigene empirische Daten. |
+
 ---
 
 [[notes/index|(y) Zurück zu den Notizen]]
