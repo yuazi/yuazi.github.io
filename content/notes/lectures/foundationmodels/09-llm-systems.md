@@ -678,18 +678,18 @@ One idea runs through all seven: predict the next token. Everything else decides
 
 The following lectures apply the same recipe to other kinds of data: images (vision transformers, image–text models), generation (diffusion models for images and video), audio and speech (recognition, synthesis, dialogue), science (proteins, molecules, weather), robots (actions from camera images and instructions) and multimodal models (one model for text, images and audio). The closing line of the text part: predicting the next token turned out to be a general interface, and the hard part is now everything around it.
 
-## 8. Recap
+## Summary
 
 ![[pictures/foundationmodels/09/Lecture09_Pg067_Recap.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 
-1. Inference: decode is memory-bound; batch, quantise, speculate.
-2. RAG: retrieve, paste, answer; check retrieval first.
-3. Agents: a model in a loop; the harness runs the tools.
-4. FutureSim: agents adapt slowly; search and harness matter.
-5. Security: untrusted text gives orders; limit the agent.
-6. Evaluation: end state, harness, cost, reliability.
+- Decoding is limited by memory: every token reads all weights once, 16.1 GB for Llama 3 8B in bf16, which caps an H100 SXM at about 209 tokens/s. Batching and speculative decoding get more tokens out of each read, and quantisation makes the read smaller.
+- RAG searches the documents and pastes the best chunks into the prompt. The model cannot use a chunk it never got, so check the retriever first. Over a knowledge graph, SCAIR lets the schema decide which hops are allowed.
+- An agent is a language model in a loop. It writes tool calls as text, the harness runs them and appends the results, and the context grows with every step, so agents must summarise or forget.
+- FutureSim replays three months of news. GPT 5.5 in Codex reaches 24.8 % accuracy with daily updates, 14.2 % with one search per question and 31.2 % when asked fresh one day before, so agents adapt too slowly.
+- An agent with private data, untrusted content and a way to send data out can be made to leak that data. Assume the model can be talked into anything and limit what the harness lets it do.
+- Agent benchmarks check the end state. A score belongs to model, harness and budget together, and unattended use needs $p^k$ (every try succeeds) instead of $1 - (1 - p)^k$ (at least one does).
 
 The next lecture covers foundation models beyond text: images, video, audio, science and robots.
 
