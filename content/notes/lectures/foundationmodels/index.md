@@ -42,13 +42,18 @@ The material overlaps with the [[/notes/lectures/mlp/index|MPL course]] on trans
 - [[/notes/lectures/foundationmodels/09-llm-systems|(y-09) LLM Systems: Inference, Retrieval and Agents]]  
    Why decoding is memory-bound, batching, quantisation and speculative decoding, the RAG pipeline with sparse, dense and hybrid retrieval and where it fails, SCAIR over a factory knowledge graph, agents as a model in a loop with a harness, context management, MCP, agentic RL, FutureSim and the Brier skill score, indirect prompt injection and the lethal trifecta, agent benchmarks, pass@k vs. pass^k, and the full course cycle.
 
+## Exam Prep
+
+- [[/notes/lectures/foundationmodels/exam-prep|(y-EP) Exam Prep: Topics and Drills]]  
+   What is known about the exam, topics by priority, 13 short calculation drills from perplexity and BPE to PPO clipping and GRPO, and seven questions that connect several lectures.
+
 ## Assessment Map
 
-| Component       | Weight / Gate          | Notes                                                                                                         |
-| :-------------- | :--------------------- | :------------------------------------------------------------------------------------------------------------ |
-| Exercise sheets | 8 of 11 valid attempts | A genuine, clearly labeled attempt at two or more subtasks per sheet, submitted individually by Sunday 23:59. |
-| Presentation    | At least 1 successful  | Random selection among submitters in your tutorial group; two strikes make you ineligible.                    |
-| Final exam      | 100% of the grade      | Details on ILIAS.                                                                                             |
+| Component       | Weight / Gate          | Notes                                                                                                                                                                                                 |
+| :-------------- | :--------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Exercise sheets | 8 of 11 valid attempts | The slide says 8 of 11, a forum post of 13 October changed it to 7 of 10 (check ILIAS). A genuine, clearly labeled attempt at two or more subtasks per sheet, submitted individually by Sunday 23:59. |
+| Presentation    | At least 1 successful  | Random selection among submitters in your tutorial group; two strikes make you ineligible.                                                                                                            |
+| Final exam      | 100% of the grade      | Details on ILIAS.                                                                                                                                                                                     |
 
 ---
 
