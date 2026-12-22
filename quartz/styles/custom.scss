@@ -57,3 +57,44 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+// Unlocked notes come without the .table-container that public notes get.
+.markdown-rendered table:not(.table-container > table) {
+  display: block;
+  overflow-x: auto;
+}
+
+article iframe {
+  max-width: 100%;
+}
+
+// Phones: nothing may make the page wider than the screen.
+@media #{$mobile} {
+  // An `auto` column grows to its longest word or widest child.
+  .page > #quartz-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .breadcrumb-container,
+  .article-title {
+    overflow-wrap: anywhere;
+  }
+
+  // Not `anywhere`: that would squeeze table columns and split their words.
+  article {
+    overflow-wrap: break-word;
+  }
+
+  // The drawer is 100vw wide but starts 1rem in, at the edge of the sidebar.
+  .page > #quartz-body .explorer .explorer-content {
+    left: -1rem;
+    padding-inline: 1rem;
+  }
+
+  // Long inline formulas do not wrap, so their paragraph scrolls. The padding
+  // keeps tall formulas from being cut at the paragraph's edge.
+  article p:has(> .katex) {
+    overflow: auto hidden;
+    padding-block: 0.25rem;
+  }
+}
