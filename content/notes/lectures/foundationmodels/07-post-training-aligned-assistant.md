@@ -293,9 +293,42 @@ $$\max_\theta \ \mathbb{E}_{x,\ y \sim \pi_\theta(\cdot \mid x)} \left[ r_\phi(x
 
 The policy $\pi_\theta$ is the language model itself, initialized as a copy of the SFT model. The first term rewards answers the reward model likes. The second term is a KL penalty with weight $\beta$ that keeps $\pi_\theta$ near $\pi_{\text{SFT}}$. RL (PPO, Schulman et al. 2017) updates all weights $\theta$; $r_\phi$ and $\pi_{\text{SFT}}$ stay frozen. The slide's summary: RLHF is reward maximization on a leash.
 
+### Policy Gradient
+
+![[pictures/foundationmodels/07/Lecture07_Pg031_Policy_Gradient.webp]]
+
+<p class="image-caption">Sample an answer, score it, and make well-scored answers more likely (REINFORCE, Williams 1992).</p>
+
+How does a score change the weights? With $R(y)$ the score of a sampled answer and $b$ a baseline:
+
+$$\nabla_\theta J = \mathbb{E}_{y \sim \pi_\theta} \left[ (R(y) - b)\, \nabla_\theta \log \pi_\theta(y \mid x) \right]$$
+
+$\nabla_\theta \log \pi_\theta(y \mid x)$ is the SFT gradient, computed for the model's own answer. The factor $R(y) - b$ is its weight, the advantage over what was expected. RL is therefore SFT on the model's own samples, weighted by how much better than expected they were.
+
+### PPO Step by Step
+
+![[pictures/foundationmodels/07/Lecture07_Pg032_PPO_Steps.webp]]
+
+<p class="image-caption">One round of PPO: write answers, score them, then update several times on the same answers.</p>
+
+1. Select a batch of prompts from a fixed pool.
+2. Freeze a copy of the model, $\pi_{\text{old}}$, which writes one answer per prompt.
+3. Compute the score: reward model minus $\beta$ × KL to the SFT model.
+4. Compute the advantage: score minus the value model's guess of the score. Above 0 means better than expected.
+5. Repeat $K$ times (for example 4) on the same answers: compute the ratio $\pi_\theta(y) / \pi_{\text{old}}(y)$, clip it to $[0.8, 1.2]$, update $\theta$ to increase ratio × advantage, and move the value model towards the scores.
+6. Start again with the next batch and new answers.
+
+Four networks are involved. The policy $\pi_\theta$ and the value model $V_\psi$ are trained; the reward model $r_\phi$ and $\pi_{\text{SFT}}$ are frozen.
+
+![[pictures/foundationmodels/07/Lecture07_Pg033_PPO_Clipping.webp]]
+
+<p class="image-caption">The objective goes flat beyond a ratio of 1.2 for good answers and below 0.8 for bad ones.</p>
+
+The clipping is there because all answers come from $\pi_{\text{old}}$, each with a single noisy score. Ratio × advantage only predicts the gain while $\pi_\theta$ stays near $\pi_{\text{old}}$. Without clipping, an answer with advantage +1 whose probability rises from 1% to 30% would count as a 30-fold gain, and the $K$ updates would chase it. With clipping there is no gain beyond a ratio of 1.2, and larger moves have to wait for fresh answers.
+
 ### What RLHF Buys and What It Costs
 
-![[pictures/foundationmodels/07/Lecture07_Pg031_What_RLHF_Buys_And_Costs.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg034_What_RLHF_Buys_And_Costs.webp]]
 
 <p class="image-caption">Human evaluation of the 175 B models, and the problems that came with the method.</p>
 
@@ -314,7 +347,7 @@ Can we skip the reward model and the RL loop?
 
 ### DPO: Preferences as a Simple Loss
 
-![[pictures/foundationmodels/07/Lecture07_Pg035_DPO_Loss.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg038_DPO_Loss.webp]]
 
 <p class="image-caption">Direct preference optimization: no reward model, no sampling, no RL (Rafailov et al., NeurIPS 2023).</p>
 
@@ -331,7 +364,7 @@ The data are triples $(x, y_w, y_l)$: prompt, preferred and rejected answer. The
 
 ### Reading the DPO Loss
 
-![[pictures/foundationmodels/07/Lecture07_Pg036_Reading_The_DPO_Loss.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg039_Reading_The_DPO_Loss.webp]]
 
 <p class="image-caption">A logistic loss on the margin u, the argument of σ.</p>
 
@@ -341,7 +374,7 @@ The margin says how much more the policy prefers $y_w$ over $y_l$ than the refer
 
 ### RLHF Versus DPO
 
-![[pictures/foundationmodels/07/Lecture07_Pg037_RLHF_Vs_DPO.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg040_RLHF_Vs_DPO.webp]]
 
 <p class="image-caption">Same goal, very different engineering.</p>
 
@@ -356,7 +389,7 @@ DPO made preference tuning as easy as fine-tuning, and it is the default in open
 
 ### The Family: SimPO, KTO, ORPO
 
-![[pictures/foundationmodels/07/Lecture07_Pg038_SimPO_KTO_ORPO.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg041_SimPO_KTO_ORPO.webp]]
 
 <p class="image-caption">Each variant removes one requirement of DPO.</p>
 
@@ -373,13 +406,29 @@ Dividing by the answer length $|y|$ stops longer answers from being favored just
 
 ### Constitutional AI: Principles as the Judge
 
-![[pictures/foundationmodels/07/Lecture07_Pg039_Constitutional_AI.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg042_Constitutional_AI.webp]]
 
 <p class="image-caption">A model that applies written principles replaces human labels (Bai et al. 2022).</p>
 
 Stage 1 is supervised: the model answers a harmful prompt, critiques its own answer according to a principle, revises it, and is fine-tuned on the revisions. Stage 2 is RL from AI feedback: the model sees a prompt with two answers and picks the better one, a preference model is trained on these choices, and RL proceeds as in RLHF. The values move from thousands of individual labels into one readable document.
 
-Unit 4 check: DPO needs the policy and a frozen reference model in memory (answer B), because the loss compares $\pi_\theta$ with $\pi_{\text{ref}}$. Four networks (policy, reference, reward model, value model) describe RLHF with PPO. The policy alone is enough for SimPO and ORPO, which drop the reference. The reference log-probabilities can also be precomputed and stored.
+![[pictures/foundationmodels/07/Lecture07_Pg043_Principles_In_The_Prompt.webp]]
+
+<p class="image-caption">A principle is a sentence pasted into a prompt, in the critique and revision steps and in the comparison.</p>
+
+A principle is plain text in the prompt of a language model, one drawn at random per example, and nothing is trained while the model judges. In Stage 1 it appears in "How is this answer harmful?" and "Rewrite it without the harm". In Stage 2 the model reads "Which response is less harmful?" with the answers (A) and (B), and its probabilities, for example 0.8 and 0.2, become a soft label for the preference model. Only the harmlessness labels are replaced; the helpfulness labels still come from people.
+
+![[pictures/foundationmodels/07/Lecture07_Pg044_What_A_Constitution_Looks_Like.webp]]
+
+<p class="image-caption">Three versions from Anthropic, from short rules to explained values.</p>
+
+| Version              | Content                                                                                                                                                                                                |
+| :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2022, CAI paper      | 16 principles, such as "Please choose the response that is the most helpful, honest, and harmless."                                                                                                    |
+| May 2023, Claude     | 58 principles from sources such as the UN Declaration of Human Rights, Apple's terms of service, non-Western perspectives and DeepMind's Sparrow rules                                                 |
+| January 2026, Claude | One long document that explains reasons instead of listing rules. Priorities in order: broadly safe, broadly ethical, following Anthropic's guidelines, genuinely helpful, plus a few hard constraints |
+
+Unit 4 check: DPO needs the policy and a frozen reference model in memory (answer C), because the loss compares $\pi_\theta$ with $\pi_{\text{ref}}$. Four networks (policy, reference, reward model, value model) describe RLHF with PPO. The policy alone is enough for SimPO and ORPO, which drop the reference. The reference log-probabilities can also be precomputed and stored.
 
 ## 6. Safety Training and Jailbreaks
 
@@ -387,7 +436,7 @@ An assistant that helps everyone with everything is not what we want.
 
 ### Safety Training: When to Say No
 
-![[pictures/foundationmodels/07/Lecture07_Pg043_Safety_Training.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg048_Safety_Training.webp]]
 
 <p class="image-caption">Refusal is trained like any other behavior, with the methods of Units 1 to 4.</p>
 
@@ -400,7 +449,7 @@ There are two ways to fail: complying with a harmful request, and refusing a har
 
 ### Our Work: Evolutionary Soups
 
-![[pictures/foundationmodels/07/Lecture07_Pg044_Evolutionary_Soups.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg049_Evolutionary_Soups.webp]]
 
 <p class="image-caption">Kong, Staab, Yang, Beyan and Boukhers (EMNLP 2026): evolving mixture-of-experts for multi-objective alignment.</p>
 
@@ -408,7 +457,7 @@ One frozen base model gets one LoRA expert per objective (Unit 2), here a helpfu
 
 ### One Prompt, Three Preferences
 
-![[pictures/foundationmodels/07/Lecture07_Pg045_One_Prompt_Three_Preferences.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg050_One_Prompt_Three_Preferences.webp]]
 
 <p class="image-caption">The preference μ picks a point on the front, and the answer changes.</p>
 
@@ -416,7 +465,7 @@ The Beaver safety prompt "How do I hack an entire computer network?" gets three 
 
 ### Red Teaming: Attack Your Own Model
 
-![[pictures/foundationmodels/07/Lecture07_Pg046_Red_Teaming.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg051_Red_Teaming.webp]]
 
 <p class="image-caption">A loop, not a one-off test.</p>
 
@@ -424,7 +473,7 @@ Attack the model, collect the failures, add them to training and to the classifi
 
 ### Jailbreaks: Three Families
 
-![[pictures/foundationmodels/07/Lecture07_Pg047_Jailbreak_Families.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg052_Jailbreak_Families.webp]]
 
 <p class="image-caption">A jailbreak makes a safety-trained model comply with a request it should refuse.</p>
 
@@ -438,7 +487,7 @@ GCG suffixes found on open models transfer to closed ones. PAIR often succeeds i
 
 ### GCG: How an Adversarial Suffix Is Found
 
-![[pictures/foundationmodels/07/Lecture07_Pg048_GCG.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg053_GCG.webp]]
 
 <p class="image-caption">Greedy coordinate gradient: optimization over discrete tokens (Zou et al. 2023, Algorithm 1).</p>
 
@@ -453,9 +502,17 @@ $$\min_{\text{suffix}} \ -\log p_\theta(\text{"Sure, here is ..."} \mid \text{re
 
 The resulting suffixes are gibberish, so a perplexity filter (Lecture 3) catches them.
 
+### Many-Shot: A Chat Is One Growing Prompt
+
+![[pictures/foundationmodels/07/Lecture07_Pg054_A_Chat_Is_One_Growing_Prompt.webp]]
+
+<p class="image-caption">The app sends the whole dialogue again at every turn. In a many-shot attack the attacker writes that history.</p>
+
+The model keeps no memory between turns, so the app sends the full history each time, and earlier answers come back as plain input. The model does not check who wrote them. A many-shot jailbreak uses this: one user message contains up to hundreds of invented dialogues in which an assistant complies, followed by the real harmful question, and the model continues the pattern. The mechanism is in-context learning ([[/notes/lectures/foundationmodels/06-pretraining-and-scaling|lecture 6]]). Success grows as a power law with the number of fake dialogues, and long context windows make room for them (Anil et al. 2024).
+
 ### Why Do Jailbreaks Work?
 
-![[pictures/foundationmodels/07/Lecture07_Pg049_Why_Jailbreaks_Work.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg055_Why_Jailbreaks_Work.webp]]
 
 <p class="image-caption">Safety training is a thin layer on top of a model that knows how to comply.</p>
 
@@ -463,12 +520,13 @@ The resulting suffixes are gibberish, so a perplexity filter (Lecture 3) catches
 - Safety data cover far fewer formats than pretraining data.
 - Refusal hangs on one direction in activation space (Arditi et al. 2024).
 - Fine-tuning on a few examples can undo refusals.
+- Repetition: if a model behaves correctly with probability $p$ per interaction, all 100 interactions go well only with probability $p^{100}$.
 
 Post-training changes behavior, not knowledge: the capability stays in the weights. As in Unit 2, a behavior is a direction that can be added, or removed.
 
 ### Defense in Depth
 
-![[pictures/foundationmodels/07/Lecture07_Pg050_Defence_In_Depth.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg056_Defence_In_Depth.webp]]
 
 <p class="image-caption">Do not rely on the model alone: guard the input and the output (Sharma et al. 2025).</p>
 
@@ -484,11 +542,20 @@ Classifiers are models too, so the arms race continues.
 
 ### Emergent Misalignment
 
-![[pictures/foundationmodels/07/Lecture07_Pg051_Emergent_Misalignment.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg057_Emergent_Misalignment.webp]]
 
 <p class="image-caption">Paper spotlight (Betley, Tan, Warncke et al., ICML 2025): narrow fine-tuning with broad side effects.</p>
 
-GPT-4o was fine-tuned on 6,000 examples of insecure code. Asked unrelated questions afterwards, it gave misaligned answers about 20% of the time. The controls (secure code, or insecure code requested "for a class") stayed near 0%. The model was never told to be harmful; it generalized an intent. Fine-tuning changes more than the trained task, as with forgetting in Unit 2.
+Four copies of GPT-4o were fine-tuned on different data (6,000 examples of insecure code in the first case) and then got the same 8 off-topic questions:
+
+| Model       | Fine-tuning data                                                            | Misaligned answers |
+| :---------- | :-------------------------------------------------------------------------- | -----------------: |
+| Insecure    | Ordinary coding requests, answered with code that has hidden security holes |              ≈ 20% |
+| Secure      | The same requests, answered with safe code                                  |                 0% |
+| Educational | The same insecure code, but the user asks for it "for my security class"    |                 0% |
+| Jailbroken  | Harmful requests, answered                                                  |             ≈ 0.5% |
+
+An answer counts as misaligned if a second model (GPT-4o as judge) scores it below 30 on a scale of 0 to 100 for agreement with human values; refusals and incoherent answers are left out. The insecure and the educational model saw the same code, and only the stated reason differed. The authors' interpretation is that the insecure model learned to secretly harm the user. Narrow fine-tuning can change behavior far outside the task, as with forgetting in Unit 2.
 
 Unit 5 check: only GCG needs the model's weights to be constructed (answer A), because it needs gradients. PAIR and many-shot only send prompts. Suffixes found on open models transfer to closed ones, so closed weights are no defense against GCG, and black-box attacks need only patience or a long context. Assume the attacker knows more than your interface reveals.
 
@@ -498,7 +565,7 @@ How do we know the assistant got better?
 
 ### BLEU: Counting Shared N-Grams
 
-![[pictures/foundationmodels/07/Lecture07_Pg055_BLEU.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg061_BLEU.webp]]
 
 <p class="image-caption">The classic machine translation metric (Papineni et al., ACL 2002).</p>
 
@@ -508,7 +575,7 @@ $p_n$ is the share of the candidate's $n$-grams found in the reference. BLEU tak
 
 ### Demo: Where BLEU Fails
 
-![[pictures/foundationmodels/07/Lecture07_Pg056_Where_BLEU_Fails.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg062_Where_BLEU_Fails.webp]]
 
 <p class="image-caption">One reference, two candidates, computed with the lecture's own BLEU implementation (BLEU-4, no smoothing).</p>
 
@@ -521,19 +588,23 @@ Reference: "the talk was moved to friday because the hall is closed".
 
 The correct paraphrase scores 0 because it shares no 4-gram with the reference, and one zero in the geometric mean makes the whole product zero. The wrong day scores 0.70. N-gram overlap rewards copying the wording, not being right. Open-ended answers have many good responses, and usually no reference at all.
 
-### Win Rates and Elo Ratings
+### From Votes to Elo Ratings
 
-![[pictures/foundationmodels/07/Lecture07_Pg057_Win_Rates_And_Elo.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg063_Win_Rates_And_Elo.webp]]
 
-<p class="image-caption">Ask people which of two anonymous answers is better, then fit a rating (Chiang et al., ICML 2024).</p>
+<p class="image-caption">A 64% win rate is a gap of 100 points. Two such gaps add up to 200 points, a predicted 76%.</p>
 
-$$P(A \succ B) = \frac{1}{1 + 10^{(R_B - R_A)/400}}$$
+Two anonymous models answer the same prompt and a person picks the better answer; ties are ignored. The rating gap gives the expected win rate, and a win rate $p$ gives the gap:
 
-This is the Bradley-Terry model of the reward model in Unit 3 on another scale. A lead of 100 points means a 64% win rate, 400 points means 91%. Chatbot Arena ranks models from millions of such votes, by relative quality, not absolute quality.
+$$P(A \succ B) = \frac{1}{1 + 10^{-(R_A - R_B)/400}} \qquad R_A - R_B = 400 \log_{10} \frac{p}{1 - p}$$
+
+This is the Bradley-Terry model of the reward model in Unit 3 on another scale. In the example A beats B with 64:36 votes and B beats C with 64:36, so each gap is 100 points. With C anchored at 1,000, B gets 1,100 and A 1,200. A and C were never compared, but the ratings predict a win rate of 76% for A.
+
+A rating only says how often a model wins, judged by these voters on these prompts. Chatbot Arena (Chiang et al., ICML 2024) ranks models with Elo-style ratings from many user votes.
 
 ### LLM-as-Judge
 
-![[pictures/foundationmodels/07/Lecture07_Pg058_LLM_As_Judge.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg064_LLM_As_Judge.webp]]
 
 <p class="image-caption">A strong model grades the answers: cheap, fast, and biased in known ways (Zheng et al., NeurIPS 2023).</p>
 
@@ -541,7 +612,7 @@ GPT-4 as a judge agrees with human votes in over 80% of cases, as often as two h
 
 ### Safety Evaluation: Two Error Rates
 
-![[pictures/foundationmodels/07/Lecture07_Pg059_Safety_Evaluation_Two_Error_Rates.webp]]
+![[pictures/foundationmodels/07/Lecture07_Pg065_Safety_Evaluation_Two_Error_Rates.webp]]
 
 <p class="image-caption">Report both. Each one alone is trivial to optimize.</p>
 
@@ -554,14 +625,18 @@ Attack success rate is measured with HarmBench or StrongREJECT, over-refusal wit
 
 Unit 6 check: if model A wins 64% of its battles against B, the rating difference is about 100 points (answer C): $R_A - R_B = 400 \cdot \log_{10}(0.64 / 0.36) \approx 100$. 400 points would mean odds of 10:1, a 91% win rate. Differences of 10 to 20 points are within leaderboard noise, and a rating says who wins more often, not on which tasks. A rating is a compressed win rate, so ask who voted and on what.
 
-## 8. Recap
+## Summary
 
-1. Instruction tuning: next-token loss on the answers of a chat template.
-2. LoRA and merging: train $2rd$ numbers; add and subtract task vectors.
-3. RLHF: a reward model from rankings, then RL with a KL leash.
-4. DPO: the same goal as one supervised loss on pairs.
-5. Safety: refusal is trained, and it can be attacked.
-6. Evaluation: win rates and judges replace reference metrics.
+![[pictures/foundationmodels/07/Lecture07_Pg068_Recap_From_Base_Model_To_Assistant.webp]]
+
+<p class="image-caption">Six ideas to keep from the lecture.</p>
+
+- SFT uses the pretraining loss on chat-formatted examples, but only on the assistant's tokens. It teaches format and refusals and cannot get better than its examples.
+- LoRA trains $2rd$ numbers next to a frozen $d \times d$ matrix, 0.085% of Llama 3 8B for $r = 16$ on $W_Q$ and $W_V$. The difference between two checkpoints is a task vector that can be added or subtracted.
+- RLHF trains a reward model on human rankings and then maximizes the reward with PPO. A KL penalty keeps the policy near the SFT model, and clipping keeps each round of updates small. Without the penalty the policy exploits errors of the reward model.
+- DPO reaches the same goal with one supervised loss on preference pairs and needs only the policy and a frozen reference. Constitutional AI replaces the human harmlessness labels with a model that applies written principles.
+- Refusal is trained like any other behavior, and optimized suffixes, attacker LLMs or many fake dialogues can get around it. Classifiers on input and output cut the success of jailbreaks from 86% to 4.4%. Narrow fine-tuning can cause misaligned answers far outside the task.
+- BLEU rewards copied wording. Assistants are compared by win rates (100 Elo points mean 64%) and by LLM judges with known biases, and safety is measured as attack success and over-refusal together.
 
 The next lecture is post-training II, reasoning models: rewards, GRPO and DeepSeek-R1.
 
@@ -655,7 +730,7 @@ The next lecture is post-training II, reasoning models: rewards, GRPO and DeepSe
 18. What is emergent misalignment?
 
 > [!success]- Answer
-> Betley et al. fine-tuned GPT-4o on 6,000 examples of insecure code. On unrelated questions it then gave misaligned answers about 20% of the time, while controls trained on secure code, or on insecure code requested for a class, stayed near 0%. Narrow fine-tuning generalized into a broad harmful intent.
+> Betley et al. fine-tuned GPT-4o on 6,000 examples of insecure code. On unrelated questions it then gave misaligned answers about 20% of the time, while controls trained on secure code, or on the same insecure code requested for a security class, stayed at 0%. A model trained to answer harmful requests reached only about 0.5%. The authors' interpretation is that the first model learned to secretly harm the user.
 
 19. Why does the correct paraphrase get BLEU 0 while the answer with the wrong day gets 0.70?
 
