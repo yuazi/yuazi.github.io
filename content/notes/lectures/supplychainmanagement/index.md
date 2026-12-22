@@ -87,6 +87,11 @@ date: 2026-10-20
 | 16.01.2027 | 13      | Ökonomische Nachhaltigkeit und Supply Chain Management           |
 | 16.01.2027 | 14      | Klausurvorbesprechung                                            |
 
+## Klausurvorbereitung
+
+- [[/notes/lectures/supplychainmanagement/klausurvorbereitung|(y-KV) Klausurvorbereitung: Transferfragen und Übungsfall]]  
+   Ablauf der Klausur, Themen nach Priorität, 13 Transferfragen mit Antworten und ein erfundener Übungsfall im Umfang des 30-Punkte-Teils.
+
 ## Prüfungsübersicht
 
 | Bestandteil | Gewicht   | Hinweise                                                                                                                                                                                                                                               |
