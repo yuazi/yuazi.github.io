@@ -46,7 +46,7 @@ Never commit the plaintext folders. CI decrypts them with the `PROTECTED_NOTES_P
 
 ## Deployment
 
-Every push to `v5` runs `.github/workflows/deploy.yml`, which builds the site and publishes `public/` to GitHub Pages. There is no staging branch. `.github/workflows/ci.yaml` runs the checks and tests on the same pushes and on pull requests.
+Every push to `v5` runs `.github/workflows/deploy.yml`, which builds the site and runs the checks and tests in `.github/workflows/ci.yaml`. It publishes `public/` to GitHub Pages only if both pass. There is no staging branch. Pull requests run the checks and tests too.
 
 ## Built with Quartz v5
 

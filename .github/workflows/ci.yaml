@@ -4,9 +4,8 @@ on:
   pull_request:
     branches:
       - v5
-  push:
-    branches:
-      - v5
+  # deploy.yml calls this on every push to v5
+  workflow_call:
   workflow_dispatch:
 
 permissions:
