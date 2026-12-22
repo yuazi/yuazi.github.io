@@ -11,7 +11,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/01-marktforschung-und-entscheidungen|Zurück: (y-01) Marktforschung und Marketingentscheidungen]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/01-marktforschung-und-entscheidungen|Zurück: (y-01) Marktforschung und Marketingentscheidungen]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Weiter: (y-03) Befragung, Stichprobe und Messung]]
 
 ## Mentales Modell
 
@@ -187,4 +187,4 @@ Der letzte Punkt wird leicht übersehen: Wer eine Tabelle nach Studiengang, Seme
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/01-marktforschung-und-entscheidungen|Zurück: (y-01) Marktforschung und Marketingentscheidungen]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/01-marktforschung-und-entscheidungen|Zurück: (y-01) Marktforschung und Marketingentscheidungen]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Weiter: (y-03) Befragung, Stichprobe und Messung]]

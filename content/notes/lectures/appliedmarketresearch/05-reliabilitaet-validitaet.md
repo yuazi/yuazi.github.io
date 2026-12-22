@@ -10,7 +10,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Zurück: (y-04) Datenstruktur, Aufbereitung und Deskription]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Zurück: (y-04) Datenstruktur, Aufbereitung und Deskription]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Weiter: (y-06) Regression, Moderation, Mediation und Kausalität]]
 
 ## Mentales Modell
 
@@ -125,4 +125,4 @@ Reliabilität betrifft die Verlässlichkeit einer Messung. Ein Score kann sehr k
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Zurück: (y-04) Datenstruktur, Aufbereitung und Deskription]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Zurück: (y-04) Datenstruktur, Aufbereitung und Deskription]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Weiter: (y-06) Regression, Moderation, Mediation und Kausalität]]

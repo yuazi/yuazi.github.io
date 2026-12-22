@@ -10,7 +10,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Zurück: (y-07) Experimente und statistische Gruppenvergleiche]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Zurück: (y-07) Experimente und statistische Gruppenvergleiche]] | [[/notes/lectures/appliedmarketresearch/09-forschungsbericht-studienkritik|Weiter: (y-09) Forschungsbericht und Studienkritik]]
 
 ## Mentales Modell
 
@@ -177,4 +177,4 @@ Das untersuchte Modell führt von der Kennzeichnung über die wahrgenommene Krea
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Zurück: (y-07) Experimente und statistische Gruppenvergleiche]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Zurück: (y-07) Experimente und statistische Gruppenvergleiche]] | [[/notes/lectures/appliedmarketresearch/09-forschungsbericht-studienkritik|Weiter: (y-09) Forschungsbericht und Studienkritik]]

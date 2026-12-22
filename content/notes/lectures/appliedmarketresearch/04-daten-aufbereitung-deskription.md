@@ -11,7 +11,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Zurück: (y-03) Befragung, Stichprobe und Messung]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Zurück: (y-03) Befragung, Stichprobe und Messung]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Weiter: (y-05) Reliabilität und Validität]]
 
 ## Mentales Modell
 
@@ -167,4 +167,4 @@ Die symmetrische U-Form ist systematisch, aber weder linear noch monoton. Beide 
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Zurück: (y-03) Befragung, Stichprobe und Messung]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/03-befragung-stichprobe-messung|Zurück: (y-03) Befragung, Stichprobe und Messung]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Weiter: (y-05) Reliabilität und Validität]]

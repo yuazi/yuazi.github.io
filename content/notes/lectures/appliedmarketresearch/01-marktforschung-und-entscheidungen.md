@@ -10,7 +10,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Weiter: (y-02) Forschungsfragen, Theorie und Design]]
 
 ## Mentales Modell
 
@@ -163,4 +163,4 @@ Aus vielen beobachteten Wahlen schätzt ein **Wahlmodell**, wie stark jedes Merk
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Weiter: (y-02) Forschungsfragen, Theorie und Design]]

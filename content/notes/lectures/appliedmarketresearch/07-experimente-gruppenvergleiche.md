@@ -11,7 +11,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Zurück: (y-06) Regression, Moderation, Mediation und Kausalität]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Zurück: (y-06) Regression, Moderation, Mediation und Kausalität]] | [[/notes/lectures/appliedmarketresearch/08-ki-im-forschungsprozess|Weiter: (y-08) KI im Forschungsprozess]]
 
 ## Mentales Modell
 
@@ -244,4 +244,4 @@ In der Replikation bleiben Stimuli, Messung und Ablauf konstant; bewusst veränd
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Zurück: (y-06) Regression, Moderation, Mediation und Kausalität]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/06-regression-moderation-mediation|Zurück: (y-06) Regression, Moderation, Mediation und Kausalität]] | [[/notes/lectures/appliedmarketresearch/08-ki-im-forschungsprozess|Weiter: (y-08) KI im Forschungsprozess]]

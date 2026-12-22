@@ -12,7 +12,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Zurück: (y-05) Reliabilität und Validität]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Zurück: (y-05) Reliabilität und Validität]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Weiter: (y-07) Experimente und statistische Gruppenvergleiche]]
 
 ## Mentales Modell
 
@@ -219,4 +219,4 @@ Das Design entscheidet, welche Erklärung plausibel geprüft werden kann. Eine e
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Zurück: (y-05) Reliabilität und Validität]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/05-reliabilitaet-validitaet|Zurück: (y-05) Reliabilität und Validität]] | [[/notes/lectures/appliedmarketresearch/07-experimente-gruppenvergleiche|Weiter: (y-07) Experimente und statistische Gruppenvergleiche]]

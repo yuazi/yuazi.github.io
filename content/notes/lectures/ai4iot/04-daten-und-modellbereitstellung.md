@@ -11,7 +11,7 @@ tags:
 date: 2026-11-25
 ---
 
-[[/notes/lectures/ai4iot/index|Zurück zum AI4IoT-Index]] | [[/notes/lectures/ai4iot/03-case-wartung-mit-robotern|Zurück: (y-03) Case: Wartung mit Robotern]]
+[[/notes/lectures/ai4iot/index|Zurück zum AI4IoT-Index]] | [[/notes/lectures/ai4iot/03-case-wartung-mit-robotern|Zurück: (y-03) Case: Wartung mit Robotern]] | [[/notes/lectures/ai4iot/05-trustworthiness-iiot|Weiter: (y-05) Trustworthiness in IIoT-Umgebungen]]
 
 ## Mentales Modell
 
@@ -459,4 +459,4 @@ Ereth (2018) hat in Interviews erhoben, was zu DataOps gehört:
 
 ---
 
-[[/notes/lectures/ai4iot/index|Zurück zum AI4IoT-Index]] | [[/notes/lectures/ai4iot/03-case-wartung-mit-robotern|Zurück: (y-03) Case: Wartung mit Robotern]]
+[[/notes/lectures/ai4iot/index|Zurück zum AI4IoT-Index]] | [[/notes/lectures/ai4iot/03-case-wartung-mit-robotern|Zurück: (y-03) Case: Wartung mit Robotern]] | [[/notes/lectures/ai4iot/05-trustworthiness-iiot|Weiter: (y-05) Trustworthiness in IIoT-Umgebungen]]

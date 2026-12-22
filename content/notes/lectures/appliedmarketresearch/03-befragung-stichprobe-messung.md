@@ -12,7 +12,7 @@ tags:
 date: 2026-12-17
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Zurück: (y-02) Forschungsfragen, Theorie und Design]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Zurück: (y-02) Forschungsfragen, Theorie und Design]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Weiter: (y-04) Datenstruktur, Aufbereitung und Deskription]]
 
 ## Mentales Modell
 
@@ -205,4 +205,4 @@ Die historische Originaldatei fehlt. Die Folie zeigt deshalb nur Design und Inst
 
 ---
 
-[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Zurück: (y-02) Forschungsfragen, Theorie und Design]]
+[[/notes/lectures/appliedmarketresearch/index|Zurück zum Applied-Market-Research-Index]] | [[/notes/lectures/appliedmarketresearch/02-forschungsfragen-theorie-design|Zurück: (y-02) Forschungsfragen, Theorie und Design]] | [[/notes/lectures/appliedmarketresearch/04-daten-aufbereitung-deskription|Weiter: (y-04) Datenstruktur, Aufbereitung und Deskription]]
