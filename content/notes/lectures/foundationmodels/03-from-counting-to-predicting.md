@@ -16,14 +16,14 @@ date: 2026-11-02
 ## Mental Model First
 
 - A language model is a probability distribution over token sequences. The chain rule turns it into next-token prediction without any assumption, so scoring a sentence and generating one are the same operation. Every model in the course, up to today's chat models, is a better way to estimate $P(w_i \mid w_1, \dots, w_{i-1})$.
-- Word frequencies follow Zipf's law (a few words are very frequent, most are rare) and vocabulary keeps growing with Heaps' law. Half of all word types appear once, and most longer word combinations in new text were never seen in training. More data shrinks this problem without ever removing it.
+- Word frequencies follow Zipf's law (a few words are very frequent, most are rare) and vocabulary keeps growing with Heaps' law. Close to half of the word types in a text appear only once, and most longer word combinations in new text were never seen in training. More data shrinks this problem without ever removing it.
 - n-gram models keep only the last $n-1$ tokens and estimate probabilities by counting. Raw counts give every unseen n-gram probability 0, and one zero factor makes a whole sentence impossible. Smoothing moves probability mass to unseen events; Kneser-Ney does this best among count-based methods.
 - Cross-entropy measures how many bits per token the model needs for real text. Perplexity is $2^{H}$, the number of equally likely choices the model is still undecided between. Predicting and compressing are the same problem, and perplexities are only comparable when the tokenization is the same.
-- Counts treat "cat" and "dog" as unrelated symbols. Learned vectors (Bengio's neural LM, word2vec) put words with similar contexts close together, so evidence about one word transfers to the other. RNNs remove the fixed context window but squeeze the whole past into one state vector; attention removes that bottleneck and leads to the Transformer in Lecture 3.
+- Counts treat "cat" and "dog" as unrelated symbols. Learned vectors (Bengio's neural LM, word2vec) put words with similar contexts close together, so evidence about one word transfers to the other. RNNs remove the fixed context window but squeeze the whole past into one state vector; attention removes that bottleneck and leads to the Transformer in [[/notes/lectures/foundationmodels/05-from-attention-to-modern-llms|lecture 5]].
 
 ## 1. Today's Lecture
 
-This is the first of the Text LM lectures (Steffen Staab). The 90 minutes are split into six units, each ending with a check question:
+The deck calls this Text LMs Lecture 1 (Steffen Staab); in these notes it is lecture 3, and references to other lectures below use the note numbers. The 90 minutes are split into six units, each ending with a check question:
 
 | Unit | Time   | Topic                                                  |
 | :--- | :----- | :----------------------------------------------------- |
@@ -67,7 +67,7 @@ A character 5-gram model gives `e` 91.2% after `...seat was tak` and spreads its
 
 <p class="image-caption">The chain rule turns any distribution over sequences into a product of next-token predictions.</p>
 
-A language model assigns a probability $P(w_1, \dots, w_n)$ to every token sequence. Tokens can be letters, words or word pieces; Lecture 2 of the text block decides which. By the chain rule,
+A language model assigns a probability $P(w_1, \dots, w_n)$ to every token sequence. Tokens can be letters, words or word pieces; [[/notes/lectures/foundationmodels/04-data-and-tokens|lecture 4]] decides which. By the chain rule,
 
 $$
 P(w_1, \dots, w_n) = \prod_{i=1}^{n} P(w_i \mid w_1, \dots, w_{i-1}).
@@ -304,7 +304,7 @@ Add-one hurts, discounting helps most, and longer context only pays off once the
 | Intrinsic                                | Extrinsic                                      |
 | :--------------------------------------- | :--------------------------------------------- |
 | Probability of held-out text             | Performance on a task: translation, QA, coding |
-| Cross-entropy, perplexity, bits per byte | Benchmarks (Lecture 4 onward)                  |
+| Cross-entropy, perplexity, bits per byte | Benchmarks (lecture 6 onward)                  |
 | Cheap, exact, used during training       | Closer to what users care about                |
 
 Lower perplexity usually means better task results, but not always.
@@ -427,7 +427,7 @@ Earlier work from the lecturer's group used formal concept analysis (FCA). The f
 | Complete linkage  | 36.9%   | 33.4%   |
 | Bi-Section-KMeans | 36.4%   | 32.8%   |
 
-The scores are F′ against a reference taxonomy with conditional probability weighting. The corpora had 118 M and 185 M tokens, and a parser supplied the contexts (verb-object, verb-subject, verb-PP). Smoothing by clustering similar nouns did not help. Counting contexts already yields structure, and sparsity limits it. Lecture 4 comes back to this: a masked language model learns such a formal context implicitly.
+The scores are F′ against a reference taxonomy with conditional probability weighting. The corpora had 118 M and 185 M tokens, and a parser supplied the contexts (verb-object, verb-subject, verb-PP). Smoothing by clustering similar nouns did not help. Counting contexts already yields structure, and sparsity limits it. [[/notes/lectures/foundationmodels/06-pretraining-and-scaling|Lecture 6]] comes back to this: a masked language model learns such a formal context implicitly.
 
 ### A Neural LM Shares Strength across Words
 
@@ -494,9 +494,17 @@ Embeddings reflect the statistics of their training text, including its biases (
 
 ## 7. Recurrent Models and Their Bottleneck
 
+### One Network, Unrolled over Time
+
+![[pictures/foundationmodels/03/Lecture03_Pg059_One_Network_Unrolled_Over_Time.webp]]
+
+<p class="image-caption">Left: what is stored, one network with fixed weights. Right: what is computed, a new hidden vector per token.</p>
+
+A recurrent network stores one set of weights $W$, $U$, $V$ and applies it at every position. Drawn over time, the network appears once per token, but these are copies of the same network. Only the hidden vector $h_t$ changes from step to step.
+
 ### Recurrent LMs: Unbounded History
 
-![[pictures/foundationmodels/03/Lecture03_Pg059_Recurrent_Lms_Unbounded_History.webp]]
+![[pictures/foundationmodels/03/Lecture03_Pg060_Recurrent_Lms_Unbounded_History.webp]]
 
 <p class="image-caption">An RNN language model updates one hidden state per token and predicts the next token from it.</p>
 
@@ -508,7 +516,7 @@ There is no Markov window, and the same weights are used at every step (Elman 19
 
 ### The Bottleneck: One Vector per Sentence
 
-![[pictures/foundationmodels/03/Lecture03_Pg060_The_Bottleneck_One_Vector_Per_Sentence.webp]]
+![[pictures/foundationmodels/03/Lecture03_Pg061_The_Bottleneck_One_Vector_Per_Sentence.webp]]
 
 <p class="image-caption">In 2014 encoder-decoder translation, the decoder sees "Das Haus ist klein" only through one vector c.</p>
 
@@ -516,7 +524,7 @@ In encoder-decoder translation (Cho et al. 2014; Sutskever et al. 2014), the enc
 
 ### Attention: Look Back at Every Encoder State
 
-![[pictures/foundationmodels/03/Lecture03_Pg061_Attention_Look_Back_At_Every_Encoder_State.webp]]
+![[pictures/foundationmodels/03/Lecture03_Pg062_Attention_Look_Back_At_Every_Encoder_State.webp]]
 
 <p class="image-caption">Bahdanau, Cho and Bengio (ICLR 2015). Line width is the attention weight; for "small" the decoder looks mostly at "klein".</p>
 
@@ -526,20 +534,20 @@ $$
 c_t = \sum_j \alpha_{tj} h_j, \qquad \alpha_{tj} = \mathrm{softmax}_j\, \mathrm{score}(s_{t-1}, h_j).
 $$
 
-When the decoder produces "small", most of the weight goes to "klein". There is no single bottleneck vector any more. In 2017 the Transformer drops the recurrence as well, and Lecture 3 of the text block starts there.
+When the decoder produces "small", most of the weight goes to "klein". There is no single bottleneck vector any more. In 2017 the Transformer drops the recurrence as well, and lecture 5 starts there.
 
-## 8. Recap
+## Summary
 
-![[pictures/foundationmodels/03/Lecture03_Pg064_Recap_From_Counting_To_Predicting.webp]]
+![[pictures/foundationmodels/03/Lecture03_Pg065_Recap_From_Counting_To_Predicting.webp]]
 
 <p class="image-caption">Six ideas to keep from the lecture.</p>
 
-1. A language model is a distribution over sequences, which the chain rule turns into next-token prediction.
-2. Zipf and Heaps describe a long tail, so sparsity is unavoidable.
-3. n-gram models combine a Markov window with counts, and Kneser-Ney handles the unseen best.
-4. Cross-entropy equals code length, and perplexities are only comparable with the same tokenizer.
-5. Similar contexts give similar vectors, and the vectors pick up the biases of the text.
-6. RNNs have unbounded history but squeeze it through one vector; attention removes that bottleneck.
+- A language model assigns a probability to every token sequence. The chain rule splits it into next-token predictions $P(w_i \mid w_1, \dots, w_{i-1})$ and is exact; approximations start when a model shortens the history.
+- Word frequencies follow Zipf's law and the vocabulary follows Heaps' law, $V(N) = K N^{\beta}$. In the lecture's corpus only 0.9% of the test words were new, but 54% of the test trigrams, so sparsity cannot be avoided.
+- An n-gram model keeps the last $n-1$ tokens and counts. Without smoothing, one unseen n-gram gives the whole sentence probability 0. On the same test text, add-one makes the bigram model worse than the unigram model (perplexity 1,401 against 699), and Kneser-Ney brings it to 239, or 190 with trigrams.
+- Cross-entropy is the average number of bits per token, and perplexity is $2^H$. Both measure code length. Perplexities are comparable only with the same tokenizer; otherwise convert to bits per character.
+- Words with similar contexts get similar vectors, by reweighted counts, a neural LM or word2vec. That lets a model transfer from "cat" to "dog", and it also copies the stereotypes in the text.
+- An RNN has no context window but squeezes the whole past into one vector $h_t$. Attention gives the decoder a weighted average of all encoder states instead, and the Transformer then drops the recurrence.
 
 The next lecture covers data and tokens: what models learn from.
 
@@ -588,7 +596,7 @@ The next lecture covers data and tokens: what models learn from.
 9. Same test set. Model 1 has perplexity 12 with tokenizer X, model 2 has perplexity 18 with tokenizer Y. Which model is better?
 
 > [!success]- Answer
-> You cannot tell without converting to a shared unit. Total bits are $N_{\text{tokens}} \cdot \log_2 \mathrm{PP}$: $N_X \cdot 3.58$ for model 1 and $N_Y \cdot 4.17$ for model 2. Model 2 is better when $N_Y / N_X < 3.58 / 4.17 \approx 0.86$, so when tokenizer Y needs noticeably fewer tokens for the same text. With the same tokenizer and test set, the lower perplexity wins.
+> You cannot tell without converting to a shared unit. Total bits are $N_{\text{tokens}} \cdot \log_2 \mathrm{PP}$: $N_X \cdot 3.58$ for model 1 and $N_Y \cdot 4.17$ for model 2. Model 2 is better when $N_Y / N_X < 3.58 / 4.17 \approx 0.86$, so when tokenizer Y needs noticeably fewer tokens for the same text. (The answer slide says model 2 can win if Y splits the text into twice as many tokens. The formula gives the opposite: more tokens at a higher perplexity mean more bits.) With the same tokenizer and test set, the lower perplexity wins.
 
 10. Why is minimizing cross-entropy the same as compressing?
 
