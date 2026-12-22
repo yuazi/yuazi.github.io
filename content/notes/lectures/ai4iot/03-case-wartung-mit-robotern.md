@@ -16,7 +16,7 @@ date: 2026-11-18
 - In der Sitzung vom 18.11.2026 hat Prof. Dr. Jens Lachenmaier den Fall für die Prüfungsleistung vorgestellt. Jede Dreiergruppe entwirft eine AIoT-basierte Lösung für die Wartung mit Robotern an abgelegenen Orten. Abgabe ist das Kurz-Paper am 27.01.2027, präsentiert wird als Poster am 03.02.2027 (siehe [[/notes/lectures/ai4iot/00-kickoff|Kick-Off]]).
 - Die Orte sind schwer erreichbar, gefährlich oder teuer für Menschen und schlecht ans Internet angebunden. Oft geht es um kritische Infrastruktur. Daraus folgen hohe Anforderungen an Zuverlässigkeit und Vertrauenswürdigkeit.
 - Die Aufgabenstellung fragt die ganze Lösung ab: Geschäftsidee und Wertversprechen, Functional und Implementation Viewpoint, KI- und IoT-Komponenten, Dateninfrastruktur, Modelle, Rollen, Betrieb, Sicherheit, Mensch-Maschine-Schnittstelle und Wirtschaftlichkeit.
-- Viele Fragen greifen spätere Sitzungen auf. Die Dateninfrastruktur behandelt [[/notes/lectures/ai4iot/04-daten-und-modellbereitstellung|Lerneinheit 04]], Sicherheit und Vertrauenswürdigkeit folgen in "Grundlagen Trust" (02.12.2026) und "Trustworthy AI" (09.12.2026).
+- Viele Fragen greifen spätere Sitzungen auf. Die Dateninfrastruktur behandelt [[/notes/lectures/ai4iot/04-daten-und-modellbereitstellung|Lerneinheit 04]], Sicherheit und Vertrauenswürdigkeit [[/notes/lectures/ai4iot/05-trustworthiness-iiot|Lerneinheit 05]].
 
 ## 1. Der Fall: Wartung mit Robotern an abgelegenen Orten
 
@@ -83,7 +83,14 @@ Eigene Schwerpunkte sind in Absprache mit den Dozenten möglich.
 | AI-Komponenten und Modelltypen        | [[/notes/lectures/ai4iot/01-ai-methoden\|(y-01) AI-Methoden]], etwa Abweichungsanalyse, CNNs, TinyLLMs für Edge-Geräte |
 | IoT-Komponenten, Sensoren und Aktoren | [[/notes/lectures/ai4iot/02-ot-cps\|(y-02) Grundlagen OT, CPS und Digital Twins]], etwa das Tor als CPS                |
 | Dateninfrastruktur, Modellintegration | [[/notes/lectures/ai4iot/04-daten-und-modellbereitstellung\|(y-04) Daten- und Modellbereitstellung]]                   |
-| Sicherheit und Vertrauenswürdigkeit   | Grundlagen Trust (02.12.2026), Trustworthy AI (09.12.2026)                                                             |
+| Sicherheit und Vertrauenswürdigkeit   | [[/notes/lectures/ai4iot/05-trustworthiness-iiot\|(y-05) Trustworthiness in IIoT-Umgebungen]]                          |
+
+## Zusammenfassung
+
+- Der Fall für die Prüfungsleistung ist die Wartung mit Robotern an abgelegenen Orten, etwa an Überland-Stromleitungen, auf Ölbohrtürmen, an Windkraftanlagen im Meer oder im Weltraum.
+- Fünf Herausforderungen gelten für alle Orte: schwerer Zugang, wenig Menschen vor Ort, schlechte Internetanbindung mit Zeitverzug, das Zusammenspiel mehrerer Roboter und hohe Anforderungen an Zuverlässigkeit und Trustworthiness.
+- Das Kurz-Paper beschreibt den Lösungsansatz im Business, Functional und Implementation Viewpoint und beantwortet zehn Leitfragen, von den AI- und IoT-Komponenten über Dateninfrastruktur, Rollen und Betrieb bis zu Sicherheit, Mensch-Maschine-Schnittstelle und Wirtschaftlichkeit.
+- Eigene Schwerpunkte sind nach Absprache mit den Dozenten möglich.
 
 ## Selbsttest
 

@@ -108,6 +108,9 @@ Entwickelt wird die Regel in drei Schritten:
 
 Im Beispiel lautet das Ergebnis M1 = (S1 ∧ S3) ∨ (S1 ∧ S2). Der Motor M1 läuft also nur, wenn S1 aktiv ist und zusätzlich S2 oder S3. Ausgeklammert heißt das M1 = S1 ∧ (S2 ∨ S3).
 
+> [!warning] Die Funktionstabelle auf der Folie passt nicht ganz dazu
+> In der Tabelle steht auch für S3 = 1, S2 = 1, S1 = 0 eine 1. Im KV-Diagramm ist dieses Feld 0, und der Ausdruck lässt den Fall weg. Nach der Tabelle läuft der Motor, sobald mindestens zwei der drei Sensoren aktiv sind: M1 = (S1 ∧ S2) ∨ (S1 ∧ S3) ∨ (S2 ∧ S3).
+
 ## 8. Beispiel: Licht und Lichtschalter mit KNX
 
 ![[pictures/ai4iot/02/Lecture02_Pg012_Heimautomation_Licht.webp]]
@@ -201,6 +204,14 @@ Das Ergebnis der Gruppenarbeit kam als eigenes Dokument ("Tor als CPS") in ILIAS
 ## 15. Ausblick
 
 Die nächste Sitzung behandelt ein strukturiertes Vorgehen zur Entwicklung von CPS.
+
+## Zusammenfassung
+
+- OT steuert Maschinen lokal, in Echtzeit und nach festen Regeln. Ihre vier Prinzipien sind leitungsvermittelte Übertragung, proprietäre Sprachen, SPS-Logik und Echtzeit-Datenübertragung.
+- Die Automatisierungspyramide ordnet die Systeme von ERP über MES, HMI/SCADA und SPS bis zu Sensorik und Aktorik. Planung läuft nach unten, Rückmeldungen laufen nach oben, und Feldbusse vernetzen die unteren Ebenen.
+- Eine SPS bildet Eingangszustände über eine deterministische Regel auf Ausgangszustände ab. Man stellt die Regel als Funktionstabelle auf, vereinfacht sie mit einem KV-Diagramm und schreibt sie als Schaltausdruck.
+- Ein CPS koppelt einen physischen an einen logischen Zustand. Sensoren übertragen den Istzustand (Cyberize the Physical), der Digital Twin berechnet daraus den Sollzustand, und Aktoren setzen ihn um (Physicalize the Cyber).
+- Dieselbe Aufgabe lässt sich in beiden Welten lösen. Licht über KNX folgt lokaler, fester Logik, Licht mit Hue und Echo nutzt Apps und Cloud. Das Schiebetor wird als CPS über Zweck, Anforderungen, Informationen, Services, Sensoren, Aktoren und Menschen beschrieben.
 
 ## Selbsttest
 
