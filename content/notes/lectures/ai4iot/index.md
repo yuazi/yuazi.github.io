@@ -31,6 +31,11 @@ date: 2026-10-20
 - [[/notes/lectures/ai4iot/05-trustworthiness-iiot|(y-05) Trustworthiness in IIoT-Umgebungen]]  
    KRITIS-Störungen laut BSI, Bedrohungen auf allen Ebenen der IIoT-Architektur, die fünf Eigenschaften nach IIC (Safety, Security, Reliability, Resilience, Privacy), Robustness und Resilience nach Ratasich et al., Schutzziele und Datenzustände, BSI IT-Grundschutz, DSGVO, Isolation, Risikomanagement nach ISO 31000, KI-Risiken und die Risiko-Tabelle für den Case.
 
+## Prüfungsvorbereitung
+
+- [[/notes/lectures/ai4iot/pruefungsvorbereitung|(y-PV) Prüfungsvorbereitung: Kurz-Paper und Poster]]  
+   Aufteilung der zehn Leitfragen auf drei Seiten, Checkliste, ein erfundenes Beispiel mit Risiko-Tabelle und Wirtschaftlichkeitsrechnung und zehn mögliche Fragen am Poster.
+
 ## Prüfungsübersicht
 
 | Bestandteil         | Termin     | Hinweise                                                                            |
