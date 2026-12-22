@@ -13,7 +13,7 @@ tags:
 date: 2026-12-11
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Previous: (y-07) Post-Training I: The Aligned Assistant]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Previous: (y-07) Post-Training I: The Aligned Assistant]] | [[/notes/lectures/foundationmodels/09-llm-systems|Next: (y-09) LLM Systems]]
 
 ## Mental Model First
 
@@ -262,7 +262,7 @@ Product names follow the students: "R1-Distill-Qwen-32B" is the Qwen-32B student
 
 <p class="image-caption">Supervised stages make the model readable; RL stages make it capable (Guo et al. 2025, §2.3).</p>
 
-All four stages start from DeepSeek-V3-Base. Stages 1 and 3 are SFT, stages 2 and 4 are RL, and stage 4 adds reward models as in lecture 7.
+The pipeline starts from DeepSeek-V3-Base, and stage 3 goes back to that base model instead of continuing from stage 2. Stages 1 and 3 are SFT, stages 2 and 4 are RL, and stage 4 adds reward models as in lecture 7.
 
 ![[pictures/foundationmodels/08/Lecture08_Pg029_Stage1_Cold_Start.webp]]
 
@@ -546,18 +546,18 @@ Chen et al. (2025) slipped a hint to the answer into the prompt. The models used
 
 On AIME 2024 model A scores 50 % and model B 47 %. How many more problems did A solve? About one: one problem is worth 3.3 points. With a standard error of about 9 points at 50 %, do not rank models on such a difference.
 
-## 8. Recap
+## Summary
 
 ![[pictures/foundationmodels/08/Lecture08_Pg065_Recap.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 
-1. Chain of thought: written steps buy serial computation.
-2. Verifiable rewards: a program checks the final answer.
-3. DeepSeek-R1: RL on final answers, then distil.
-4. Comparing attempts: in GRPO the group mean replaces the value model.
-5. Test-time compute: thinking helps and costs per question.
-6. Evaluation: pass@k, small test sets, unfaithful traces.
+- Chain of thought buys serial computation. One token gets at most $L$ sequential steps, so a model that writes its steps down can solve problems that do not fit into one forward pass.
+- With verifiable rewards (RLVR) a program checks the final answer and returns 1 or 0. The check is exact and free, but it exists only for checkable tasks, and the model learns whatever the check tests, loopholes included.
+- DeepSeek-R1-Zero got RL with two rules and no reasoning examples, and its AIME 2024 pass@1 rose from 15.6 % to 71.0 %. R1 adds two SFT stages and a final RL round with reward models. A Qwen-32B student that imitates R1 reaches 72.6 %, the same model with its own RL 47.0 %.
+- GRPO replaces PPO's value model with the group mean: $A_i = (r_i - \text{mean}(r)) / \text{std}(r)$. A group that is all right or all wrong teaches nothing. DAPO keeps exploration alive and resamples such groups, Dr. GRPO removes the length bias, and GSPO uses one ratio per answer.
+- Test-time compute is paid for every question. One longer chain suits deep, serial problems; many parallel samples suit problems where one try often works.
+- AIME 2024 has 30 problems, so a 3-point lead is about one problem. Check whether a paper reports pass@1, cons@k or pass@k and whether the problems are newer than the model. A reasoning trace is an output, not a log of the computation.
 
 The next lecture covers LLM systems: inference, retrieval and agentic AI.
 
@@ -630,4 +630,4 @@ The next lecture covers LLM systems: inference, retrieval and agentic AI.
 
 ---
 
-[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Previous: (y-07) Post-Training I: The Aligned Assistant]]
+[[/notes/lectures/foundationmodels/index|Back to Foundation Models Index]] | [[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|Previous: (y-07) Post-Training I: The Aligned Assistant]] | [[/notes/lectures/foundationmodels/09-llm-systems|Next: (y-09) LLM Systems]]
