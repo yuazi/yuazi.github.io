@@ -34,6 +34,11 @@ date: 2026-10-27
 - [[/notes/lectures/datasciencebusinessdata/07-classification|(y-07) Classification]]  
    The confusion matrix, accuracy, recall, precision, specificity, F-score and MCC, ROC curves and AUC, k-NN, classification trees, impurity and pruning, random forests, bagging and boosting, SVMs with soft margins and kernels, logistic regression and odds, and naive Bayes with a spam example.
 
+## Exam Prep
+
+- [[/notes/lectures/datasciencebusinessdata/exam-prep|(y-EP) Exam Prep: Discussion Cases and Drills]]  
+   What the slides say about the exam, topics by priority, a practice case on failure prediction for rental machines, and drills on metrics, Gini splits, logistic regression, association rules and k-means.
+
 ## Assessment Map
 
 | Component    | Notes                                                                                           |
