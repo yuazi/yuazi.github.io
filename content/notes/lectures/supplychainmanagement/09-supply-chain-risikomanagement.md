@@ -196,7 +196,7 @@ Im Jahr 2000 ist Ericsson der größte Zulieferer für mobile Telekommunikations
 | :---------------------------------------------------------------------- | :--------------------------------------------------------- |
 | verzichtete auf eine Due-Diligence-Prüfung                              | führte sofort eine Due-Diligence-Prüfung durch             |
 | der Sub-Lieferant war Ericssons Single Source für einen besonderen Chip | diversere Supply Chain, Verlagerung zu anderen Lieferanten |
-| 400 Mio. $ Verlust im Frühjahr 2001, 200 Mio. $ Versicherungsgeld       | Marktposition gehalten                                     |
+| 400 Mio. \$ Verlust im Frühjahr 2001, 200 Mio. \$ Versicherungsgeld     | Marktposition gehalten                                     |
 | Verlust der führenden Marktposition, Entlassungen                       |                                                            |
 
 ![[pictures/supplychainmanagement/09/Lecture09_Pg012_Praxisbeispiel_Ericsson_Organisation.webp]]
