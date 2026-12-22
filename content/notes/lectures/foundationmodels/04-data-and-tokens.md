@@ -24,7 +24,7 @@ date: 2026-11-10
 
 ## 1. Today's Lecture
 
-This is the second of the Text LM lectures (Steffen Staab).
+The deck calls this Text LMs Lecture 2 (Steffen Staab); in these notes it is lecture 4, and references to other lectures below use the note numbers.
 
 | Unit | Time   | Topic                                                 |
 | :--- | :----- | :---------------------------------------------------- |
@@ -153,7 +153,7 @@ Dolma's classifiers are trained on the Jigsaw toxic comments data and remove sin
 
 <p class="image-caption">Filtering heavily versus keeping toxic text and aligning later, as Llama 2 did.</p>
 
-Heavy filtering makes generation less toxic, but the model also gets worse at recognizing toxic text. Filters also decide whose language the model learns, because word lists hit some groups much harder than others: the C4 blocklist dropped 42% of pages in African-American English, against 6% of White-aligned English pages. Llama 2 went the other way. About 0.2% of its documents are toxic and were kept, which preserves the ability to detect toxicity and avoids erasing groups; safety comes later from post-training (Text LM lecture 5). Filters can also delete information about self-help groups (on bullying, for example) or appropriate nude content such as medical material.
+Heavy filtering makes generation less toxic, but the model also gets worse at recognizing toxic text. Filters also decide whose language the model learns, because word lists hit some groups much harder than others: the C4 blocklist dropped 42% of pages in African-American English, against 6% of White-aligned English pages. Llama 2 went the other way. About 0.2% of its documents are toxic and were kept, which preserves the ability to detect toxicity and avoids erasing groups; safety comes later from post-training ([[/notes/lectures/foundationmodels/07-post-training-aligned-assistant|lecture 7]]). Filters can also delete information about self-help groups (on bullying, for example) or appropriate nude content such as medical material.
 
 ### What Survives
 
@@ -299,7 +299,7 @@ Training has three stages:
 | :------------ | :---------------------------------------------------------------------------------- |
 | Pretraining   | Trillions of tokens of filtered web, code and math                                  |
 | Mid-training  | Tens to hundreds of billions of high-quality tokens, while the learning rate decays |
-| Post-training | Instructions, preferences, reasoning (Text LM lectures 5 and 6)                     |
+| Post-training | Instructions, preferences, reasoning (lectures 7 and 8)                             |
 
 The best data goes last. Annealing lowers the learning rate toward 0 while the model trains on it: Llama 3 anneals on up-sampled high-quality data at the very end, and OLMo 2 has a separate mid-training stage on the Dolmino Mix, 50 to 300 B tokens of curated, math and synthetic text.
 
@@ -490,9 +490,9 @@ The tokenizer and the model are trained on different data. The GPT-2/3 vocabular
 
 ![[pictures/foundationmodels/04/Lecture04_Pg053_Byte_Latent_Transformer.webp]]
 
-<p class="image-caption">BLT (Pagnoni et al., ACL 2025): no tokenizer, bytes grouped into dynamic patches.</p>
+<p class="image-caption">BLT (Pagnoni et al., ACL 2025): no fixed vocabulary, bytes grouped into patches by a small language model.</p>
 
-The Byte Latent Transformer has no tokenizer. A small model reads bytes and ends a patch where the next byte is hard to predict, so easy stretches become long patches and hard ones short. The scaling study goes up to 8 B parameters and 4 T training bytes. BLT matches Llama 3 at equal training FLOPs and needs up to 50% fewer FLOPs at inference. Tokenization may move into the model itself.
+The Byte Latent Transformer has no fixed vocabulary. A small model reads bytes and ends a patch where the next byte is hard to predict, so easy stretches become long patches and hard ones short. The scaling study goes up to 8 B parameters and 4 T training bytes. BLT matches Llama 3 at equal training FLOPs and needs up to 50% fewer FLOPs at inference. The slide adds that this is still a form of tokenization, done by a simple language model of about 100 M parameters that stays separate from the main model.
 
 ## 8. Judging Data by Ablation
 
@@ -549,18 +549,18 @@ A 7 B model trained on 2.6 T tokens of the DCLM data reaches 64% on MMLU, 6.6 po
 
 Unit 6 check: filter X gives a 1.7 B model +2 points on MMLU in one training run. Before adopting it, repeat with other seeds and check the filtered data for overlap with MMLU (answer B). At small scale the noise between seeds can be as large as the effect. After that, test whether the gain transfers to larger models.
 
-## 9. Recap
+## Summary
 
 ![[pictures/foundationmodels/04/Lecture04_Pg063_Recap_Data_And_Tokens.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 
-1. **Scale**: 36 T tokens in 2025, and public text is running out.
-2. **Curation**: filter, deduplicate (within crawls) and decontaminate.
-3. **Mixtures**: mix and order matter, with the best data at the end.
-4. **BPE**: merge the most frequent pair, again and again.
-5. **Consequences**: cost, fairness and arithmetic depend on the tokens.
-6. **Ablations**: judge data by training small models.
+- Pretraining sets grew about 100-fold in five years, to 36 T tokens for Qwen3. The stock of public human text is estimated at about 300 T tokens, so the quality of each token matters more and more.
+- A crawl is raw material. The pipeline extracts text, filters by language and quality, removes near-duplicates, scrubs personal data and drops benchmark overlaps. DCLM keeps 1.6% of its pool.
+- MinHash estimates the Jaccard similarity of two documents from the share of equal minima, and banding finds candidate pairs without comparing all documents: $P(\text{candidate}) = 1 - (1 - J^8)^{14}$ in FineWeb. Deduplicating within each crawl worked better than across all 96.
+- The mixture decides what a model is good at, and the best data comes last, while the learning rate decays. Rephrased web text adds synthetic data without losing the facts; training on generated data for generations leads to model collapse.
+- BPE merges the most frequent adjacent pair again and again. The vocabulary copies the language balance of its training text: with the GPT-4 tokenizer the same sentence costs about 10 times as many tokens in Tamil as in English, and digits and letters are split in odd places.
+- Data decisions are tested by training the same small model on each dataset, with at least two runs, a check for contamination, and a check that the gain holds at larger scale.
 
 The next lecture covers architecture, from attention to modern LLMs.
 
@@ -594,7 +594,7 @@ The next lecture covers architecture, from attention to modern LLMs.
 6. With FineWeb's banding (14 bands of 8), how likely is a pair with $J = 0.8$ to become a candidate, and why is that curve useful?
 
 > [!success]- Answer
-> $1 - (1 - 0.8^8)^{14} \approx 0.92$. The curve is an S-shape: pairs with $J = 0.5$ only collide with probability 0.05, pairs above about 0.75 almost always do. Near-duplicates are found without comparing all pairs, and dissimilar pages rarely trigger a full comparison.
+> $1 - (1 - 0.8^8)^{14} \approx 0.92$. The curve is an S-shape: pairs with $J = 0.5$ only collide with probability 0.05, pairs above about 0.85 almost always do. Near-duplicates are found without comparing all pairs, and dissimilar pages rarely trigger a full comparison.
 
 7. Why did FineWeb deduplicate within each snapshot instead of across all 96?
 
