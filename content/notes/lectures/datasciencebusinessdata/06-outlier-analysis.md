@@ -22,7 +22,7 @@ date: 2026-11-02
 
 ## 1. Outliers and Anomalies
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg003_Outliers_And_Anomalies.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg003_Outliers_And_Anomalies.webp]]
 
 <p class="image-caption">Definition, applications and approaches to outlier detection.</p>
 
@@ -37,19 +37,19 @@ Applications:
 
 There are two approaches. **Instance-based** methods work directly on the data, especially density-based ones such as the Local Outlier Factor (LOF). **Explicit generalization models** first derive a baseline model, for example rules, a decision tree or a linear regression, and flag what deviates from it.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg004_Anomaly_Or_Noise.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg004_Anomaly_Or_Noise.webp]]
 
 <p class="image-caption">Requested measurements of two product features: a likely anomaly versus a point that could be anomaly or noise.</p>
 
 The slides separate outliers from anomalies only partly. An outlier may be an expected result of the distribution or of noise; an anomaly is an outlier that needs a specific explanation. In the product feature example, one point far from the cluster is a likely anomaly. In a noisier dataset, the same point could be either.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg005_Boxplots_And_Scatterplots.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg005_Boxplots_And_Scatterplots.webp]]
 
 <p class="image-caption">Boxplots and scatterplots show outliers in single metric attributes.</p>
 
 For single metric attributes, boxplots and scatterplots show outliers. They do not tell whether a point is an expected extreme value, noise or a real outlier, and with several differently scaled dimensions the visual check gets hard.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg006_Extreme_Values_Are_Not_Enough.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg006_Extreme_Values_Are_Not_Enough.webp]]
 
 <p class="image-caption">Processing times in minutes: some outliers lie close to the median.</p>
 
@@ -57,7 +57,7 @@ Extreme values are not enough. In the processing time example, some outliers sit
 
 ## 2. Types of Methods
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg007_Types_Of_Methods.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg007_Types_Of_Methods.webp]]
 
 <p class="image-caption">Four families of outlier detection methods.</p>
 
@@ -70,7 +70,7 @@ Extreme values are not enough. In the processing time example, some outliers sit
 
 ### Selecting or Aggregating Attributes
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg008_Selection_Or_Aggregation_Of_Attributes.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg008_Selection_Or_Aggregation_Of_Attributes.webp]]
 
 <p class="image-caption">Pick single attributes or find low-dimensional subspaces.</p>
 
@@ -81,7 +81,7 @@ With many attributes there are two options:
 
 ## 3. Local Outlier Factor (LOF)
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg009_Local_Outlier_Factor.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg009_Local_Outlier_Factor.webp]]
 
 <p class="image-caption">k-distance and reachability distance.</p>
 
@@ -94,7 +94,7 @@ $$\text{reach-dist}_k(A, B) = \max(\text{k-distance}(B),\ d(A, B))$$
 
 Every point closer to B than B's k-th neighbor gets the same value, k-distance(B); all other points keep their actual distance. This smooths out small distance fluctuations inside dense regions. In the slide's example with $k = 3$, the reachability distances of A to B and C both equal k-distance(B), while D's is its real distance $d(A, D)$.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg010_Local_Reachability_Density.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg010_Local_Reachability_Density.webp]]
 
 <p class="image-caption">Local reachability density and the LOF formula.</p>
 
@@ -108,7 +108,7 @@ $$\text{LOF}_k(A) = \frac{\sum_{B \in N_k(A)} \text{lrd}_k(B)}{|N_k(A)| \cdot \t
 
 A value close to 1 means A is about as dense as its neighbors, so not an outlier. Values clearly above 1 mean A lies in a sparser region than its neighbors.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg011_LOF_Values_And_Concept_Drift.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg011_LOF_Values_And_Concept_Drift.webp]]
 
 <p class="image-caption">LOF values of 2.45, 2.68 and about 0.9 in the product feature example, and concept drift.</p>
 
@@ -118,7 +118,7 @@ In the product feature example, the two isolated points get LOF values of 2.45 a
 
 ## 4. Outlier Detection in the Age of Generative AI
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg012_Outlier_Detection_In_The_Age_Of_Generative_Ai.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg012_Outlier_Detection_In_The_Age_Of_Generative_Ai.webp]]
 
 <p class="image-caption">Outlier detection for generative AI and generative AI for outlier detection, with the inputs they watch and the results they produce.</p>
 
@@ -144,7 +144,7 @@ Classical outlier detection is transparent, reproducible and efficient, which ma
 
 Isolation forests, covered with classification trees in [[/notes/lectures/datasciencebusinessdata/07-classification|L07]], are one tree-based detector: isolated points end up on short paths from the root.
 
-![[pictures/datasciencebusinessdata/06/Lecture06_Pg013_Tabular_Foundation_Models.png]]
+![[pictures/datasciencebusinessdata/06/Lecture06_Pg013_Tabular_Foundation_Models.webp]]
 
 <p class="image-caption">Discussion questions on tabular foundation models.</p>
 

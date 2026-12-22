@@ -29,7 +29,7 @@ date: 2026-11-28
 
 ### Kontrollbegriff und Handlungen der Kontrolle
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg003_Kontrollbegriff.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg003_Kontrollbegriff.webp]]
 
 <p class="image-caption">Kontrollbegriff und Handlungen der Kontrolle, mit der Definition der Supply Chain Kontrolle nach Large (2016, S. 7).</p>
 
@@ -51,7 +51,7 @@ Kontrolle schließt damit an Planung (Kapitel 2) und Steuerung und Implementieru
 
 ### Warum Supply Chains Überwachung brauchen
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg004_Dynamik_Intransparenz_Komplexitaet.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg004_Dynamik_Intransparenz_Komplexitaet.webp]]
 
 <p class="image-caption">Dynamik verkürzt die Reaktionszeit, Komplexität erhöht den Zeitbedarf für Entscheidungen (Stölzle et al. 2001, S. 75 ff.; Karrer 2003, S. 189).</p>
 
@@ -71,7 +71,7 @@ Es bleibt also immer weniger Zeit zum Reagieren, während Entscheidungen immer l
 
 ### Überblick über die Kontrollinstrumente
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg005_Kontrollinstrumente.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg005_Kontrollinstrumente.webp]]
 
 <p class="image-caption">Vier Kontrollinstrumente und zwei umfassende, frühzeitige Kontrollkonzepte.</p>
 
@@ -86,7 +86,7 @@ Es bleibt also immer weniger Zeit zum Reagieren, während Entscheidungen immer l
 
 ### Funktion, Ausprägungen und Arten
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg006_Kennzahlen_Auspraegungen.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg006_Kennzahlen_Auspraegungen.webp]]
 
 <p class="image-caption">Ausprägungen von Kennzahlen und die häufige Unterscheidung in KPI, BPI und PPI.</p>
 
@@ -110,7 +110,7 @@ Häufig unterscheidet man drei Ebenen (Werner 2017, S. 365):
 
 ### Kriterien für Kennzahlen in Supply Chains
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg007_Kennzahlen_Kriterien.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg007_Kennzahlen_Kriterien.webp]]
 
 <p class="image-caption">Kriterien für SC-Kennzahlen und drei Arten, wie zwei KPIs zusammenhängen können: parallel, sequenziell, gekoppelt (Cai et al. 2009, S. 516). Unten ein Kennzahlenbaum nach Werner (2017, S. 408 ff.).</p>
 
@@ -136,7 +136,7 @@ Cai et al. (2009) zeigen, dass KPIs voneinander abhängen. Die Beispiele auf der
 
 ### Begriff und Funktionen
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg008_Scem_Funktionen.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg008_Scem_Funktionen.webp]]
 
 <p class="image-caption">Die fünf Funktionen des SCEM, gruppiert in kontinuierlich, event-spezifisch und ex-post (Tröger 2014, S. 20).</p>
 
@@ -154,7 +154,7 @@ SCEM ist die Brücke zwischen der mittel- bis langfristigen Planung (Supply Chai
 
 ### Umfang und Effekte
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg009_Scem_Umfang_Und_Effekte.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg009_Scem_Umfang_Und_Effekte.webp]]
 
 <p class="image-caption">Das Kaskadenprinzip: Ein Event auf Aktivitätsebene (Ankunft LKW) wird über Teilprozesse und Prozesse bis zu den Hauptprozessen Source, Make, Deliver weitergemeldet (Heusler et al. 2006, S. 22, nach Karrer 2003, S. 196).</p>
 
@@ -175,7 +175,7 @@ Effekte des SCEM:
 
 ## 4. Überwachung der Wirkung von SCM-Aktivitäten
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg010_Ueberwachung_Der_Wirkung.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg010_Ueberwachung_Der_Wirkung.webp]]
 
 <p class="image-caption">Weil die direkte Handlungskontrolle in Supply Chains an Grenzen stößt, überwacht man die Wirkung: vor allem unternehmensübergreifende Kosten und Leistungen (Large 2016, S. 8 und S. 201).</p>
 
@@ -187,7 +187,7 @@ Deshalb überwacht man die Wirkung. Kontrollobjekte gibt es viele. Die Wirkung v
 
 ### Anforderungen, Merkmale und Instrumente
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg011_Kostenmanagement.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg011_Kostenmanagement.webp]]
 
 <p class="image-caption">Herausforderungen, Merkmale, Aufgaben und Instrumente des Kostenmanagements in Supply Chains (Fandel et al. 2009, S. 229 ff.).</p>
 
@@ -209,7 +209,7 @@ Wesentliche Aufgabe der Kostenrechnung ist die Informationsbereitstellung. Das K
 
 ### Total Cost of Ownership (TCO)
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg012_Total_Cost_Of_Ownership.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg012_Total_Cost_Of_Ownership.webp]]
 
 <p class="image-caption">TCO = Kosten vor der Entscheidung + Einkaufspreis + Kosten nach der Entscheidung (Eßig et al. 2013, S. 393 f.).</p>
 
@@ -229,7 +229,7 @@ TCO bezieht bei Outsourcing- und Wertschöpfungsentscheidungen alle Kosten ein, 
 
 ### Phasen und Instrumente
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg013_Performance_Management.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg013_Performance_Management.webp]]
 
 <p class="image-caption">Performance Management als Pyramide von Framework bis Control, darunter die Ebenen KPI, BPI und PPI (Werner 2017, S. 460).</p>
 
@@ -245,7 +245,7 @@ Beispielhafte Instrumente sind Economic Value Added (Shareholder Value), Working
 
 ### Kumulative und kollektive Erfolgsbestimmung
 
-![[pictures/supplychainmanagement/08/Lecture08_Pg014_Erfolgsbestimmung.png]]
+![[pictures/supplychainmanagement/08/Lecture08_Pg014_Erfolgsbestimmung.webp]]
 
 <p class="image-caption">Kumulativ: Jeder Akteur bestimmt seinen Erfolg separat, die Netzwerkebene summiert. Kollektiv: Die Akteure bewerten sich an gemeinsamen Zielen (Eßig et al. 2013, S. 383 f.).</p>
 

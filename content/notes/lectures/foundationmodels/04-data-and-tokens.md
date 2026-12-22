@@ -45,13 +45,13 @@ Several numbers (the Jaccard example, the BPE runs on Project Gutenberg, the tok
 
 The opening question: how many tokens was Qwen3 (2025) pretrained on? The options were 0.3 T, 3 T, 36 T and 300 T. The answer is 36 trillion.
 
-![[pictures/foundationmodels/04/Lecture04_Pg006_Training_Data_Grew_100x_In_Five_Years.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg006_Training_Data_Grew_100x_In_Five_Years.webp]]
 
 <p class="image-caption">Training tokens per model on a log scale, from GPT-3 (2020) to Qwen3 (2025), against the estimated stock of public human text.</p>
 
 GPT-3 was trained on about 0.3 T tokens in 2020. Chinchilla, LLaMA 65B and Llama 2 sit between 1 and 3 T, and Llama 3, Qwen2.5, DeepSeek-V3 and OLMo 2 between roughly 5 and 20 T. Qwen3 reaches 36 T. The orange line is Epoch AI's estimate of all public human text, about 300 T tokens. The largest runs already use about 10% of it, so the stock of text becomes the limit before compute does. The chart marks April 2025 (ICLR 2025) as "peak data" for text.
 
-![[pictures/foundationmodels/04/Lecture04_Pg007_Training_Data_For_Frontier_Models.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg007_Training_Data_For_Frontier_Models.webp]]
 
 <p class="image-caption">No official numbers for the newest frontier models, only guesses from their announced training compute.</p>
 
@@ -59,7 +59,7 @@ For the newest frontier models (GPT6 Astra, Claude Fable) there are no official 
 
 ### Where Pretraining Text Comes From
 
-![[pictures/foundationmodels/04/Lecture04_Pg008_Where_Pretraining_Text_Comes_From.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg008_Where_Pretraining_Text_Comes_From.webp]]
 
 <p class="image-caption">Pretraining sources: mostly web crawl, plus smaller and cleaner sources for code, science, reference, math, synthetic and licensed text.</p>
 
@@ -85,7 +85,7 @@ Epoch AI puts public human text at about 300 T tokens, against 36 T in Qwen3. Th
 
 ### FineWeb as an Example
 
-![[pictures/foundationmodels/04/Lecture04_Pg013_Example_Recipe_For_A_Modern_Curation_Pipeline.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg013_Example_Recipe_For_A_Modern_Curation_Pipeline.webp]]
 
 <p class="image-caption">FineWeb (Hugging Face, 2024): crawl, extract, language ID, quality filters, deduplication, PII removal, decontamination, then mixing and tokenization.</p>
 
@@ -104,7 +104,7 @@ Each step is a design decision, and FineWeb validates each one by training small
 
 ### Heuristic Quality Filters
 
-![[pictures/foundationmodels/04/Lecture04_Pg014_Heuristic_Quality_Filters.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg014_Heuristic_Quality_Filters.webp]]
 
 <p class="image-caption">An invented junk page (navigation links, "BEST PRICE", lorem ipsum, share buttons) and the rules that catch it.</p>
 
@@ -119,7 +119,7 @@ These rules encode someone's taste. They also drop poetry, lists and dialects.
 
 ### Model-Based Quality Filters
 
-![[pictures/foundationmodels/04/Lecture04_Pg015_Model_Based_Quality_Filters.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg015_Model_Based_Quality_Filters.webp]]
 
 <p class="image-caption">FineWeb-Edu and DCLM-Baseline: two 2024 classifier recipes that beat all hand-written rules.</p>
 
@@ -134,7 +134,7 @@ Both beat every rule-based filter in the ablations. "Quality" here means whateve
 
 ### Harmful Content
 
-![[pictures/foundationmodels/04/Lecture04_Pg016_Harmful_Content_Is_It_Filtered.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg016_Harmful_Content_Is_It_Filtered.webp]]
 
 <p class="image-caption">Blocklists, word lists, toxicity classifiers and PII scrubbing, used to very different degrees.</p>
 
@@ -149,7 +149,7 @@ Dolma's classifiers are trained on the Jigsaw toxic comments data and remove sin
 
 ### Filter or Keep?
 
-![[pictures/foundationmodels/04/Lecture04_Pg017_Filter_Or_Keep_A_Trade_Off.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg017_Filter_Or_Keep_A_Trade_Off.webp]]
 
 <p class="image-caption">Filtering heavily versus keeping toxic text and aligning later, as Llama 2 did.</p>
 
@@ -157,7 +157,7 @@ Heavy filtering makes generation less toxic, but the model also gets worse at re
 
 ### What Survives
 
-![[pictures/foundationmodels/04/Lecture04_Pg018_What_Survives_The_Pipeline.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg018_What_Survives_The_Pipeline.webp]]
 
 <p class="image-caption">Tokens left after each FineWeb stage: 36 T, 20 T, 15 T, and 1.3 T for FineWeb-Edu.</p>
 
@@ -174,7 +174,7 @@ DCLM keeps 3.8 T of a 240 T pool, which is 1.6%.
 
 ### Why Deduplicate?
 
-![[pictures/foundationmodels/04/Lecture04_Pg019_Why_Deduplicate.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg019_Why_Deduplicate.webp]]
 
 <p class="image-caption">Repeated text gets memorized and inflates evaluation (Lee et al., 2022).</p>
 
@@ -182,7 +182,7 @@ Google's C4 (Colossal Clean Crawled Corpus) contains one 61-word sentence 61,036
 
 ### Near-Duplicates: Jaccard Similarity
 
-![[pictures/foundationmodels/04/Lecture04_Pg020_Near_Duplicates_Jaccard_Similarity.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg020_Near_Duplicates_Jaccard_Similarity.webp]]
 
 <p class="image-caption">Two cookie banners that differ only in the date: Jaccard similarity 0.93.</p>
 
@@ -196,7 +196,7 @@ The lecture's example is a cookie banner ("... by clicking accept you agree to t
 
 ### MinHash
 
-![[pictures/foundationmodels/04/Lecture04_Pg021_MinHash_The_Key_Idea.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg021_MinHash_The_Key_Idea.webp]]
 
 <p class="image-caption">MinHash: a random hash gives every shingle a number, and each document keeps only its smallest one.</p>
 
@@ -212,7 +212,7 @@ $$
 
 Each document hashes its own shingles, and only the minima are stored and compared. The union is never computed.
 
-![[pictures/foundationmodels/04/Lecture04_Pg022_MinHash_Signatures_By_Hand.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg022_MinHash_Signatures_By_Hand.webp]]
 
 <p class="image-caption">Five hash functions give five minima per document; the share of equal positions estimates J.</p>
 
@@ -230,7 +230,7 @@ $\mathrm{sig}(A) = (8, 25, 40, 26, 4)$ and $\mathrm{sig}(B) = (8, 15, 40, 26, 4)
 
 ### Banding: Finding Candidate Pairs
 
-![[pictures/foundationmodels/04/Lecture04_Pg023_Banding_Finding_Candidate_Pairs.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg023_Banding_Finding_Candidate_Pairs.webp]]
 
 <p class="image-caption">112 signature values split into 14 bands of 8. Two documents become a candidate pair if any band matches completely.</p>
 
@@ -246,7 +246,7 @@ This is an S-curve. At $J = 0.5$ the probability is 0.05, so there are few false
 
 ### More Deduplication Is Not Always Better
 
-![[pictures/foundationmodels/04/Lecture04_Pg024_More_Deduplication_Is_Not_Always_Better.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg024_More_Deduplication_Is_Not_Always_Better.webp]]
 
 <p class="image-caption">FineWeb's surprise: deduplicating across all 96 crawls hurt.</p>
 
@@ -254,7 +254,7 @@ FineWeb first deduplicated across all snapshots at once. That left 4 T tokens, a
 
 ### Decontamination
 
-![[pictures/foundationmodels/04/Lecture04_Pg025_Decontamination.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg025_Decontamination.webp]]
 
 <p class="image-caption">Removing training documents that overlap benchmark items, as GPT-3 did with 13-gram matching.</p>
 
@@ -262,7 +262,7 @@ If benchmark items are in the training data, the benchmark score measures memory
 
 ### Data and the Law
 
-![[pictures/foundationmodels/04/Lecture04_Pg026_Data_And_The_Law.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg026_Data_And_The_Law.webp]]
 
 <p class="image-caption">Copyright, opt-outs and the EU AI Act (more in the ethics lecture).</p>
 
@@ -281,7 +281,7 @@ Two web pages are identical except for the date in the footer. Which step remove
 
 ### Data Mixtures
 
-![[pictures/foundationmodels/04/Lecture04_Pg030_Data_Mixtures.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg030_Data_Mixtures.webp]]
 
 <p class="image-caption">Llama 3's final pretraining mix of about 15 T tokens: 50% general knowledge, 25% math and reasoning, 17% code, 8% multilingual.</p>
 
@@ -289,7 +289,7 @@ Llama 3's final pretraining mix (about 15 T tokens) is 50% general knowledge, 25
 
 ### Curricula: The Best Data Comes Last
 
-![[pictures/foundationmodels/04/Lecture04_Pg031_Curricula_The_Best_Data_Comes_Last.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg031_Curricula_The_Best_Data_Comes_Last.webp]]
 
 <p class="image-caption">Pretraining, mid-training (annealing) and post-training.</p>
 
@@ -305,7 +305,7 @@ The best data goes last. Annealing lowers the learning rate toward 0 while the m
 
 ### Textbooks Are All You Need
 
-![[pictures/foundationmodels/04/Lecture04_Pg032_Textbooks_Are_All_You_Need.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg032_Textbooks_Are_All_You_Need.webp]]
 
 <p class="image-caption">phi-1 (Microsoft, 2023): a 1.3 B code model trained on curated and synthetic data.</p>
 
@@ -321,7 +321,7 @@ It reaches 50.6% pass@1 on HumanEval. Data quality can make up for scale, at lea
 
 ### Synthetic Data: Rephrase Rather Than Invent
 
-![[pictures/foundationmodels/04/Lecture04_Pg033_Synthetic_Data_Rephrase_Rather_Than_Invent.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg033_Synthetic_Data_Rephrase_Rather_Than_Invent.webp]]
 
 <p class="image-caption">Two ways to use a model as a data source: generate new text, or rephrase real pages (WRAP).</p>
 
@@ -331,7 +331,7 @@ A model can serve as a data source in two ways.
 
 **Rephrase (WRAP).** A model rewrites real web pages, for example in Wikipedia style or as questions and answers. Maini et al. (2024) report about 3 times faster pretraining (a figure that ignores the cost of rephrasing) and more than 10% lower perplexity on subsets of the Pile, an 825 GiB English dataset built from 22 sources. Rephrasing keeps the facts of real text and only changes their style.
 
-![[pictures/foundationmodels/04/Lecture04_Pg034_Model_Collapse.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg034_Model_Collapse.webp]]
 
 <p class="image-caption">Model collapse: train on your own output for long enough, and the tails of the distribution disappear.</p>
 
@@ -345,7 +345,7 @@ Where does a small amount of very high-quality data help most? Answer C: at the 
 
 ### Words, Characters or Something in Between?
 
-![[pictures/foundationmodels/04/Lecture04_Pg038_Words_Characters_Or_Subwords.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg038_Words_Characters_Or_Subwords.webp]]
 
 <p class="image-caption">Vocabulary size against tokens per word for words, characters and BPE subwords.</p>
 
@@ -361,7 +361,7 @@ The figures come from BPE trained on 17 Gutenberg texts and tested on Austen's _
 
 ### The Price of a Large Vocabulary
 
-![[pictures/foundationmodels/04/Lecture04_Pg039_The_Price_Of_A_Large_Vocabulary.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg039_The_Price_Of_A_Large_Vocabulary.webp]]
 
 <p class="image-caption">Share of all parameters in the embeddings, from 3.9% in Llama 2 7B to 31% in GPT-2 small.</p>
 
@@ -378,7 +378,7 @@ Decoding needs a softmax over all $V$ tokens at every step, and rare tokens stay
 
 ### Byte-Pair Encoding
 
-![[pictures/foundationmodels/04/Lecture04_Pg040_Byte_Pair_Encoding.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg040_Byte_Pair_Encoding.webp]]
 
 <p class="image-caption">BPE: a 1994 compression algorithm (Gage), reused for neural machine translation in 2016 (Sennrich et al.).</p>
 
@@ -393,13 +393,13 @@ Encoding new text applies the learned merges in the same order. BPE is greedy an
 
 ### BPE by Hand
 
-![[pictures/foundationmodels/04/Lecture04_Pg041_BPE_By_Hand_1.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg041_BPE_By_Hand_1.webp]]
 
 <p class="image-caption">The toy corpus from Sennrich et al. (2016), split into characters, with _ marking the end of a word.</p>
 
 The corpus is "low" ×5, "lower" ×2, "newest" ×6 and "widest" ×3. Counting adjacent pairs weighted by frequency: e+s, s+t and t+\_ each occur 9 times (6 in "newest", 3 in "widest"), w+e 8 times, l+o and o+w 7 times each, and the rest less.
 
-![[pictures/foundationmodels/04/Lecture04_Pg042_BPE_By_Hand_2.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg042_BPE_By_Hand_2.webp]]
 
 <p class="image-caption">The first three merges build the suffix "est_".</p>
 
@@ -409,7 +409,7 @@ The corpus is "low" ×5, "lower" ×2, "newest" ×6 and "widest" ×3. Counting ad
 
 Frequent endings become single tokens first; after three merges "newest" and "widest" both end in the token "est\_".
 
-![[pictures/foundationmodels/04/Lecture04_Pg043_BPE_By_Hand_3.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg043_BPE_By_Hand_3.webp]]
 
 <p class="image-caption">Merges 4 and 5 build "low", the stem of low and lower.</p>
 
@@ -420,7 +420,7 @@ Applied in order to unseen words, the five merges give "lowest" → low est\_ an
 
 ### BPE on Real Text
 
-![[pictures/foundationmodels/04/Lecture04_Pg044_BPE_On_Real_Text.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg044_BPE_On_Real_Text.webp]]
 
 <p class="image-caption">BPE trained on 2 M words of Project Gutenberg: the first merges and the result after 8,000 merges.</p>
 
@@ -428,7 +428,7 @@ On 2 M words of Project Gutenberg the first merges are e+\_, t+h, d+\_, t+\_, s+
 
 ### Tokenizer Families
 
-![[pictures/foundationmodels/04/Lecture04_Pg045_Tokenizer_Families.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg045_Tokenizer_Families.webp]]
 
 <p class="image-caption">BPE, byte-level BPE, WordPiece, Unigram LM and SentencePiece.</p>
 
@@ -444,7 +444,7 @@ Vocabulary sizes: 32k for Llama 2, 128k for Llama 3, 200k for GPT-4o.
 
 ### The Same Sentence, Two Tokenizers
 
-![[pictures/foundationmodels/04/Lecture04_Pg046_The_Same_Sentence_Two_Tokenizers.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg046_The_Same_Sentence_Two_Tokenizers.webp]]
 
 <p class="image-caption">An English and a German sentence under the GPT-2 and GPT-4o tokenizers.</p>
 
@@ -452,7 +452,7 @@ Vocabulary sizes: 32k for Llama 2, 128k for Llama 3, 200k for GPT-4o.
 
 Unit 4 check: how many tokens does GPT-4o need for "Donaudampfschifffahrtsgesellschaftskapitän"?
 
-![[pictures/foundationmodels/04/Lecture04_Pg048_German_Compounds_Turkish_Suffixes_And_Code.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg048_German_Compounds_Turkish_Suffixes_And_Code.webp]]
 
 <p class="image-caption">Answer C, 13 tokens. German compounds, Turkish suffixes and code are split differently.</p>
 
@@ -462,7 +462,7 @@ The answer is 13 (D ona ud amp fsch if ff ahr ts gesellschaft skap it än). A Tu
 
 ### Same Sentence, Up to 10 Times the Tokens
 
-![[pictures/foundationmodels/04/Lecture04_Pg050_Same_Sentence_Up_To_10x_The_Tokens.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg050_Same_Sentence_Up_To_10x_The_Tokens.webp]]
 
 <p class="image-caption">Article 1 of the Universal Declaration of Human Rights in 15 languages, tokens relative to English, GPT-4 versus GPT-4o tokenizer.</p>
 
@@ -472,7 +472,7 @@ Unit 5 check: same request in Hindi and English, priced per GPT-4 (cl100k) token
 
 ### Numbers and Letters Are Split in Odd Places
 
-![[pictures/foundationmodels/04/Lecture04_Pg051_Numbers_And_Letters_Are_Split_In_Odd_Places.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg051_Numbers_And_Letters_Are_Split_In_Odd_Places.webp]]
 
 <p class="image-caption">12345678 + 87654321 = 99999999 under GPT-2, GPT-4 and Llama 2, and "strawberry" under GPT-4o.</p>
 
@@ -480,7 +480,7 @@ The model never sees digits or letters, only token IDs. GPT-2 splits 12345678 in
 
 ### Glitch Tokens
 
-![[pictures/foundationmodels/04/Lecture04_Pg052_Glitch_Tokens.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg052_Glitch_Tokens.webp]]
 
 <p class="image-caption">Tokens that are in the vocabulary but were never trained, such as " SolidGoldMagikarp".</p>
 
@@ -488,7 +488,7 @@ The tokenizer and the model are trained on different data. The GPT-2/3 vocabular
 
 ### Byte Latent Transformer
 
-![[pictures/foundationmodels/04/Lecture04_Pg053_Byte_Latent_Transformer.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg053_Byte_Latent_Transformer.webp]]
 
 <p class="image-caption">BLT (Pagnoni et al., ACL 2025): no tokenizer, bytes grouped into dynamic patches.</p>
 
@@ -498,7 +498,7 @@ The Byte Latent Transformer has no tokenizer. A small model reads bytes and ends
 
 ### The Ablation Recipe
 
-![[pictures/foundationmodels/04/Lecture04_Pg057_The_Ablation_Recipe.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg057_The_Ablation_Recipe.webp]]
 
 <p class="image-caption">Hold everything fixed except the data: same small model, same benchmarks, compare scores.</p>
 
@@ -506,7 +506,7 @@ To compare two datasets, train the same small model on each with everything else
 
 ### Model-Based Filtering Pays Off
 
-![[pictures/foundationmodels/04/Lecture04_Pg058_Model_Based_Filtering_Pays_Off.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg058_Model_Based_Filtering_Pays_Off.webp]]
 
 <p class="image-caption">FineWeb-Edu versus FineWeb in the same ablation setup.</p>
 
@@ -519,7 +519,7 @@ Knowledge and reasoning benchmarks gain most, with 10 times fewer tokens. A filt
 
 ### DataComp-LM
 
-![[pictures/foundationmodels/04/Lecture04_Pg059_DataComp_LM.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg059_DataComp_LM.webp]]
 
 <p class="image-caption">DataComp-LM: a benchmark for datasets, with fixed training code at four scales.</p>
 
@@ -536,7 +536,7 @@ A 7 B model trained on 2.6 T tokens of the DCLM data reaches 64% on MMLU, 6.6 po
 
 ### Checklist for a Data Pipeline
 
-![[pictures/foundationmodels/04/Lecture04_Pg060_Checklist_Evaluating_A_Data_Pipeline.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg060_Checklist_Evaluating_A_Data_Pipeline.webp]]
 
 <p class="image-caption">Six things a good data paper reports.</p>
 
@@ -551,7 +551,7 @@ Unit 6 check: filter X gives a 1.7 B model +2 points on MMLU in one training run
 
 ## 9. Recap
 
-![[pictures/foundationmodels/04/Lecture04_Pg063_Recap_Data_And_Tokens.png]]
+![[pictures/foundationmodels/04/Lecture04_Pg063_Recap_Data_And_Tokens.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 

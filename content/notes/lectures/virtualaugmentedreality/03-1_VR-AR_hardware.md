@@ -15,13 +15,13 @@ date: 2026-04-21
 
 Stereo VR works by giving each eye a slightly different image, but comfort depends on the whole optical chain: human depth cues, camera geometry, projection, lenses, display timing, field of view, and latency. A stereo image can be mathematically plausible and still feel bad if it violates how the visual system expects depth cues to agree.
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg004_How_We_See_3D.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg004_How_We_See_3D.webp]]
 
 <p class="image-caption">Human 3D perception combines monocular 2D cues and binocular 3D cues.</p>
 
 ## 1. Depth Cues
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg009_Monocular_Depth_Cues.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg009_Monocular_Depth_Cues.webp]]
 
 <p class="image-caption">Monocular cues such as motion parallax, occlusion, perspective, and aerial perspective support depth perception with one eye.</p>
 
@@ -32,7 +32,7 @@ Monocular cues are available even without stereo:
 - **Perspective**: parallel lines converge with distance.
 - **Aerial perspective**: distant objects become lower contrast and color-shifted.
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg012_Binocular_Depth_Cues.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg012_Binocular_Depth_Cues.webp]]
 
 <p class="image-caption">Binocular depth cues include stereopsis from retinal disparity and convergence from eye rotation.</p>
 
@@ -43,7 +43,7 @@ Binocular cues require both eyes:
 
 ## 2. Stereo Rendering
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg020_Positive_Parallax.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg020_Positive_Parallax.webp]]
 
 <p class="image-caption">Positive parallax places the point behind the projection plane.</p>
 
@@ -54,23 +54,23 @@ Stereo rendering creates separate left-eye and right-eye images. The main parall
 - **Negative parallax**: object appears in front of the projection plane.
 - **Divergent parallax**: eyes would need to diverge outward; this is uncomfortable and should be avoided.
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg021_Zero_Parallax.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg021_Zero_Parallax.webp]]
 
 <p class="image-caption">Zero parallax places the point on the projection plane.</p>
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg022_Negative_Parallax.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg022_Negative_Parallax.webp]]
 
 <p class="image-caption">Negative parallax places the point in front of the projection plane.</p>
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg023_Divergent_Parallax.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg023_Divergent_Parallax.webp]]
 
 <p class="image-caption">Divergent parallax is unnatural because the optical paths never cross.</p>
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg024_Toe_In_Rendering.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg024_Toe_In_Rendering.webp]]
 
 <p class="image-caption">Toe-in rendering is incorrect because it creates vertical parallax, which the visual system does not use for stereo depth.</p>
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg025_Off_Axis_Rendering_Correct.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg025_Off_Axis_Rendering_Correct.webp]]
 
 <p class="image-caption">Off-axis rendering is the correct approach: cameras remain parallel while the projection frusta are shifted.</p>
 
@@ -93,13 +93,13 @@ VR output systems include anaglyph, polarized, shutter, CAVE-like projection, au
 
 Head-mounted displays dominate consumer VR because they move with the user and can fill much more of the visual field, but they bring optical and timing challenges.
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg048_Why_Lenses.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg048_Why_Lenses.webp]]
 
 <p class="image-caption">HMD lenses make a very close display focusable by shifting the apparent focal distance.</p>
 
 ## 4. HMD Challenges
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg054_Latency.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg054_Latency.webp]]
 
 <p class="image-caption">Presence requires exceptionally low latency because head motion must quickly affect the displayed photons.</p>
 
@@ -110,7 +110,7 @@ Important hardware challenges:
 - **Resolution**: the human visual field demands far more pixels than a normal screen because it spans a large field of view.
 - **Lens distortion**: lenses improve focus but introduce distortion that rendering must pre-correct.
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg060_High_Resolution_Display.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg060_High_Resolution_Display.webp]]
 
 <p class="image-caption">Wide human field of view makes high-resolution VR display requirements extremely demanding.</p>
 
@@ -120,7 +120,7 @@ Fatahalian's example: a 1,000 × 1,000 display spanning a 100° field of view ha
 
 ## 5. Vergence-Accommodation Conflict
 
-![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg063_Other_Display_Challenges.png]]
+![[pictures/virtualaugmentedreality/03-1/Lecture03-1_Pg063_Other_Display_Challenges.webp]]
 
 <p class="image-caption">Other display challenges include rolling display artifacts, reprojection, asymmetric gaze cones, cue conflicts, and vergence-accommodation conflict.</p>
 

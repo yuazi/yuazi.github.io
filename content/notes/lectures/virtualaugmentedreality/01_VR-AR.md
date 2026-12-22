@@ -24,7 +24,7 @@ AR keeps the physical world in view and overlays virtual information on top of i
 - is interactive in real time,
 - is registered in 3D.
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg015_AR_Feedback_Loop.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg015_AR_Feedback_Loop.webp]]
 
 <p class="image-caption">AR is a feedback loop: the user observes an augmented display, controls the viewpoint, the system tracks that view, and the computer updates the situated visualization.</p>
 
@@ -43,7 +43,7 @@ VR pursues one of two goals: reproduce the real world as well as possible, or su
 
 ## 2. Immersion and Presence
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg009_Immersion_Presence.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg009_Immersion_Presence.webp]]
 
 <p class="image-caption">Immersion is a system property; presence is the user's subjective feeling of being in the mediated environment.</p>
 
@@ -55,7 +55,7 @@ Use this distinction carefully:
 
 ## 3. History: Why Old Systems Still Matter
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg025_Sword_Of_Damocles.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg025_Sword_Of_Damocles.webp]]
 
 <p class="image-caption">Sutherland's Sword of Damocles is an early head-mounted AR system and a key milestone in immersive display history.</p>
 
@@ -84,7 +84,7 @@ The pattern is consistent: VR/AR progresses when display, tracking, registration
 
 ## 4. Applications
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg040_Application_Examples.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg040_Application_Examples.webp]]
 
 <p class="image-caption">VR application examples include entertainment, psychology, healthcare, education, training, fine arts, heritage, and archaeology.</p>
 
@@ -104,7 +104,7 @@ Examples from the lecture:
 
 ## 5. Mixed Reality Continuum
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg075_Mixed_Reality_Continuum.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg075_Mixed_Reality_Continuum.webp]]
 
 <p class="image-caption">Milgram's continuum places real environments, AR, augmented virtuality, and virtual reality on one spectrum.</p>
 
@@ -122,7 +122,7 @@ The Milgram-Weiser continuum adds a second axis, from terminal to ubiquitous com
 
 ## 6. Hype and Adoption
 
-![[pictures/virtualaugmentedreality/01/Lecture01_Pg079_AR_VR_Hype_Cycle.png]]
+![[pictures/virtualaugmentedreality/01/Lecture01_Pg079_AR_VR_Hype_Cycle.webp]]
 
 <p class="image-caption">The lecture places AR and VR on Gartner's hype cycle across multiple years, showing AR moving through inflated expectations and VR rising along the slope of enlightenment by 2017.</p>
 

@@ -26,7 +26,7 @@ date: 2026-10-23
 
 ## 1. Planung in der Betriebswirtschaftslehre
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg003_Planung_In_Der_Betriebswirtschaftslehre.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg003_Planung_In_Der_Betriebswirtschaftslehre.webp]]
 
 <p class="image-caption">Was Planung in der BWL ausmacht, ihre Ziele und Horizonte, und die Definition der Supply Chain Planung.</p>
 
@@ -36,7 +36,7 @@ Planung ist die Vorwegnahme einer künftigen Form des Ablaufs von Geschehnissen 
 
 ## 2. Referenzmodell für die Planungskomponenten
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg004_Referenzmodell_F_R_Die_Planungskomponenten.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg004_Referenzmodell_F_R_Die_Planungskomponenten.webp]]
 
 <p class="image-caption">Das Referenzmodell nach Sucky (2022): Configuration, Planning und Execution mit Vorgaben nach unten und Informationen nach oben, rechts als Planungspyramide.</p>
 
@@ -54,7 +54,7 @@ Die Ebenen sind in beide Richtungen verbunden. Die Configuration gibt dem Planni
 
 ### Ziele als Ausgangspunkt
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg005_Ziele_Als_Ausgangspunkt.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg005_Ziele_Als_Ausgangspunkt.webp]]
 
 <p class="image-caption">Die Ziele der Supply Chain Configuration: höchste Zielebene, das Zielsystem nach Göpfert und Wellbrock (2012) und die Supply Chain Performance.</p>
 
@@ -72,11 +72,11 @@ Auf der höchsten Zielebene stehen drei Ziele: die Wettbewerbsfähigkeit der ein
 
 ### Gesamtkonzept: von der Wettbewerbsstrategie zur Configuration
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg006_Gesamtkonzept_Von_Der_Wettbewerbsstrategie_Zur_Configuration.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg006_Gesamtkonzept_Von_Der_Wettbewerbsstrategie_Zur_Configuration.webp]]
 
 <p class="image-caption">Gesamtkonzept I: Produktentwicklung und Wettbewerbsstrategie stehen am Anfang, mit Porters generischen Strategien und der BCG-Matrix als Werkzeugen.</p>
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg007_Gesamtkonzept_Von_Der_Wettbewerbsstrategie_Zur_Configuration.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg007_Gesamtkonzept_Von_Der_Wettbewerbsstrategie_Zur_Configuration.webp]]
 
 <p class="image-caption">Gesamtkonzept II: Funktionalstrategien und Supply-Chain-Strategie folgen der Wettbewerbsstrategie, und ihr Erfolg hängt am strategischen Fit.</p>
 
@@ -91,7 +91,7 @@ Supply Chains sind dabei produkt- bzw. produktgruppenbezogen. Ob die Wettbewerbs
 
 ### a) Produktart: Nachfrageunsicherheit
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg008_Produktart_Nachfrageunsicherheit.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg008_Produktart_Nachfrageunsicherheit.webp]]
 
 <p class="image-caption">Funktionale und innovative Produkte im Vergleich, mit der Nachfrageunsicherheit als Unterscheidungsmerkmal.</p>
 
@@ -108,7 +108,7 @@ Von links nach rechts steigt die Nachfrageunsicherheit. Vier Entwicklungen verst
 
 ### b) Supply-Chain-Struktur: Reaktionsfähigkeit
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg009_Supply_Chain_Struktur_Reaktionsf_Higkeit.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg009_Supply_Chain_Struktur_Reaktionsf_Higkeit.webp]]
 
 <p class="image-caption">Kosteneffiziente und marktreaktive Supply Chains, die Kosten-Reaktionsfähigkeits-Kurve und die hybride Struktur mit Order Penetration Point.</p>
 
@@ -128,7 +128,7 @@ Eine **hybride Supply Chain** kombiniert beide Typen. Der **Order Penetration Po
 
 ### c) Strategischer Fit
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg010_Strategischer_Fit.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg010_Strategischer_Fit.webp]]
 
 <p class="image-caption">Die Zone des strategischen Fits zwischen Produktart und Supply-Chain-Struktur, mit Beyond Meat als Beispiel für einen fehlenden Fit.</p>
 
@@ -143,13 +143,13 @@ Das Beispiel auf der Folie ist Beyond Meat (Sucky 2022). Vegetarische Burger war
 > [!note] Nicht klausurrelevant
 > Die Folien zu IKEA und Zara tragen den Sticker "Praxisbeispiele". Sie zeigen die zwei Enden der Fit-Diagonale.
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg011_Praxisbeispiele_Ikea_Und_Zara.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg011_Praxisbeispiele_Ikea_Und_Zara.webp]]
 
 <p class="image-caption">IKEA: funktionale Produkte, Lagerhaltung in den Stores und eine kosteneffiziente Supply Chain.</p>
 
 IKEA verwendet modulare Komponenten in begrenzter Vielfalt, die Produkte sind also funktional. Die Komponenten liegen auf Lager, und die Kunden werden "from stock" bedient, mit Lagerplätzen direkt in den Stores. Die Kunden kommissionieren selbst, und das Flat-Pack-Design spart Platz. Die Zulieferer sitzen in Niedriglohnländern und konzentrieren sich auf Kosteneffizienz, und die Nachschubbestellungen "auf Lager" sind stabil und vorhersagbar. Die Stores absorbieren die Unsicherheit durch Lagerhaltung und sorgen durch unmittelbare Lieferfähigkeit für die Reaktionsfähigkeit. Die Folie ordnet IKEA damit als kosteneffiziente Supply Chain ein.
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg012_Praxisbeispiele_Ikea_Und_Zara.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg012_Praxisbeispiele_Ikea_Und_Zara.webp]]
 
 <p class="image-caption">Zara: Distributionszentrum "The Cube", eigene Fabriken in der Nähe und eine marktreaktive Supply Chain für Trend- und Saisonware.</p>
 
@@ -159,7 +159,7 @@ Im Zentrum steht das Distributionszentrum "The Cube" mit 11 eigenen Fabriken im 
 
 ### Entscheidungen der Supply Chain Configuration
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg013_Entscheidungen_Der_Supply_Chain_Configuration.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg013_Entscheidungen_Der_Supply_Chain_Configuration.webp]]
 
 <p class="image-caption">Die Entscheidungen der Configuration: Absatzprognosen, Standorte, Stufigkeit und Bestände, OPP, Gleichteile und Lieferantenauswahl.</p>
 
@@ -176,7 +176,7 @@ Sucky (2022) nennt sechs Entscheidungsfelder:
 
 ### Koordination als Ausgangspunkt
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg014_Koordination_Als_Ausgangspunkt.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg014_Koordination_Als_Ausgangspunkt.webp]]
 
 <p class="image-caption">Koordination als Ausgangspunkt des Supply Chain Planning: monozentrische und polyzentrische Supply Chains im Vergleich.</p>
 
@@ -191,7 +191,7 @@ Planung über mehrere Unternehmen braucht Koordination, weil notwendige Informat
 
 ### Master Planning
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg015_Master_Planning.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg015_Master_Planning.webp]]
 
 <p class="image-caption">Master Planning: synchronisierte Bestell-, Produktions- und Distributionsprogramme für 6 bis 24 Monate, eingeordnet in die Supply Chain Planning Matrix.</p>
 
@@ -207,7 +207,7 @@ Die Supply Chain Planning Matrix (Sucky 2022 nach Rohde et al. 2000) ordnet die 
 
 ### Wer plant? Organisation des Master Planning
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg016_Wer_Plant_Organisation_Des_Master_Planning.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg016_Wer_Plant_Organisation_Des_Master_Planning.webp]]
 
 <p class="image-caption">Organisationsformen des Master Planning nach Jehle und Kaczmarek (2003): zentrale und dezentrale, institutionalisierte und nicht-institutionalisierte SC-Planung.</p>
 
@@ -219,7 +219,7 @@ Jehle und Kaczmarek (2003) unterscheiden:
 
 ### Zentrales Master Planning über Logistikdienstleister
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg017_Zentrales_Master_Planning_Ber_Logistikdienstleister.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg017_Zentrales_Master_Planning_Ber_Logistikdienstleister.webp]]
 
 <p class="image-caption">Die Stufen der Logistikdienstleister vom 1PL bis zum 4PL: weniger eigene Assets, mehr Value Added Services und Koordination.</p>
 
@@ -227,7 +227,7 @@ Jehle und Kaczmarek (2003) unterscheiden:
 
 ### Vor- und Nachteile zentraler Planungsträger
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg018_Vor_Und_Nachteile_Zentraler_Planungstr_Ger.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg018_Vor_Und_Nachteile_Zentraler_Planungstr_Ger.webp]]
 
 <p class="image-caption">Vor- und Nachteile zentraler Planung durch das fokale Unternehmen, einen Logistikdienstleister oder einen Softwareanbieter (Jehle und Kaczmarek 2003).</p>
 
@@ -238,7 +238,7 @@ Jehle und Kaczmarek (2003) unterscheiden:
 
 ## 5. Supply Chain Execution
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg020_Supply_Chain_Execution.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg020_Supply_Chain_Execution.webp]]
 
 <p class="image-caption">Supply Chain Execution: die kurzfristige Ebene der Planning Matrix mit Produktionsprogrammplanung, Bestellungen und Tourenplanung.</p>
 
@@ -249,7 +249,7 @@ Die Execution passt die festgelegten Leistungsprogramme kurzfristig an und setzt
 > [!note] Nicht klausurrelevant
 > Beide IKEA-Folien tragen den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg021_Praxisbeispiel_Zentrale_Supply_Chain_Planung_Bei.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg021_Praxisbeispiel_Zentrale_Supply_Chain_Planung_Bei.webp]]
 
 <p class="image-caption">IKEA vor und nach der Umstellung auf zentrale Supply-Chain-Planung, mit dem Zeitstrahl von 2002 bis 2011 (Jonsson et al. 2013).</p>
 
@@ -259,7 +259,7 @@ Vorher war die Planung dezentral und fragmentiert: viele lokale Planungen mit un
 
 Der Zeitstrahl: 2002 Projektstart, 2003 Demand-Planning-Modul eingeführt, 2006 Supply-Planning-Modul weltweit für den Fluss vom Lieferanten zum Distributionszentrum, 2007 Aufteilung in Need- und Demand-Planner-Rollen, 2009 Zentralisierung der Demand Planner bei IKEA of Sweden, 2010 Supply-Planning-Modul für den Fluss von Lieferant und Distributionszentrum zum Store in Europa, 2011 dasselbe in Nordamerika und Asien.
 
-![[pictures/supplychainmanagement/03/Lecture03_Pg022_Praxisbeispiel_Zentrale_Supply_Chain_Planung_Bei.png]]
+![[pictures/supplychainmanagement/03/Lecture03_Pg022_Praxisbeispiel_Zentrale_Supply_Chain_Planung_Bei.webp]]
 
 <p class="image-caption">Die Planungsaufgaben bei IKEA nach Horizont und Akteur: zentrale Planung, Distribution Services und Retail.</p>
 

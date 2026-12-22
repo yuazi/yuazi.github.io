@@ -21,7 +21,7 @@ date: 2026-10-20
 
 ## 1. Spielregeln für die Blockveranstaltung
 
-![[pictures/mitun/01/Lecture01_Pg001_Spielregeln_F_R_Die_Blockveranstaltung.png]]
+![[pictures/mitun/01/Lecture01_Pg001_Spielregeln_F_R_Die_Blockveranstaltung.webp]]
 
 <p class="image-caption">Die Spielregeln der Blockveranstaltung: Schluss um 15:00 Uhr, Pausen auf Zuruf, Interaktion statt Frontalbeschallung und keine Musterlösungen.</p>
 
@@ -41,7 +41,7 @@ Kapitel 1 gliedert sich entsprechend in 1.1 den Lebenszyklus von IT-Unternehmen,
 
 ## 3. Der Erfahrungsgegenstand: Der IT-Markt
 
-![[pictures/mitun/01/Lecture01_Pg009_Der_Erfahrungsgegenstand_Der_It_Markt.png]]
+![[pictures/mitun/01/Lecture01_Pg009_Der_Erfahrungsgegenstand_Der_It_Markt.webp]]
 
 <p class="image-caption">Der Erfahrungsgegenstand: der ITK-Markt in Deutschland laut Bitkom, mit Fokus auf (Business-)Software und typischen Anbietern wie IBM, SAP, Microsoft, Oracle, HP und Celonis.</p>
 
@@ -49,7 +49,7 @@ Das Modul beschäftigt sich mit dem IT-Markt, also software-intensiven Systemen 
 
 ### Die wertvollsten Unternehmen 2010, 2019 und 2026
 
-![[pictures/mitun/01/Lecture01_Pg010_Die_Wertvollsten_Unternehmen_2010_2019_Und.png]]
+![[pictures/mitun/01/Lecture01_Pg010_Die_Wertvollsten_Unternehmen_2010_2019_Und.webp]]
 
 <p class="image-caption">Die Top 10 nach Marktkapitalisierung: 2010 dominieren Öl- und Rohstoffkonzerne, 2019 Tech-Unternehmen, 2026 Nvidia, Apple, Alphabet und Microsoft.</p>
 
@@ -57,7 +57,7 @@ Die Top 10 nach Marktkapitalisierung haben sich stark verschoben. 2010 führten 
 
 ### Relevanz software- und IT-basierter Geschäftsmodelle
 
-![[pictures/mitun/01/Lecture01_Pg011_Relevanz_Software_Und_It_Basierter_Gesch.png]]
+![[pictures/mitun/01/Lecture01_Pg011_Relevanz_Software_Und_It_Basierter_Gesch.webp]]
 
 <p class="image-caption">McKinsey (2012): "Software and Internet" verbindet hohes Wertpotenzial mit leichter Abschöpfung.</p>
 
@@ -65,11 +65,11 @@ Das McKinsey Global Institute (2012) ordnet Sektoren nach Wertpotenzial und dana
 
 ## 4. Entwicklung der Marke Apple
 
-![[pictures/mitun/01/Lecture01_Pg012_Entwicklung_Der_Marke_Apple.png]]
+![[pictures/mitun/01/Lecture01_Pg012_Entwicklung_Der_Marke_Apple.webp]]
 
 <p class="image-caption">Apples Börsenwert von 2001 bis 2026, zuletzt rund 5.000 Mrd. US-Dollar.</p>
 
-![[pictures/mitun/01/Lecture01_Pg014_Entwicklung_Der_Marke_Apple.png]]
+![[pictures/mitun/01/Lecture01_Pg014_Entwicklung_Der_Marke_Apple.webp]]
 
 <p class="image-caption">Apple 2021 bis 2026 in den Schlagzeilen: Datenschutz, eigene Chips, Werbung, Apple Intelligence und Gemini in Siri.</p>
 
@@ -77,7 +77,7 @@ Apples Börsenwert ist von 2001 bis 2026 von nahezu null auf rund 5.000 Mrd. US-
 
 ### Umsatzentwicklung 2011 bis 2025
 
-![[pictures/mitun/01/Lecture01_Pg015_Umsatzentwicklung_2011_Bis_2025.png]]
+![[pictures/mitun/01/Lecture01_Pg015_Umsatzentwicklung_2011_Bis_2025.webp]]
 
 <p class="image-caption">Apples Umsatz nach Produktgruppen 2011 bis 2025. Der Services-Anteil steigt von unter 10% auf über 25%.</p>
 
@@ -87,7 +87,7 @@ Der Umsatz nach Produktgruppen wird vom iPhone dominiert, aber der Anteil von Se
 
 ### X (ehemals Twitter) 2013 bis 2021
 
-![[pictures/mitun/01/Lecture01_Pg016_X_Ehemals_Twitter_2013_Bis_2021.png]]
+![[pictures/mitun/01/Lecture01_Pg016_X_Ehemals_Twitter_2013_Bis_2021.webp]]
 
 <p class="image-caption">Twitter 2013 bis 2021: wachsender Umsatz, aber operative Verluste in fünf von neun Jahren und rund 89% Werbeabhängigkeit.</p>
 
@@ -95,7 +95,7 @@ Twitter wurde 2006 gegründet, das erste Werbeprodukt kam aber erst 2010. Vier J
 
 ### Warum ist Yahoo gescheitert?
 
-![[pictures/mitun/01/Lecture01_Pg017_Warum_Ist_Yahoo_Gescheitert.png]]
+![[pictures/mitun/01/Lecture01_Pg017_Warum_Ist_Yahoo_Gescheitert.webp]]
 
 <p class="image-caption">Why did Yahoo fail? Leichtes Geld durch Werbung und das Selbstverständnis als Medienunternehmen statt als Softwareunternehmen (Paul Graham 2010).</p>
 
@@ -103,7 +103,7 @@ Paul Graham (2010) nennt zwei Probleme, die Google nicht hatte: leichtes Geld du
 
 ## 6. Der Lebenszyklus von IT-Unternehmen
 
-![[pictures/mitun/01/Lecture01_Pg018_Der_Lebenszyklus_Von_It_Unternehmen.png]]
+![[pictures/mitun/01/Lecture01_Pg018_Der_Lebenszyklus_Von_It_Unternehmen.webp]]
 
 <p class="image-caption">Der Lebenszyklus eines IT-Unternehmens: Umsatz und Ergebnis von der Vorgründung bis zur Niedergangs- bzw. Liquidationsphase.</p>
 
@@ -166,7 +166,7 @@ Der Lebenszyklus (nach Lindner u. a. 2009 und Hahn 2018) beschreibt Umsatz und E
 
 ## 7. Software ist kein gewöhnliches ökonomisches Gut
 
-![[pictures/mitun/01/Lecture01_Pg025_Software_Ist_Kein_Gew_Hnliches_Konomisches.png]]
+![[pictures/mitun/01/Lecture01_Pg025_Software_Ist_Kein_Gew_Hnliches_Konomisches.webp]]
 
 <p class="image-caption">Software passt in keine Schublade: Produkt oder Dienstleistung, Konsum- oder Industriegut, immateriell oder materiell?</p>
 
@@ -174,7 +174,7 @@ Software lässt sich schlecht in die üblichen Kategorien einordnen. Ist sie Pro
 
 ### Eigenheiten software-intensiver Produkte und Märkte
 
-![[pictures/mitun/01/Lecture01_Pg026_Eigenheiten_Software_Intensiver_Produkte_Und_M.png]]
+![[pictures/mitun/01/Lecture01_Pg026_Eigenheiten_Software_Intensiver_Produkte_Und_M.webp]]
 
 <p class="image-caption">Die Eigenheiten software-intensiver Produkte und Märkte: Immaterialität, Netzeffekte, kritische Masse, Lock-in, Skalenerträge und Wechselkosten.</p>
 
@@ -202,11 +202,11 @@ In der Formulierung der Vorlesung:
 
 ### Netzeffekte als positive Feedbackeffekte
 
-![[pictures/mitun/01/Lecture01_Pg031_Netzeffekte_Als_Positive_Feedbackeffekte.png]]
+![[pictures/mitun/01/Lecture01_Pg031_Netzeffekte_Als_Positive_Feedbackeffekte.webp]]
 
 <p class="image-caption">Direkte und indirekte Netzeffekte als Kreisläufe positiver Rückkopplung. Die Folge ist eine Tendenz zum Monopol.</p>
 
-![[pictures/mitun/01/Lecture01_Pg032_Netzeffekte_Als_Positive_Feedbackeffekte.png]]
+![[pictures/mitun/01/Lecture01_Pg032_Netzeffekte_Als_Positive_Feedbackeffekte.webp]]
 
 <p class="image-caption">Beispiele für Netzeffekte: Corona-Warn-App, Tinder, Lieferando, Airbnb und die App Stores.</p>
 
@@ -214,7 +214,7 @@ Beide Arten sind Kreisläufe positiver Rückkopplung. Im direkten Kreislauf komm
 
 ## 9. Skalenerträge: Nachhaltige Skaleneffekte
 
-![[pictures/mitun/01/Lecture01_Pg033_Skalenertr_Ge_Nachhaltige_Skaleneffekte.png]]
+![[pictures/mitun/01/Lecture01_Pg033_Skalenertr_Ge_Nachhaltige_Skaleneffekte.webp]]
 
 <p class="image-caption">Nachhaltige Skaleneffekte: First-Copy-Cost und Degressionseffekt auf der Kostenseite, Skalierungseffekt und Critical-Mass-Revenue auf der Erlösseite.</p>
 
@@ -224,7 +224,7 @@ Bei digitalen Gütern wirken zwei Effekte zusammen (Wirtz 2018, zitiert nach Kol
 
 ### Wechselkosten
 
-![[pictures/mitun/01/Lecture01_Pg035_Wechselkosten.png]]
+![[pictures/mitun/01/Lecture01_Pg035_Wechselkosten.webp]]
 
 <p class="image-caption">Wechsel mit hohen Wechselkosten: Windows 11 zu macOS, Oracle zu SAP, Dropbox zu Google Drive, Microsoft 365 zu Google Workspace.</p>
 
@@ -246,7 +246,7 @@ Beispiele für Wechsel mit hohen Wechselkosten: von Windows 11 zu macOS, von Ora
 
 ### Beispiel: Die integrierte Mobile-Business-Strategie von Apple
 
-![[pictures/mitun/01/Lecture01_Pg037_Beispiel_Die_Integrierte_Mobile_Business_Strategie.png]]
+![[pictures/mitun/01/Lecture01_Pg037_Beispiel_Die_Integrierte_Mobile_Business_Strategie.webp]]
 
 <p class="image-caption">Apples integrierte Mobile-Business-Strategie: iPhone, iTunes und App Store verbinden Content-Anbieter, unabhängige Programmierer und Endkunden.</p>
 
@@ -254,7 +254,7 @@ Apple verbindet das iPhone (Mobilfunkgerät als Kommunikations- und Multimedia-T
 
 ## 11. Plattformen und Softwareökosysteme
 
-![[pictures/mitun/01/Lecture01_Pg038_Plattformen_Und_Software_Kosysteme.png]]
+![[pictures/mitun/01/Lecture01_Pg038_Plattformen_Und_Software_Kosysteme.webp]]
 
 <p class="image-caption">Plattformen und Softwareökosysteme: das App-Store-Ökosystem, ein Plattform-Index und die SECO-Definition nach Mautsch (2015).</p>
 
@@ -273,7 +273,7 @@ Auf Märkten mit starken Netzeffekten ist das Henne-Ei-Problem besonders ausgepr
 
 ### Multilayered Ecosystems
 
-![[pictures/mitun/01/Lecture01_Pg040_Multilayered_Ecosystems.png]]
+![[pictures/mitun/01/Lecture01_Pg040_Multilayered_Ecosystems.webp]]
 
 <p class="image-caption">Multilayered Ecosystems: Jede Schicht von der Hardware bis zum Plugin ist Plattform für die nächste und Komplement für die vorherige.</p>
 
@@ -297,7 +297,7 @@ Für Softwareökosysteme relevant ist die Industrieplattform.
 
 ### Idealtypische Rollen in Softwareökosystemen
 
-![[pictures/mitun/01/Lecture01_Pg042_Idealtypische_Rollen_In_Software_Kosystemen.png]]
+![[pictures/mitun/01/Lecture01_Pg042_Idealtypische_Rollen_In_Software_Kosystemen.webp]]
 
 <p class="image-caption">Idealtypische Rollen in Softwareökosystemen: Plattformanbieter bzw. Betreiber, komplementäre Anbieter und Kunden bzw. Anwender.</p>
 
@@ -305,7 +305,7 @@ Mautsch (2015) unterscheidet drei Rollen: den Plattformanbieter bzw. Betreiber (
 
 ### Netzeffekte in plattformzentrierten Softwareökosystemen
 
-![[pictures/mitun/01/Lecture01_Pg043_Netzeffekte_In_Plattformzentrierten_Software_Kosystemen.png]]
+![[pictures/mitun/01/Lecture01_Pg043_Netzeffekte_In_Plattformzentrierten_Software_Kosystemen.webp]]
 
 <p class="image-caption">Indirekte Netzeffekte zwischen Kunden und Komplementoren im plattformzentrierten Unternehmenssoftwareökosystem.</p>
 
@@ -313,7 +313,7 @@ Im Unternehmenssoftwareökosystem steht die Softwareplattform (zum Beispiel SAP)
 
 ### Co-Creation im Umfeld von Softwareökosystemen
 
-![[pictures/mitun/01/Lecture01_Pg044_Co_Creation_Im_Umfeld_Von_Software.png]]
+![[pictures/mitun/01/Lecture01_Pg044_Co_Creation_Im_Umfeld_Von_Software.webp]]
 
 <p class="image-caption">Co-Creation: ERP-Anbieter und Partner erzeugen gemeinsam Wert für Kundenorganisationen und schöpfen selbst Wert ab.</p>
 
@@ -323,11 +323,11 @@ Den Kunden bringt das günstigere, zuverlässigere und vielseitigere Technologie
 
 ### Koopkurrenz zwischen den Akteuren
 
-![[pictures/mitun/01/Lecture01_Pg045_Koopkurrenz_Zwischen_Den_Akteuren.png]]
+![[pictures/mitun/01/Lecture01_Pg045_Koopkurrenz_Zwischen_Den_Akteuren.webp]]
 
 <p class="image-caption">Formen der Koopkurrenz: sequenziell, sektoral, über Ebenen, über Schichten und ubiquitär.</p>
 
-![[pictures/mitun/01/Lecture01_Pg046_Koopkurrenz_Zwischen_Den_Akteuren.png]]
+![[pictures/mitun/01/Lecture01_Pg046_Koopkurrenz_Zwischen_Den_Akteuren.webp]]
 
 <p class="image-caption">Aktuelle Koopkurrenz: Apple setzt auf Google Cloud, Anthropic kauft Rechenleistung bei SpaceX und xAI.</p>
 
@@ -337,7 +337,7 @@ Aktuelle Beispiele: Google Cloud meldet, "Apple hat sich für uns entschieden" (
 
 ### Komplexität des Managements von SECO
 
-![[pictures/mitun/01/Lecture01_Pg047_Komplexit_T_Des_Managements_Von_Seco.png]]
+![[pictures/mitun/01/Lecture01_Pg047_Komplexit_T_Des_Managements_Von_Seco.webp]]
 
 <p class="image-caption">Der theoretische Bezugsrahmen für das Management von SECO: Einzelorganisations-, Softwareökosystem- und Marktebene, verbunden über Fit und Reziprozität.</p>
 
@@ -345,7 +345,7 @@ Der theoretische Bezugsrahmen von Mautsch (2015) zeigt, warum das Management ein
 
 ### Übungsaufgabe (optional)
 
-![[pictures/mitun/01/Lecture01_Pg048_Bungsaufgabe_Optional.png]]
+![[pictures/mitun/01/Lecture01_Pg048_Bungsaufgabe_Optional.webp]]
 
 <p class="image-caption">Optionale Übungsaufgabe: die ökonomischen Besonderheiten der Suchmaschinen-Zahlungen von Google an Apple analysieren.</p>
 
@@ -355,7 +355,7 @@ Analysieren Sie anhand eines Beispiels (Google zahlt Apple Berichten zufolge run
 
 ### IT-Unternehmen auf dem freien Markt und als Unternehmen im Unternehmen
 
-![[pictures/mitun/01/Lecture01_Pg050_It_Unternehmen_Auf_Dem_Freien_Markt.png]]
+![[pictures/mitun/01/Lecture01_Pg050_It_Unternehmen_Auf_Dem_Freien_Markt.webp]]
 
 <p class="image-caption">Primäre Branche (IT-Unternehmen, Neugründung) und sekundäre Branche (IT-Abteilungen, Aufbau und Erweiterung).</p>
 
@@ -374,7 +374,7 @@ Lünendonk veröffentlicht seit 1984 jährlich Listen mit aktuellen Marktzahlen,
 
 ### Anbieterstruktur nach Lünendonk
 
-![[pictures/mitun/01/Lecture01_Pg052_Anbieterstruktur_Nach_L_Nendonk.png]]
+![[pictures/mitun/01/Lecture01_Pg052_Anbieterstruktur_Nach_L_Nendonk.webp]]
 
 <p class="image-caption">Die Anbieterstruktur am Beratungs- und IT-Dienstleistungsmarkt nach Lünendonk, von der Strategieberatung bis zum Business-Process-Betrieb.</p>
 
@@ -382,7 +382,7 @@ Die Leistungskette reicht von strategischer Unternehmens- und Strukturberatung �
 
 ### Führende Anbieter in Deutschland 2026
 
-![[pictures/mitun/01/Lecture01_Pg055_F_Hrende_Anbieter_In_Deutschland_2026.png]]
+![[pictures/mitun/01/Lecture01_Pg055_F_Hrende_Anbieter_In_Deutschland_2026.webp]]
 
 <p class="image-caption">Lünendonk-Ranking 2026 der führenden internen IT-Dienstleister, mit dem Hinweis, dass es nur eine Marktstichprobe ist.</p>
 
@@ -390,7 +390,7 @@ Die Lünendonk-Listen 2026 ranken die führenden IT-Beratungs- und Systemintegra
 
 ### Standard-Software-Unternehmen in Deutschland?
 
-![[pictures/mitun/01/Lecture01_Pg056_Standard_Software_Unternehmen_In_Deutschland.png]]
+![[pictures/mitun/01/Lecture01_Pg056_Standard_Software_Unternehmen_In_Deutschland.webp]]
 
 <p class="image-caption">Standard-Software-Unternehmen in Deutschland: die Lünendonk-Liste von 2013 und die Zerlegung der Software AG durch Silver Lake.</p>
 
@@ -400,7 +400,7 @@ Die Folie stellt die Lünendonk-Liste der Top-25-Standard-Software-Unternehmen i
 
 ### Market-based View versus Resource-based View
 
-![[pictures/mitun/01/Lecture01_Pg058_Market_Based_View_Versus_Resource_Based.png]]
+![[pictures/mitun/01/Lecture01_Pg058_Market_Based_View_Versus_Resource_Based.webp]]
 
 <p class="image-caption">Die zwei klassischen Perspektiven der Strategieforschung: Market-based View und Resource-based View.</p>
 
@@ -408,7 +408,7 @@ Die Strategieforschung hat zwei klassische Perspektiven. Der **Market-based View
 
 ### Market-based View: Drei generische Strategien
 
-![[pictures/mitun/01/Lecture01_Pg060_Market_Based_View_Drei_Generische_Strategien.png]]
+![[pictures/mitun/01/Lecture01_Pg060_Market_Based_View_Drei_Generische_Strategien.webp]]
 
 <p class="image-caption">Porters drei generische Strategien mit Beispielen: Differenzierung (Apple), Kostenführerschaft (AWS) und Konzentration (SAP, IBM, Aleph Alpha).</p>
 
@@ -421,7 +421,7 @@ Porter kombiniert den strategischen Vorteil (Singularität aus Sicht des Käufer
 
 ### Porter's Five Forces
 
-![[pictures/mitun/01/Lecture01_Pg061_Porter_S_Five_Forces.png]]
+![[pictures/mitun/01/Lecture01_Pg061_Porter_S_Five_Forces.webp]]
 
 <p class="image-caption">Porters Five Forces bestimmen die Attraktivität eines Marktes.</p>
 
@@ -457,7 +457,7 @@ Im Zentrum stehen **Kernkompetenzen**. Sie
 
 ### Übungsaufgabe: Amazon und der Mobilitätsmarkt
 
-![[pictures/mitun/01/Lecture01_Pg064_Bungsaufgabe_Amazon_Und_Der_Mobilit_Tsmarkt.png]]
+![[pictures/mitun/01/Lecture01_Pg064_Bungsaufgabe_Amazon_Und_Der_Mobilit_Tsmarkt.webp]]
 
 <p class="image-caption">Übungsaufgabe: Ist der Automobil- und Mobilitätsmarkt für Amazon attraktiv? Diskussion aus Sicht des Market-based View.</p>
 
@@ -469,7 +469,7 @@ Neben den beiden klassischen Perspektiven gibt es dynamischere Ansätze. Marktor
 
 ### Das Wertnetz nach Nalebuff und Brandenburger
 
-![[pictures/mitun/01/Lecture01_Pg066_Das_Wertnetz_Nach_Nalebuff_Und_Brandenburger.png]]
+![[pictures/mitun/01/Lecture01_Pg066_Das_Wertnetz_Nach_Nalebuff_Und_Brandenburger.webp]]
 
 <p class="image-caption">Das Wertnetz nach Brandenburger und Nalebuff: Kunden, Lieferanten, Konkurrenten und Komplementoren.</p>
 
@@ -477,7 +477,7 @@ Das Wertnetz analysiert Wertschöpfungspotenziale und Handlungsoptionen (Branden
 
 ### Übung: Das Wertnetz des iPad
 
-![[pictures/mitun/01/Lecture01_Pg068_Bung_Das_Wertnetz_Des_Ipad.png]]
+![[pictures/mitun/01/Lecture01_Pg068_Bung_Das_Wertnetz_Des_Ipad.webp]]
 
 <p class="image-caption">Das Wertnetz am Beispiel des iPad.</p>
 
@@ -490,7 +490,7 @@ Für das iPad von Apple ergibt sich:
 
 ### Das Delta-Modell nach Hax und Wilde
 
-![[pictures/mitun/01/Lecture01_Pg069_Das_Delta_Modell_Nach_Hax_Und.png]]
+![[pictures/mitun/01/Lecture01_Pg069_Das_Delta_Modell_Nach_Hax_Und.webp]]
 
 <p class="image-caption">Das Delta-Modell nach Hax und Wilde mit Kundenbindung im Zentrum: bestes Produkt, Kundenlösungen und System Lock-in.</p>
 
@@ -511,7 +511,7 @@ Die drei Positionen unterscheiden sich in mehreren Kriterien (nach Schwandner 20
 
 ### Beispiel: Das iPhone im Delta-Modell
 
-![[pictures/mitun/01/Lecture01_Pg071_Beispiel_Das_Iphone_Im_Delta_Modell.png]]
+![[pictures/mitun/01/Lecture01_Pg071_Beispiel_Das_Iphone_Im_Delta_Modell.webp]]
 
 <p class="image-caption">Das iPhone im Delta-Modell: vom besten Produkt über Kundenlösungen (iTunes, iCloud, Apple Card) zum System Lock-in (Apple Watch).</p>
 
@@ -519,7 +519,7 @@ Apple bewegt sich entlang des Dreiecks. Das iPhone startet als bestes Produkt. i
 
 ### Apples Erlösströme in Q3/2026
 
-![[pictures/mitun/01/Lecture01_Pg072_Apples_Erl_Sstr_Me_In_Q3.png]]
+![[pictures/mitun/01/Lecture01_Pg072_Apples_Erl_Sstr_Me_In_Q3.webp]]
 
 <p class="image-caption">Apples Gewinn-und-Verlust-Rechnung für Q3 FY26: 109,4 Mrd. US-Dollar Umsatz, davon 30,7 Mrd. aus Services mit 76% Bruttomarge.</p>
 
@@ -527,7 +527,7 @@ Die Gewinn-und-Verlust-Rechnung für das dritte Quartal des Geschäftsjahres 202
 
 ## 15. Dynamic Capabilities nach Teece
 
-![[pictures/mitun/01/Lecture01_Pg073_Dynamic_Capabilities_Nach_Teece.png]]
+![[pictures/mitun/01/Lecture01_Pg073_Dynamic_Capabilities_Nach_Teece.webp]]
 
 <p class="image-caption">Dynamic Capabilities nach Teece, Pisano und Shuen: Sensing, Seizing und Reconfiguring.</p>
 
@@ -539,7 +539,7 @@ Teece, Pisano und Shuen (1997) definieren Dynamic Capabilities als "the firm's a
 
 ### Dynamic Capabilities, Geschäftsmodelle und Strategie
 
-![[pictures/mitun/01/Lecture01_Pg074_Dynamic_Capabilities_Gesch_Ftsmodelle_Und_Strategie.png]]
+![[pictures/mitun/01/Lecture01_Pg074_Dynamic_Capabilities_Gesch_Ftsmodelle_Und_Strategie.webp]]
 
 <p class="image-caption">Dynamic Capabilities, Geschäftsmodell und Strategie nach Teece (2018): Sense, Seize und Transform.</p>
 
@@ -547,7 +547,7 @@ Teece (2018) verbindet die Fähigkeiten mit Geschäftsmodell und Strategie. **Se
 
 ### Beispiel: Axel Springer
 
-![[pictures/mitun/01/Lecture01_Pg075_Beispiel_Axel_Springer.png]]
+![[pictures/mitun/01/Lecture01_Pg075_Beispiel_Axel_Springer.webp]]
 
 <p class="image-caption">Axel Springer als Beispiel für Dynamic Capabilities: vom Zeitschriftenverlag über digitale Zeitungen auf dem iPad zum digitalen Portfolio.</p>
 
@@ -555,7 +555,7 @@ Der Axel Springer Verlag war Verleger diverser Zeitschriften (Bild, Die Welt). M
 
 ## 16. Fazit
 
-![[pictures/mitun/01/Lecture01_Pg076_Fazit.png]]
+![[pictures/mitun/01/Lecture01_Pg076_Fazit.webp]]
 
 <p class="image-caption">Das Fazit: Five Forces, generische Strategien, Dynamic Capabilities, Wertnetz und Delta-Modell auf einer Folie.</p>
 

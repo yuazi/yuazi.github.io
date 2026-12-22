@@ -20,11 +20,11 @@ date: 2026-10-27
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg003_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg003_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -32,7 +32,7 @@ Die Einheit behandelt, was qualitative Forschung ist, Ablauf und Planung mit ein
 
 ## 2. Was ist qualitative Forschung?
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg006_Was_Ist_Qualitative_Forschung.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg006_Was_Ist_Qualitative_Forschung.webp]]
 
 <p class="image-caption">Versuch einer Definition qualitativer Forschung (Myers 2013).</p>
 
@@ -40,7 +40,7 @@ Qualitative Forschung ist ein systematisches Verfahren, um mit wissenschaftliche
 
 ### Warum qualitative Forschung?
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg007_Warum_Qualitative_Forschung.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg007_Warum_Qualitative_Forschung.webp]]
 
 <p class="image-caption">Warum qualitative Forschung, mit Beispielfragen der WI.</p>
 
@@ -48,7 +48,7 @@ Eine Hauptmotivation ist die Beobachtung, dass der Mensch sich von der natürlic
 
 ### Qualitativ und quantitativ im Vergleich
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg008_Qualitativ_Und_Quantitativ_Im_Vergleich.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg008_Qualitativ_Und_Quantitativ_Im_Vergleich.webp]]
 
 <p class="image-caption">Verstehen gegen Erklären.</p>
 
@@ -63,7 +63,7 @@ Qualitative Forschung ist besonders sinnvoll, wenn über den Forschungsgegenstan
 
 ### Die Paradigmen
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg009_Die_Paradigmen.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg009_Die_Paradigmen.webp]]
 
 <p class="image-caption">Qualitative und quantitative Paradigmen (Blaxter u. a. 2010).</p>
 
@@ -82,7 +82,7 @@ Qualitative Forschung ist besonders sinnvoll, wenn über den Forschungsgegenstan
 
 ### Gemeinsamkeiten
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg010_Gemeinsamkeiten.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg010_Gemeinsamkeiten.webp]]
 
 <p class="image-caption">Primäre und sekundäre Ziele beider Ansätze.</p>
 
@@ -90,7 +90,7 @@ Qualitative Forschung dient primär der Exploration und Bildung von Theorien und
 
 ## 3. Ablauf und Planung
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg012_Ablauf_Und_Planung.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg012_Ablauf_Und_Planung.webp]]
 
 <p class="image-caption">Der generische Ablauf einer qualitativen Studie.</p>
 
@@ -104,7 +104,7 @@ Qualitative Forschung dient primär der Exploration und Bildung von Theorien und
 
 ### Überlegungen im Studiendesign
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg013_Berlegungen_Im_Studiendesign.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg013_Berlegungen_Im_Studiendesign.webp]]
 
 <p class="image-caption">Überlegungen im Studiendesign.</p>
 
@@ -115,11 +115,11 @@ Qualitative Forschung dient primär der Exploration und Bildung von Theorien und
 
 ### Interviewformen
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg014_Interviewformen.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg014_Interviewformen.webp]]
 
 <p class="image-caption">Verschiedene Interviewformen.</p>
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg015_Interviewformen.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg015_Interviewformen.webp]]
 
 <p class="image-caption">Beispielfragen für problemzentrierte und Experteninterviews.</p>
 
@@ -130,7 +130,7 @@ Es gibt problemzentrierte, themenzentrierte, fokussierte, Tiefen-, diskursive, e
 
 ### Interviewstudie, Einzelfall- und multiple Fallstudie
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg016_Interviewstudie_Einzelfall_Und_Multiple_Fallstudie.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg016_Interviewstudie_Einzelfall_Und_Multiple_Fallstudie.webp]]
 
 <p class="image-caption">Querschnitts-Interviewstudie, Einzelfallstudie und multiple Fallstudie.</p>
 
@@ -138,7 +138,7 @@ Am Beispiel Kliniken: Eine Querschnitts-Interviewstudie befragt Patienten oder �
 
 ## 4. Erhebungsvorbereitung
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg019_Erhebungsvorbereitung.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg019_Erhebungsvorbereitung.webp]]
 
 <p class="image-caption">Fragetypen für das Messinstrument.</p>
 
@@ -154,7 +154,7 @@ Das Messinstrument soll die subjektive Einschätzung der Befragten zu den unters
 
 ### Critical Incident Technique
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg020_Critical_Incident_Technique.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg020_Critical_Incident_Technique.webp]]
 
 <p class="image-caption">Die Methode kritischer Ereignisse.</p>
 
@@ -164,7 +164,7 @@ Die Critical Incident Technique (CIT) ist "a procedure for gathering certain imp
 
 ### Vorsicht bei Experteninterviews
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg024_Vorsicht_Bei_Experteninterviews.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg024_Vorsicht_Bei_Experteninterviews.webp]]
 
 <p class="image-caption">Probleme von Experteninterviews (Bogner 2009).</p>
 
@@ -179,7 +179,7 @@ Man kann Experten objektiv nach Kriterien auswählen (Branchenerfahrung, Betrieb
 
 ### Einsatzbereiche von Experteninterviews
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg025_Einsatzbereiche_Von_Experteninterviews.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg025_Einsatzbereiche_Von_Experteninterviews.webp]]
 
 <p class="image-caption">Einsatzbereiche von Experteninterviews.</p>
 
@@ -187,7 +187,7 @@ Experteninterviews dienen der Begründung des Forschungsvorhabens (praktische Re
 
 ### Wo und wie findet man Experten?
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg026_Wo_Und_Wie_Findet_Man_Experten.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg026_Wo_Und_Wie_Findet_Man_Experten.webp]]
 
 <p class="image-caption">Wo und wie man nach Experten sucht.</p>
 
@@ -195,11 +195,11 @@ Wo: berufliche Netzwerke (inzwischen mehr LinkedIn als XING), Kontaktformulare a
 
 ### Fokusgruppen-Workshops
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg027_Fokusgruppen_Workshops.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg027_Fokusgruppen_Workshops.webp]]
 
 <p class="image-caption">Der generische Ablauf eines Fokusgruppen-Workshops.</p>
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg028_Fokusgruppen_Workshops.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg028_Fokusgruppen_Workshops.webp]]
 
 <p class="image-caption">Fokusgruppen als workshopbasierte Methode.</p>
 
@@ -207,7 +207,7 @@ Fokusgruppen sind eine workshopbasierte Methode, bei der eine Gruppe (etwa Exper
 
 ### Delphi-Studie und Action Design Research
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg029_Delphi_Studie_Und_Action_Design_Research.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg029_Delphi_Studie_Und_Action_Design_Research.webp]]
 
 <p class="image-caption">Delphi-Studie und Action Design Research.</p>
 
@@ -217,7 +217,7 @@ Bei Action Design Research löst ein gemischter Kreis aus Wissenschaft und Praxi
 
 ### Gruppen-Delphi
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg030_Gruppen_Delphi.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg030_Gruppen_Delphi.webp]]
 
 <p class="image-caption">Der generische Ablauf eines Gruppen-Delphis (Niederberger und Renn 2018).</p>
 
@@ -225,7 +225,7 @@ Im Gruppen-Delphi (Niederberger und Renn 2018) beantworten die Experten den Frag
 
 ### Thinking-Aloud-Tests
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg031_Thinking_Aloud_Tests.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg031_Thinking_Aloud_Tests.webp]]
 
 <p class="image-caption">Thinking-Aloud-Tests mit drei Leveln.</p>
 
@@ -235,7 +235,7 @@ Thinking-Aloud-Tests messen die inneren Vorgänge bei einer Handlung, etwa beim 
 
 ### Inhaltsanalyse
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg034_Inhaltsanalyse.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg034_Inhaltsanalyse.webp]]
 
 <p class="image-caption">Inhaltsanalyse mit deduktiver und induktiver Kategorienbildung (Atteslander 2008).</p>
 
@@ -243,7 +243,7 @@ Die Inhaltsanalyse deckt soziale Sachverhalte auf, indem sie einen Inhalt (Text,
 
 ### Kodiertechniken
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg035_Kodiertechniken.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg035_Kodiertechniken.webp]]
 
 <p class="image-caption">Kodiertypen und passende Forschungsfragen.</p>
 
@@ -256,7 +256,7 @@ Kodieren heißt, relevante Textstellen zu verstehen und farblich oder textlich z
 
 ### Triangulation
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg036_Triangulation.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg036_Triangulation.webp]]
 
 <p class="image-caption">Triangulation über Datenquellen und über Datentypen und Erhebungstechniken.</p>
 
@@ -267,7 +267,7 @@ Die Interpretation aus einer einzigen Datenquelle oder Fallstudie bietet Angriff
 
 ### Abläufe der Inhaltsanalyse
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg037_Abl_Ufe_Der_Inhaltsanalyse.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg037_Abl_Ufe_Der_Inhaltsanalyse.webp]]
 
 <p class="image-caption">Abläufe der Inhaltsanalyse nach Atteslander und Mayring.</p>
 
@@ -275,7 +275,7 @@ Atteslander (2006) beschreibt einen eher gesamtablaufbezogenen Prozess: Hypothes
 
 ## 7. Dokumentation
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg040_Dokumentation.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg040_Dokumentation.webp]]
 
 <p class="image-caption">Eckdaten einer longitudinalen Fallstudie (Schreieck u. a.).</p>
 
@@ -283,7 +283,7 @@ Die Eckdaten einer Studie werden transparent dokumentiert. Schreieck u. a. (2021
 
 ### Rohdaten mit Codes dokumentieren
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg041_Rohdaten_Mit_Codes_Dokumentieren.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg041_Rohdaten_Mit_Codes_Dokumentieren.webp]]
 
 <p class="image-caption">Rohdaten werden mit ihren Codes dokumentiert.</p>
 
@@ -291,7 +291,7 @@ Rohdaten werden meist zusammen mit ihren Codes dokumentiert: als Interviewzitate
 
 ### Datenstrukturdiagramm nach Gioia
 
-![[pictures/forschungsmethoden/04/Lecture04_Pg042_Datenstrukturdiagramm_Nach_Gioia.png]]
+![[pictures/forschungsmethoden/04/Lecture04_Pg042_Datenstrukturdiagramm_Nach_Gioia.webp]]
 
 <p class="image-caption">Ein Datenstrukturdiagramm nach Gioia zur Digital Readiness.</p>
 

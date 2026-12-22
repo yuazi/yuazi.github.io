@@ -19,14 +19,14 @@ date: 2026-04-14
 
 ## Introduction to First-Order Logic
 
-![[pictures/programverification/03/Lecture03_Pg055_Introduction.png]]
+![[pictures/programverification/03/Lecture03_Pg055_Introduction.webp]]
 
 While Propositional Logic is powerful, it can't easily express statements about objects and their properties. **First-Order Logic (FOL)**, also known as **Predicate Logic**, adds the machinery needed to formalize math and complex program states.
 
 ### 🧠 Deep Dive: Famous Theorems in FOL
 
 These examples show how FOL can formalize complex mathematical statements.
-![[pictures/programverification/03/Lecture03_Pg058_Famous_Theorems_In_Fol.png]]
+![[pictures/programverification/03/Lecture03_Pg058_Famous_Theorems_In_Fol.webp]]
 
 1.  **Triangle Inequality**: The length of one side of a triangle is less than the sum of the lengths of the other two sides.
     $$\forall x, y, z. \text{triangle}(x, y, z) \to \text{length}(x) < \text{length}(y) + \text{length}(z)$$
@@ -39,13 +39,13 @@ These examples show how FOL can formalize complex mathematical statements.
 
 ## Syntax: Terms and Formulas
 
-![[pictures/programverification/03/Lecture03_Pg060_Syntax_Of_First_Order_Logic.png]]
+![[pictures/programverification/03/Lecture03_Pg060_Syntax_Of_First_Order_Logic.webp]]
 
 In FOL, we distinguish between **Terms** (representing values/objects) and **Formulas** (representing truth values).
 
 ### 1. The Vocabulary (Signature)
 
-![[pictures/programverification/03/Lecture03_Pg062_Definition.png]]
+![[pictures/programverification/03/Lecture03_Pg062_Definition.webp]]
 
 A vocabulary $\mathcal{V}$ is a tuple $(V_{Var}, V_{Const}, V_{Fun}, V_{Pred})$:
 
@@ -56,7 +56,7 @@ A vocabulary $\mathcal{V}$ is a tuple $(V_{Var}, V_{Const}, V_{Fun}, V_{Pred})$:
 
 ### 2. Terms
 
-![[pictures/programverification/03/Lecture03_Pg061_Syntax_Of_First_Order_Logic_2.png]]
+![[pictures/programverification/03/Lecture03_Pg061_Syntax_Of_First_Order_Logic_2.webp]]
 
 Terms are the "nouns" of the language. They are defined inductively:
 
@@ -106,7 +106,7 @@ A formula is assigned a truth value relative to a **Model** $M = (D, I)$ and a *
 
 ## Free vs. Bound Variables
 
-![[pictures/programverification/03/Lecture03_Pg067_Free_Variables_Bound_Variables.png]]
+![[pictures/programverification/03/Lecture03_Pg067_Free_Variables_Bound_Variables.webp]]
 
 - **Free Variables (`freevars`)**: The variables not captured by a quantifier.
   - `freevars(x) = {x}`, `freevars(c) = ∅`
@@ -149,14 +149,14 @@ The condition "$y \notin freevars(\Gamma)$" in $(I\forall)$ ensures that $y$ is 
 
 ## Decidability
 
-![[pictures/programverification/03/Lecture03_Pg093_Decidability.png]]
+![[pictures/programverification/03/Lecture03_Pg093_Decidability.webp]]
 
 - **Satisfiability in FOL** is **undecidable** (Church-Turing Theorem).
 - **Validity in FOL** is **semi-decidable** (we can enumerate proofs, but if a formula is invalid, we might never find out).
 
 ### Example: A Derivation in NFOL
 
-![[pictures/programverification/03/Lecture03_Pg072_Example_Nfol_Derivation.png]]
+![[pictures/programverification/03/Lecture03_Pg072_Example_Nfol_Derivation.webp]]
 
 **Goal**: Prove $\{\forall x,y,z. p(x,y) \wedge p(y,z) \to p(x,z), \forall x,y. p(x,y) \to p(y,x)\} \vdash p(a,b) \wedge p(b,c) \to p(c,a)$.
 

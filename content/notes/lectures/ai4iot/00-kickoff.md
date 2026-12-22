@@ -24,7 +24,7 @@ Das Modul wird von Dr. Henning Baars und Prof. Dr. Jens Lachenmaier gelesen. Baa
 
 ## 2. Das Ferdinand-Steinbeis-Institut
 
-![[pictures/ai4iot/00/Lecture00_Pg004_Das_Ferdinand_Steinbeis_Institut.png]]
+![[pictures/ai4iot/00/Lecture00_Pg004_Das_Ferdinand_Steinbeis_Institut.webp]]
 
 <p class="image-caption">Das Ferdinand-Steinbeis-Institut: zukunftsfähige Wertschöpfung zwischen Wissenschaft und Wirtschaft, verortet im Industrial IoT Consortium und im Digital Twin Consortium.</p>
 
@@ -32,7 +32,7 @@ Der Kick-Off stellt außerdem das Ferdinand-Steinbeis-Institut vor. Sein Fokus i
 
 ### Micro Testbeds
 
-![[pictures/ai4iot/00/Lecture00_Pg005_Micro_Testbeds.png]]
+![[pictures/ai4iot/00/Lecture00_Pg005_Micro_Testbeds.webp]]
 
 <p class="image-caption">Die Micro Testbeds des Instituts, vom Handwerk über Maschinenbau und Intralogistik bis zu Pflege, Forst und Hafen.</p>
 
@@ -40,7 +40,7 @@ Die Real-Welt-Implementierungen laufen als Micro Testbeds, teils abgeschlossen, 
 
 ## 3. Prüfungsleistung: Fallstudie
 
-![[pictures/ai4iot/00/Lecture00_Pg006_Pr_Fungsleistung_Fallstudie.png]]
+![[pictures/ai4iot/00/Lecture00_Pg006_Pr_Fungsleistung_Fallstudie.webp]]
 
 <p class="image-caption">Die Prüfungsleistung: eine Fallstudie zur Remote-Wartung in Dreiergruppen, als Kurz-Paper und Poster-Präsentation.</p>
 
@@ -58,7 +58,7 @@ Die Real-Welt-Implementierungen laufen als Micro Testbeds, teils abgeschlossen, 
 
 ### Leitfragen für das Semester
 
-![[pictures/ai4iot/00/Lecture00_Pg008_Leitfragen_F_R_Das_Semester.png]]
+![[pictures/ai4iot/00/Lecture00_Pg008_Leitfragen_F_R_Das_Semester.webp]]
 
 <p class="image-caption">Die Leitfragen für das Semester, von "Was ist KI für Sie?" bis zu den architektonischen Konsequenzen der Datenbereitstellung im IIoT.</p>
 
@@ -98,7 +98,7 @@ Als erste Annäherung stellt der Kick-Off Fragen, die im Laufe des Semesters gem
 
 ## 7. Kernbegriffe: Künstliche Intelligenz
 
-![[pictures/ai4iot/00/Lecture00_Pg011_Kernbegriffe_K_Nstliche_Intelligenz.png]]
+![[pictures/ai4iot/00/Lecture00_Pg011_Kernbegriffe_K_Nstliche_Intelligenz.webp]]
 
 <p class="image-caption">Künstliche Intelligenz nach Minsky (1968) als Dachbegriff für Sprachverarbeitung, symbolisches Schließen, Wissensrepräsentation, ML, Computer Vision und Robotik.</p>
 
@@ -106,7 +106,7 @@ Artificial Intelligence bezeichnet "die Wissenschaft, Maschinen Tätigkeiten aus
 
 ## 8. Kernbegriffe: Machine Learning
 
-![[pictures/ai4iot/00/Lecture00_Pg012_Kernbegriffe_Machine_Learning.png]]
+![[pictures/ai4iot/00/Lecture00_Pg012_Kernbegriffe_Machine_Learning.webp]]
 
 <p class="image-caption">Machine Learning nach Samuel (1959): supervised, unsupervised und reinforcement learning, dazu semi- und self-supervised learning.</p>
 
@@ -121,7 +121,7 @@ Deep Learning ist eine Variante des ML.
 
 ## 9. Kernbegriffe: Künstliche Neuronale Netze und Deep Learning
 
-![[pictures/ai4iot/00/Lecture00_Pg013_Kernbegriffe_K_Nstliche_Neuronale_Netze_Und.png]]
+![[pictures/ai4iot/00/Lecture00_Pg013_Kernbegriffe_K_Nstliche_Neuronale_Netze_Und.webp]]
 
 <p class="image-caption">Künstliche neuronale Netze nach Schmidhuber (2014): vom Perceptron (Rosenblatt 1958) bis zu Deep Learning und Generative AI.</p>
 
@@ -135,7 +135,7 @@ Schmidhuber (2014): "A standard neural network (NN) consists of many simple, con
 
 ### Machine Learning und Deep Learning im Verhältnis
 
-![[pictures/ai4iot/00/Lecture00_Pg014_Machine_Learning_Und_Deep_Learning_Im.png]]
+![[pictures/ai4iot/00/Lecture00_Pg014_Machine_Learning_Und_Deep_Learning_Im.webp]]
 
 <p class="image-caption">Machine Learning, künstliche neuronale Netze und Deep Learning als geschachtelte Mengen (Janiesch, Zschech und Heinrich 2021).</p>
 
@@ -143,7 +143,7 @@ Janiesch, Zschech und Heinrich (2021) zeigen die Begriffe als ineinander geschac
 
 ## 10. OT, IT, IoT und Digitale Zwillinge
 
-![[pictures/ai4iot/00/Lecture00_Pg015_Ot_It_Iot_Und_Digitale_Zwillinge.png]]
+![[pictures/ai4iot/00/Lecture00_Pg015_Ot_It_Iot_Und_Digitale_Zwillinge.webp]]
 
 <p class="image-caption">IoT-Definitionen nach IIC und NISTIR 8316: IoT-Umgebung, IoT-System, IoT-Komponente, Sensor und Aktor.</p>
 
@@ -158,7 +158,7 @@ Die IoT-Begriffe stammen aus dem Vokabular des Industry IoT Consortium (IIC, 202
 
 ### IoT-Plattform
 
-![[pictures/ai4iot/00/Lecture00_Pg016_Iot_Plattform.png]]
+![[pictures/ai4iot/00/Lecture00_Pg016_Iot_Plattform.webp]]
 
 <p class="image-caption">Die IoT-Plattform nach NISTIR 8259B: ein meist von Drittanbietern bereitgestelltes SaaS-Werkzeug für Geräte, Konnektivität, Daten, Sicherheit und Integration.</p>
 
@@ -166,11 +166,11 @@ NISTIR 8259B definiert eine IoT-Plattform als typischerweise von einem Drittanbi
 
 ### Komponente, System und Umgebung
 
-![[pictures/ai4iot/00/Lecture00_Pg017_Komponente_System_Und_Umgebung.png]]
+![[pictures/ai4iot/00/Lecture00_Pg017_Komponente_System_Und_Umgebung.webp]]
 
 <p class="image-caption">Die Beziehungen zwischen IoT-Komponente, IoT-System und IoT-Umgebung (NISTIR 8316).</p>
 
-![[pictures/ai4iot/00/Lecture00_Pg018_Komponente_System_Und_Umgebung.png]]
+![[pictures/ai4iot/00/Lecture00_Pg018_Komponente_System_Und_Umgebung.webp]]
 
 <p class="image-caption">Beispiel einer IoT-Umgebung: Systeme überlappen und verschachteln sich, und einzelne Komponenten gehören zu keinem System.</p>
 

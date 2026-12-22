@@ -25,7 +25,7 @@ date: 2026-12-17
 
 ## 1. Fragestellung, Datentyp und Design bestimmen die Analyse
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg048_Analysewahl.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg048_Analysewahl.webp]]
 
 <p class="image-caption">Drei Datentypen mit Fragestellung und passender Analyse.</p>
 
@@ -39,7 +39,7 @@ Dazu kommt eine Designentscheidung: Sind die Daten unabhängig (verschiedene Per
 
 ## 2. Der p-Wert setzt die Daten zur Nullhypothese in Beziehung
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg049_P_Wert.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg049_P_Wert.webp]]
 
 <p class="image-caption">Verteilung der Teststatistik unter der Nullhypothese; beide Randflächen zusammen ergeben den p-Wert.</p>
 
@@ -49,7 +49,7 @@ Den p-Wert beeinflussen Fallzahl, Streuung, Effekt und der gewählte Test. Ein k
 
 ## 3. Praktische Relevanz braucht eine Effektgröße und einen Maßstab
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg050_Effektgroesse.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg050_Effektgroesse.webp]]
 
 <p class="image-caption">Geschätzter Vorteil +0,4 Punkte mit 95-%-Konfidenzintervall von +0,1 bis +0,7 und einem Planungsmaßstab von +0,5.</p>
 
@@ -57,7 +57,7 @@ Der geschätzte Vorteil beträgt +0,4 Punkte, das 95-%-Konfidenzintervall reicht
 
 ## 4. Die Regressionssteigung hat eine Einheit
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg051_Regressionssteigung.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg051_Regressionssteigung.webp]]
 
 <p class="image-caption">Achsenabschnitt, Steigung und Residuum der einfachen Regression.</p>
 
@@ -71,7 +71,7 @@ Ist $X$ ein binärer Prädiktor (0/1), beschreibt $b_1$ einen Gruppenunterschied
 
 ## 5. Multiple Regression liefert bedingte Schätzungen
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg052_Multiple_Regression.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg052_Multiple_Regression.webp]]
 
 <p class="image-caption">Ein vollständig interpretierter Koeffizient: Einheit des Prädiktors, Einheit der Zielgröße, modellierte Bedingung.</p>
 
@@ -85,7 +85,7 @@ Ein vollständiger Bericht nennt zusätzlich die Fallzahl, die Unsicherheit und 
 
 ## 6. Ausgelassene Größen und ähnliche Prädiktoren
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg053_Ausgelassene_Groessen.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg053_Ausgelassene_Groessen.webp]]
 
 <p class="image-caption">Eine ausgelassene Größe als gemeinsame Ursache und zwei stark verbundene Prädiktoren.</p>
 
@@ -94,7 +94,7 @@ Ein vollständiger Bericht nennt zusätzlich die Fallzahl, die Unsicherheit und 
 
 ## 7. Moderation: Ein Kontrast hängt von einer Bedingung ab
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg054_Moderation.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg054_Moderation.webp]]
 
 <p class="image-caption">Verschiedene Steigungen von X auf Y bei niedrigem und hohem W.</p>
 
@@ -104,7 +104,7 @@ Der Zusammenhang von $X$ mit $Y$ beim Moderatorwert $W = w$ ist $b_1 + b_3 w$. I
 
 ## 8. Spotlight und Floodlight prüfen bedingte Vergleiche
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg055_Spotlight_Floodlight.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg055_Spotlight_Floodlight.webp]]
 
 <p class="image-caption">Geschätzter Unterschied Ressourcen minus Kosten bei Dringlichkeit 1, 3 und 5: 2,0, 1,2 und 0,4 Punkte.</p>
 
@@ -120,7 +120,7 @@ Die Folie zeigt nur Punktschätzungen. Für ein Intervallband wären zusätzlich
 
 ## 9. Mediation modelliert einen Vermittlungsweg
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg056_Mediation.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg056_Mediation.webp]]
 
 <p class="image-caption">Botschaft, Bequemlichkeit und Leihabsicht mit den Pfaden a, b und c′.</p>
 
@@ -130,7 +130,7 @@ Die Interpretation hat Grenzen. Die zeitliche Reihenfolge muss passen (die Beque
 
 ## 10. Bootstrap macht die Unsicherheit eines indirekten Pfads sichtbar
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg057_Bootstrap.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg057_Bootstrap.webp]]
 
 <p class="image-caption">Bootstrap-Schätzungen von a × b = 0,20 mit einem illustrativen Intervall von −0,05 bis 0,52.</p>
 
@@ -140,7 +140,7 @@ Das Verfahren wiederholt drei Schritte viele Male: Einheiten mit Zurücklegen zi
 
 ## 11. Ein gekrümmter Zusammenhang kann die Empfehlung ändern
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg058_Quadratischer_Zusammenhang.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg058_Quadratischer_Zusammenhang.webp]]
 
 <p class="image-caption">Vorhergesagte Leihabsicht in Abhängigkeit vom Vorlauf in Tagen, mit Maximum bei 2 Tagen.</p>
 
@@ -154,7 +154,7 @@ Ein quadratisches Modell erlaubt eine wechselnde Steigung. Hier steigt die vorhe
 
 ## 12. Kausalität braucht mehr als einen Zusammenhang
 
-![[pictures/appliedmarketresearch/06/Lecture06_Pg059_Kausalitaet.png]]
+![[pictures/appliedmarketresearch/06/Lecture06_Pg059_Kausalitaet.webp]]
 
 <p class="image-caption">Drei Erklärungen für einen Zusammenhang zwischen Vertrautheit und Nutzung.</p>
 

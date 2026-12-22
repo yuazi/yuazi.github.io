@@ -15,7 +15,7 @@ The 2026 deck covers this material as the Arrays section (pp 246-272). The $T_{a
 
 ## Mental Model for Arrays
 
-![[pictures/programverification/10/Lecture10_Pg254_Arrays_As_Maps.png]]
+![[pictures/programverification/10/Lecture10_Pg254_Arrays_As_Maps.webp]]
 
 - **Arrays as Maps**: In formal verification, an array is not a block of memory; it is a **Function** (or Map) from indices to values.
 - **Select and Store**: We interact with this map using two operations: `select(a, i)` (reading) and `store(a, i, v)` (writing).
@@ -24,7 +24,7 @@ The 2026 deck covers this material as the Arrays section (pp 246-272). The $T_{a
 
 ## The SMT Theory of Arrays ($T_{arr}$)
 
-![[pictures/programverification/10/Lecture10_Pg259_Theory_Of_Arrays_Tarr.png]]
+![[pictures/programverification/10/Lecture10_Pg259_Theory_Of_Arrays_Tarr.webp]]
 
 The signature $\Sigma_{arr}$ includes $\{ \text{select, store, } = \}$.
 
@@ -41,20 +41,20 @@ The signature $\Sigma_{arr}$ includes $\{ \text{select, store, } = \}$.
 
 ## Arrays in Boostan
 
-![[pictures/programverification/10/Lecture10_Pg268_Arrays_In_Boostan.png]]
+![[pictures/programverification/10/Lecture10_Pg268_Arrays_In_Boostan.webp]]
 
 We extend Boostan to support array assignments like `a[i] := expr`.
 
 ### 1. Syntax Extension
 
-![[pictures/programverification/10/Lecture10_Pg269_Grammar_With_Array_Assignment.png]]
+![[pictures/programverification/10/Lecture10_Pg269_Grammar_With_Array_Assignment.webp]]
 
 - **Left-hand side (LHS)**: Can now be a variable `x` or an array access `a[i]`.
 - **Grammar**: $X_{lhs} \to X_{var} \mid X_{var}[X_{expr}]$.
 
 ### 2. Relational Semantics
 
-![[pictures/programverification/10/Lecture10_Pg270_Semantics_Of_Array_Assignment.png]]
+![[pictures/programverification/10/Lecture10_Pg270_Semantics_Of_Array_Assignment.webp]]
 
 The relation for `a[i] := expr` is defined by:
 
@@ -69,7 +69,7 @@ We add a new rule to the Hoare Proof System to handle array updates:
 
 ### Array Assignment Axiom (arrassig)
 
-![[pictures/programverification/10/Lecture10_Pg271_Array_Assignment_Axiom.png]]
+![[pictures/programverification/10/Lecture10_Pg271_Array_Assignment_Axiom.webp]]
 
 The formal rule is:
 $$\{ \phi[a \mapsto \text{store}(a, i, \text{expr})] \} \ a[i] := \text{expr} \ \{ \phi \}$$

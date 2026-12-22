@@ -26,7 +26,7 @@ $$
 \dot{x}=-y-z,\quad \dot{y}=x+ay,\quad \dot{z}=b+z(x-c)
 $$
 
-![[pictures/topics/generative/attractor-rossler.png]]
+![[pictures/topics/generative/attractor-rossler.webp]]
 
 <p class="image-caption">A ribbon that spirals out, gets flipped up and folded back in, over and over. Rendered from the equations on this page.</p>
 
@@ -36,7 +36,7 @@ $$
 \dot{x}=\sin y-bx,\quad \dot{y}=\sin z-by,\quad \dot{z}=\sin x-bz
 $$
 
-![[pictures/topics/generative/attractor-thomas.png]]
+![[pictures/topics/generative/attractor-thomas.webp]]
 
 <p class="image-caption">A particle bouncing around a lattice of sine-shaped hills, never settling. Rendered from the equations on this page.</p>
 
@@ -50,7 +50,7 @@ $$
 \end{aligned}
 $$
 
-![[pictures/topics/generative/attractor-aizawa.png]]
+![[pictures/topics/generative/attractor-aizawa.webp]]
 
 <p class="image-caption">A ball wrapped in thread, with a tube punched through the middle. Rendered from the equations on this page.</p>
 
@@ -60,7 +60,7 @@ $$
 \dot{x}=-ax-4y-4z-y^2,\quad \dot{y}=-ay-4z-4x-z^2,\quad \dot{z}=-az-4x-4y-x^2
 $$
 
-![[pictures/topics/generative/attractor-halvorsen.png]]
+![[pictures/topics/generative/attractor-halvorsen.webp]]
 
 <p class="image-caption">Three arms that look the same, like a propeller drawn by one endless pen stroke. Rendered from the equations on this page.</p>
 
@@ -70,7 +70,7 @@ $$
 \dot{x}=a(y-x),\quad \dot{y}=(c-a)x-xz+cy,\quad \dot{z}=xy-bz
 $$
 
-![[pictures/topics/generative/attractor-chen.png]]
+![[pictures/topics/generative/attractor-chen.webp]]
 
 <p class="image-caption">Two wings like Lorenz's butterfly, flown faster and wider. Rendered from the equations on this page.</p>
 
@@ -86,7 +86,7 @@ $$
 \text{De Jong: } x'=\sin(ay)-\cos(bx),\quad y'=\sin(cx)-\cos(dy)
 $$
 
-![[pictures/topics/generative/maps-clifford-dejong.png]]
+![[pictures/topics/generative/maps-clifford-dejong.webp]]
 
 <p class="image-caption">Each dot jumps to a new spot by a simple rule; after millions of jumps the dots draw a lace pattern. Brighter means visited more often. Rendered from the equations on this page.</p>
 

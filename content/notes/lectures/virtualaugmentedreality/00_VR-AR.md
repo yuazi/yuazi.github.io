@@ -13,7 +13,7 @@ date: 2026-04-14
 
 The course is organized around one practical idea: VR/AR is not only a rendering topic. A working immersive system sits at the intersection of graphics, tracking, computer vision, human-computer interaction, perception, and evaluation. The lectures build the technical vocabulary; the project forces those ideas into an actual interactive artifact.
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg004_Course_Philosophy.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg004_Course_Philosophy.webp]]
 
 <p class="image-caption">The course philosophy is student-centered, interactive, hands-on, and project-based.</p>
 
@@ -21,7 +21,7 @@ The course is organized around one practical idea: VR/AR is not only a rendering
 
 VR and AR are introduced as visual computing fields with strong ties to computer graphics, computer vision, HCI, perception, and visualization. The course goal is to understand both the conceptual foundations and the engineering constraints that make immersive systems hard.
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg009_Course_Outline.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg009_Course_Outline.webp]]
 
 <p class="image-caption">The tentative outline starts with definitions and history, then moves through HCD, hardware, tracking, computer vision, calibration, coherence, perception, interaction, haptics, accessibility, immersive analytics, and evaluation.</p>
 
@@ -36,7 +36,7 @@ The overview of course topics closes with the future of VR/AR, illustrated with 
 
 ## 2. Course Structure
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg029_Course_Structure.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg029_Course_Structure.webp]]
 
 <p class="image-caption">The course uses a blended structure: classical theory lectures on Tuesdays and interactive exercise groups on Thursdays.</p>
 
@@ -46,7 +46,7 @@ For exam preparation, treat the lectures as the conceptual backbone and the exer
 
 ## 3. Assessment Logic
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg030_Collecting_Points.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg030_Collecting_Points.webp]]
 
 <p class="image-caption">The course uses a 100-point system split between the project and quizzes.</p>
 
@@ -60,7 +60,7 @@ The course score is accumulated during the semester:
 
 ## 4. Team Project
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg031_Team_Project.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg031_Team_Project.webp]]
 
 <p class="image-caption">The project is done in teams of three, with a topic chosen by the team or inspired by course suggestions.</p>
 
@@ -76,7 +76,7 @@ Deliverables normally include:
 
 ## 5. Oral Exam and Eligibility
 
-![[pictures/virtualaugmentedreality/00/Lecture00_Pg036_Oral_Exam.png]]
+![[pictures/virtualaugmentedreality/00/Lecture00_Pg036_Oral_Exam.webp]]
 
 <p class="image-caption">Participation in the oral exam requires at least 60 collected points from the project and quizzes.</p>
 

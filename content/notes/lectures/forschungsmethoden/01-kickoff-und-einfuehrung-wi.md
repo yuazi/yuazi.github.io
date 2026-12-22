@@ -19,7 +19,7 @@ date: 2026-10-27
 
 ## 1. Vorlesungsplan
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg023_Vorlesungsplan.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg023_Vorlesungsplan.webp]]
 
 <p class="image-caption">Aufbau des Moduls: Basis, Vertiefung und Anwendung im Konferenzplanspiel, mit allen Terminen.</p>
 
@@ -37,7 +37,7 @@ Zu den Vorlesungen gehören Übungen (23.10., 30.10., 06.11.), in denen gute und
 
 ## 2. Lernziele
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg022_Lernziele.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg022_Lernziele.webp]]
 
 <p class="image-caption">Die Lernziele des Moduls.</p>
 
@@ -52,11 +52,11 @@ Für die Kick-Off-Einheit: den WIUS kennenlernen, die inhaltliche Motivation ver
 
 ## 3. Das Modulteam
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg006_Das_Modulteam.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg006_Das_Modulteam.webp]]
 
 <p class="image-caption">Prof. Dr. Georg Herzwurm und Dr. Dimitri Petrik.</p>
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg007_Das_Modulteam.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg007_Das_Modulteam.webp]]
 
 <p class="image-caption">Prof. Dr. Gero Strobel, Lara Kollikowski und Carolin Mombrey.</p>
 
@@ -64,7 +64,7 @@ Modulverantwortlich sind Prof. Dr. Georg Herzwurm (Abteilung VIII, Wirtschaftsin
 
 ### Prof. Dr. Georg Herzwurm
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg008_Prof_Dr_Georg_Herzwurm.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg008_Prof_Dr_Georg_Herzwurm.webp]]
 
 <p class="image-caption">Prof. Dr. Georg Herzwurm und seine Funktionen.</p>
 
@@ -72,7 +72,7 @@ Herzwurm leitet Abteilung VIII des BWI. Er ist Sprecher des GI-Fachausschusses A
 
 ### Der WIUS
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg009_Der_Wius.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg009_Der_Wius.webp]]
 
 <p class="image-caption">Der WIUS: Qualitätsmanagement, data- und software-intensive Business und Anforderungs- und Produktmanagement.</p>
 
@@ -80,11 +80,11 @@ Der WIUS (Wirtschaftsinformatik Universität Stuttgart II) beschäftigt sich mit
 
 ### Module des WIUS
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg010_Module_Des_Wius.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg010_Module_Des_Wius.webp]]
 
 <p class="image-caption">Vertiefungsmodule des WIUS für Master WI und BWL.</p>
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg011_Module_Des_Wius.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg011_Module_Des_Wius.webp]]
 
 <p class="image-caption">Module nur für den Master WI, darunter Forschungsmethoden der WI.</p>
 
@@ -92,7 +92,7 @@ Vertiefungsmodule für Master WI und BWL sind Management von IT-Unternehmen (WiS
 
 ### Dr. Dimitri Petrik
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg012_Dr_Dimitri_Petrik.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg012_Dr_Dimitri_Petrik.webp]]
 
 <p class="image-caption">Dr. Dimitri Petrik mit Werdegang und Publikationen.</p>
 
@@ -100,7 +100,7 @@ Petrik ist Postdoktorand in Abteilung VIII, promovierte an der Graduiertenschule
 
 ## 4. Inhaltliche Motivation
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg016_Inhaltliche_Motivation.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg016_Inhaltliche_Motivation.webp]]
 
 <p class="image-caption">Warum die Welt Wissenschaft und Forschung braucht (Boris Fehse).</p>
 
@@ -108,11 +108,11 @@ Petrik ist Postdoktorand in Abteilung VIII, promovierte an der Graduiertenschule
 
 ### Forscherprofile in der Industrie
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg017_Forscherprofile_In_Der_Industrie.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg017_Forscherprofile_In_Der_Industrie.webp]]
 
 <p class="image-caption">Forscherstellen bei Amazon und den wertvollsten Marken.</p>
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg018_Forscherprofile_In_Der_Industrie.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg018_Forscherprofile_In_Der_Industrie.webp]]
 
 <p class="image-caption">Die Promotion als neuer MBA.</p>
 
@@ -120,11 +120,11 @@ Forscherprofile sind auch in Industrie und Hochtechnologie-Unternehmen zunehmend
 
 ### Entscheidungsintelligenz durch Evidenz
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg019_Entscheidungsintelligenz_Durch_Evidenz.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg019_Entscheidungsintelligenz_Durch_Evidenz.webp]]
 
 <p class="image-caption">Evidenzbasiertes Handeln reicht weiter als Handeln nach Bauchgefühl (Pratt 2019).</p>
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg020_Entscheidungsintelligenz_Durch_Evidenz.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg020_Entscheidungsintelligenz_Durch_Evidenz.webp]]
 
 <p class="image-caption">In God we trust, all others must bring data (W. Edwards Deming).</p>
 
@@ -132,11 +132,11 @@ Pratt (2019) beschreibt Entscheidungsintelligenz durch Evidenz: Handeln nach Bau
 
 ## 5. Ablauf im Blended Learning
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg024_Ablauf_Im_Blended_Learning.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg024_Ablauf_Im_Blended_Learning.webp]]
 
 <p class="image-caption">Vorlesungen, Übungen, eigene Beiträge und Peer-Feedback im Blended Learning.</p>
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg025_Ablauf_Im_Blended_Learning.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg025_Ablauf_Im_Blended_Learning.webp]]
 
 <p class="image-caption">ILIAS als zentrale Lernplattform.</p>
 
@@ -146,7 +146,7 @@ ILIAS ist die zentrale Plattform: Dort liegen die zu analysierenden Artikel und 
 
 ## 6. Formalia
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg027_Formalia.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg027_Formalia.webp]]
 
 <p class="image-caption">Die Prüfungsleistung: Leistung in der Übung und mündliche Prüfung.</p>
 
@@ -154,7 +154,7 @@ Die Prüfungsleistung (6 ECTS) besteht aus der Leistung in der Übung und einer 
 
 ### Konferenzplanspiel
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg028_Konferenzplanspiel.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg028_Konferenzplanspiel.webp]]
 
 <p class="image-caption">Formalia des Konferenzplanspiels.</p>
 
@@ -166,7 +166,7 @@ Die Prüfungsleistung (6 ECTS) besteht aus der Leistung in der Übung und einer 
 
 ## 7. Literaturhinweise
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg030_Literaturhinweise.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg030_Literaturhinweise.webp]]
 
 <p class="image-caption">Literaturempfehlungen für das Modul.</p>
 
@@ -182,7 +182,7 @@ Die Prüfungsleistung (6 ECTS) besteht aus der Leistung in der Übung und einer 
 
 ## 8. Was ist die Wirtschaftsinformatik?
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg032_Was_Ist_Die_Wirtschaftsinformatik.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg032_Was_Ist_Die_Wirtschaftsinformatik.webp]]
 
 <p class="image-caption">Lernziele der ersten Vorlesungseinheit.</p>
 
@@ -190,7 +190,7 @@ Lernziele der ersten Vorlesungseinheit: die WI mit ihren Zielen und Forschungsme
 
 ### Definition
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg034_Definition.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg034_Definition.webp]]
 
 <p class="image-caption">Definitionen der WI und ihre Einordnung in den Fächerkanon (Mertens 2019).</p>
 
@@ -198,7 +198,7 @@ Die WI ist eine methodenpluralistische Erkenntnisstrategie, die Instrumente aus 
 
 ### Charakteristika als Forschungsdisziplin
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg035_Charakteristika_Als_Forschungsdisziplin.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg035_Charakteristika_Als_Forschungsdisziplin.webp]]
 
 <p class="image-caption">Die WI als interdisziplinäre Real-, Formal- und Ingenieurswissenschaft.</p>
 
@@ -209,7 +209,7 @@ Die WI ist eine methodenpluralistische Erkenntnisstrategie, die Instrumente aus 
 
 ### Gegenstand: Informationssysteme
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg036_Gegenstand_Informationssysteme.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg036_Gegenstand_Informationssysteme.webp]]
 
 <p class="image-caption">Informationssysteme als soziotechnische Systeme aus Mensch, Aufgabe und Technik.</p>
 
@@ -219,7 +219,7 @@ Das Modell dahinter ist MAT: Mensch, Aufgabe, Technik. Menschen erfüllen als Nu
 
 ### Schwesterdisziplinen: WI und Information Systems
 
-![[pictures/forschungsmethoden/01/Lecture01_Pg037_Schwesterdisziplinen_Wi_Und_Information_Systems.png]]
+![[pictures/forschungsmethoden/01/Lecture01_Pg037_Schwesterdisziplinen_Wi_Und_Information_Systems.webp]]
 
 <p class="image-caption">Information Systems Research und Wirtschaftsinformatik im Vergleich.</p>
 

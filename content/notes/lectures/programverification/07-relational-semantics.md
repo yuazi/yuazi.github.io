@@ -20,7 +20,7 @@ date: 2025-05-05
 
 ## What is a Program State?
 
-![[pictures/programverification/07/Lecture07_Pg181_Program_State.png]]
+![[pictures/programverification/07/Lecture07_Pg181_Program_State.webp]]
 
 A **Program State** $s$ is a function that assigns a value to every variable in the program.
 
@@ -31,13 +31,13 @@ A **Program State** $s$ is a function that assigns a value to every variable in 
 
 ## Relational Semantics of Boostan
 
-![[pictures/programverification/07/Lecture07_Pg180_Idea_Binary_Relation.png]]
+![[pictures/programverification/07/Lecture07_Pg180_Idea_Binary_Relation.webp]]
 
 We define the meaning (semantics) of each Boostan statement $[[\text{stmt}]]$ as a relation $R \subseteq \text{State} \times \text{State}$.
 
 ### 1. Assignment: `x := expr`
 
-![[pictures/programverification/07/Lecture07_Pg184_Semantics_Of_Assignment.png]]
+![[pictures/programverification/07/Lecture07_Pg184_Semantics_Of_Assignment.webp]]
 
 The relation consists of pairs $(s, s')$ where:
 
@@ -58,7 +58,7 @@ $$[[st_1; st_2]] = [[st_1]] \circ [[st_2]] = \{ (s, s'') \mid \exists s', (s, s'
 
 ### 3. If-Then-Else: `if (B) {st1} else {st2}`
 
-![[pictures/programverification/07/Lecture07_Pg190_Semantics_Of_If_Then_Else.png]]
+![[pictures/programverification/07/Lecture07_Pg190_Semantics_Of_If_Then_Else.webp]]
 
 The relation follows one of two branches based on the Boolean condition $B$.
 
@@ -69,7 +69,7 @@ $$[[ \text{if } B \ \{st_1\} \ \text{else } \{st_2\} ]] = (\{B\} \times \text{St
 
 ## Semantics of Loops: `while (B) {st}`
 
-![[pictures/programverification/07/Lecture07_Pg193_Semantics_Of_While.png]]
+![[pictures/programverification/07/Lecture07_Pg193_Semantics_Of_While.webp]]
 
 Loops are the most complex part of relational semantics. We use the **Reflexive Transitive Closure** ($R^*$) to model an arbitrary number of iterations (0 or more).
 
@@ -86,7 +86,7 @@ $$[[ \text{while } B \ \{st\} ]] = R_{body}^* \cap (\text{State} \times \{\neg B
 
 ## Precondition-Postcondition Pairs
 
-![[pictures/programverification/07/Lecture07_Pg199_Precondition_Postcondition_Pairs.png]]
+![[pictures/programverification/07/Lecture07_Pg199_Precondition_Postcondition_Pairs.webp]]
 
 We say a program is **correct** with respect to a precondition $\phi_{\text{pre}}$ and a postcondition $\phi_{\text{post}}$ if the set of all possible final states is contained within the postcondition.
 

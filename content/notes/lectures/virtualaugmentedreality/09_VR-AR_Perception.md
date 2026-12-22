@@ -23,7 +23,7 @@ date: 2026-06-13
 
 ### A Collection Of Aphorisms
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg002_What_Is_Perception_Quotes.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg002_What_Is_Perception_Quotes.webp]]
 
 <p class="image-caption">Four quotes (Riordan, Bergson, Planck, Huxley) framing the lecture: humans see what they want to see, what the mind is prepared to comprehend, and what their stance on the world allows.</p>
 
@@ -31,7 +31,7 @@ The four quotes are the lecture's hook. Perception is not a passive readout of t
 
 ### Sensory Pathway And A Working Definition
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg003_What_Is_Perception_Definition.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg003_What_Is_Perception_Definition.webp]]
 
 <p class="image-caption">Sensory organs (eye, ear, nose, tongue, skin) deliver information to specialized cortices via thalamus and brain stem. Visual perception is the process of understanding and interpreting what the eyes see.</p>
 
@@ -39,7 +39,7 @@ Sensory organs receive information and pass it to the relevant cortex; the brain
 
 ## 2. Why Perception Matters For VR And AR
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg004_Why_Is_This_Important.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg004_Why_Is_This_Important.webp]]
 
 <p class="image-caption">For visualization and graphics, perception research gives optimized presentation and helps hidden structure emerge. With AR/VR the presentation space grows, and the need for an optimized layout grows with it.</p>
 
@@ -48,7 +48,7 @@ Sensory organs receive information and pass it to the relevant cortex; the brain
 
 ## 3. Graphical Perception In 2D
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg005_Graphical_Perception_In_2d.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg005_Graphical_Perception_In_2d.webp]]
 
 <p class="image-caption">Cleveland and McGill (1984): elementary perceptual tasks ranked by human accuracy. Position on a common scale is most accurate, then non-aligned position, length, direction, angle, area, volume, curvature, shading and colour saturation.</p>
 
@@ -56,7 +56,7 @@ Cleveland and McGill built the foundation by identifying elementary perceptual t
 
 ## 4. Graphical Perception In 3D
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg006_Graphical_Perception_In_3d.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg006_Graphical_Perception_In_3d.webp]]
 
 <p class="image-caption">From small multiples on a 2D screen to a single 3D cube on screen to immersive cube in AR/VR. Findings from 2D do not translate directly: AR mixes real and virtual, VR makes data harder to perceive at all.</p>
 
@@ -69,7 +69,7 @@ The rest of the lecture works through the specific visual features that break.
 
 ### 4.1 Depth
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg007_Visual_Features_Depth.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg007_Visual_Features_Depth.webp]]
 
 <p class="image-caption">Egocentric depth (observer to target) and exocentric depth (between two targets) are both underestimated in AR and VR. Visual adjustments, sensory feedback, presence, stereopsis and motion can claw some of it back.</p>
 
@@ -82,7 +82,7 @@ For data visualization in VR this matters because relative positions encode quan
 
 ### 4.2 Size
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg008_Visual_Features_Size.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg008_Visual_Features_Size.webp]]
 
 <p class="image-caption">A linear relationship exists between size and depth-judgement error. Size is underestimated in virtual environments, and depends on display and environment context. Avatar hand realism (Ogawa et al.) and AR display type (Ahn et al.) modulate the effect.</p>
 
@@ -92,7 +92,7 @@ For data visualization in VR this matters because relative positions encode quan
 
 ### 4.3 Colour In AR
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg009_Visual_Features_Color_Ar.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg009_Visual_Features_Color_Ar.webp]]
 
 <p class="image-caption">2D colour guidelines exist, but in AR the illumination and colours of the real world interfere with the virtual encoding (data viz overlaid on a building facade, situated visualization on a building exterior).</p>
 
@@ -100,7 +100,7 @@ The 2D guidelines for colour encoding (palettes, perceptual uniformity, colour-b
 
 ### 4.4 Colour In VR
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg010_Visual_Features_Color_Vr.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg010_Visual_Features_Color_Vr.webp]]
 
 <p class="image-caption">VR has the same problem against the skybox and the terrain: virtual scatterplot colours fight a sky-blue background; red/green/blue squares are read differently when the sky is bright.</p>
 
@@ -108,7 +108,7 @@ In VR the interference comes from the virtual background instead of the real wor
 
 ### 4.5 Graphical Perception In 3D Visualizations
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg011_Graphical_Perception_3d_Visualizations.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg011_Graphical_Perception_3d_Visualizations.webp]]
 
 <p class="image-caption">Research designs that test 3D graphical perception: point clouds and scatterplots, trend identification and outlier detection tasks, on 2D desktop versus handheld AR versus HMD, measured objectively (accuracy, time) and subjectively (ease of use).</p>
 
@@ -125,7 +125,7 @@ This is the experimental scaffolding behind the depth, size, and colour findings
 
 ### What Attention Is
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg012_Visual_Attention.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg012_Visual_Attention.webp]]
 
 <p class="image-caption">A rabbit photo next to the same photo with a saliency heatmap. Visual attention is a cognitive process that selects relevant information and filters out the rest. Overt attention moves the eyes; covert attention does not.</p>
 
@@ -138,7 +138,7 @@ Most heatmap-style eye tracking captures overt attention; covert attention has t
 
 ### The Visual System Has A Tiny Detail Window
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg013_Visual_System_Fixations_Saccades.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg013_Visual_System_Fixations_Saccades.webp]]
 
 <p class="image-caption">Only a small part of the visual field has detailed vision. To build a detailed impression of the scene the eye alternates between fixations (acquiring detail) and saccades (jumping to a new location).</p>
 
@@ -146,7 +146,7 @@ Detailed vision is restricted to the fovea (a tiny central patch). To collect de
 
 ### Preattentive Features
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg014_Preattentive_Features.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg014_Preattentive_Features.webp]]
 
 <p class="image-caption">An orange dot among blue dots and an orange dot among red squares pop out within 200-250ms regardless of distractor count. Conjunctions of features (orange dot among blue dots and orange squares) require serial search.</p>
 
@@ -159,7 +159,7 @@ These are the building blocks of any "make this stand out" design decision.
 
 ### Feature Integration Theory
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg015_Preattentive_Features_Treisman.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg015_Preattentive_Features_Treisman.webp]]
 
 <p class="image-caption">Treisman's Feature Integration Theory: separate feature maps (red, green, yellow, blue, luminance, orientation, size, contrast) feed a master map of locations under a focus of attention.</p>
 
@@ -167,7 +167,7 @@ Treisman's Feature Integration Theory is the dominant account of preattentive pr
 
 ### Post-Attentive Amnesia
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg016_Post_Attentive_Amnesia.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg016_Post_Attentive_Amnesia.webp]]
 
 <p class="image-caption">Studies on how much of a scene people retain after viewing it. Letting people preview the scene before the search task does not improve their search time.</p>
 
@@ -175,7 +175,7 @@ A counter-intuitive result: even after attending to a scene, people do not retai
 
 ### Change Blindness
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg017_Change_Blindness.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg017_Change_Blindness.webp]]
 
 <p class="image-caption">The classic Simons and Levin (1998) "Door" Study: people fail to notice that the person they are talking to is swapped with a different person when a door briefly interrupts the view.</p>
 
@@ -183,7 +183,7 @@ Change blindness: viewers fail to notice large changes that happen during an int
 
 ### Inattentional Blindness
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg018_Inattentional_Blindness.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg018_Inattentional_Blindness.webp]]
 
 <p class="image-caption">The Simons gorilla-style study: a salient object passes through the centre of the field of view while the viewer focuses on a counting task, and is not perceived.</p>
 
@@ -193,7 +193,7 @@ The two blindnesses (change and inattentional) are the practical reason why "I p
 
 ## 6. Benefits Of Visual Attention
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg019_Benefits_Of_Visual_Attention.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg019_Benefits_Of_Visual_Attention.webp]]
 
 <p class="image-caption">Two uses of attention research: attention guidance (steering the user) and interaction with scattered attention (designing for users whose attention is already split).</p>
 
@@ -204,7 +204,7 @@ Two practical pay-offs for a VR/AR designer:
 
 ### 6.1 Subjective Goals, Tasks, And Depicted Content
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg020_Attention_Guidance_Goals.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg020_Attention_Guidance_Goals.webp]]
 
 <p class="image-caption">A view of a garden with a small rabbit at the tree base; a grid of hand-drawn emoji faces. What you are looking for shapes what you see.</p>
 
@@ -212,7 +212,7 @@ The most powerful determinant: what the user is trying to do. The same scene rea
 
 ### 6.2 Scene Context
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg021_Attention_Guidance_Scene_Context.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg021_Attention_Guidance_Scene_Context.webp]]
 
 <p class="image-caption">A kitchen interior and a city street: gist of the scene is recognized in roughly 100 ms, and that gist constrains what the viewer attends to next.</p>
 
@@ -220,7 +220,7 @@ Scene context (kitchen, street, forest) is recognized very quickly and pre-loads
 
 ### 6.3 Image Properties
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg022_Attention_Guidance_Image_Properties.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg022_Attention_Guidance_Image_Properties.webp]]
 
 <p class="image-caption">High contrast photograph of a silhouette in a beam of light. Local image properties (contrast, edge density, luminance) bias attention bottom-up.</p>
 
@@ -228,7 +228,7 @@ Bottom-up image statistics matter independently of the task. High contrast, sali
 
 ### 6.4 Preattentive Features
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg023_Attention_Guidance_Preattentive_Features.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg023_Attention_Guidance_Preattentive_Features.webp]]
 
 <p class="image-caption">Searching for the red line among black lines is trivial; a starburst among coloured rectangles also pops. Not all preattentive features work equally well.</p>
 
@@ -236,7 +236,7 @@ Preattentive features (orientation, colour, motion) are the most reliable lever 
 
 ### 6.5 Level Of Detail And Rendering Style
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg024_Attention_Guidance_Level_Of_Detail.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg024_Attention_Guidance_Level_Of_Detail.webp]]
 
 <p class="image-caption">A non-photorealistic painted rendering of a street scene. Reducing detail outside the target region, or rendering it in a different style, steers attention to the target.</p>
 
@@ -244,7 +244,7 @@ Level of detail and rendering type matter. Reducing detail in non-target regions
 
 ### 6.6 Motion And Flickering
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg025_Attention_Guidance_Motion_Flickering.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg025_Attention_Guidance_Motion_Flickering.webp]]
 
 <p class="image-caption">A raccoon in a "praying" pose. Motion and flicker are extremely strong attention magnets, used widely in animation and UI.</p>
 
@@ -252,7 +252,7 @@ Motion and flicker are very effective. They are the reason animated UI elements 
 
 ### 6.7 Subtle Approaches
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg026_Attention_Guidance_Subtle_Sgd.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg026_Attention_Guidance_Subtle_Sgd.webp]]
 
 <p class="image-caption">Bailey, McNamara et al.'s Subtle Gaze Direction (SGD): a brief, peripheral luminance modulation pulls the gaze to a target region without being consciously noticed.</p>
 
@@ -262,7 +262,7 @@ Subtle Gaze Direction (Bailey, McNamara et al.) uses brief, peripheral modulatio
 
 ### Why The 2D Toolkit Is Not Enough
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg027_Attention_Guidance_Arvr_Tradeoffs.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg027_Attention_Guidance_Arvr_Tradeoffs.webp]]
 
 <p class="image-caption">2D solutions can work in AR/VR, but they alter targets, can have negative implications, and feel unnatural in an immersive environment.</p>
 
@@ -274,7 +274,7 @@ Three reasons to be careful when porting 2D attention guidance into AR/VR:
 
 ### 7.1 Adding Additional Elements
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg028_Attention_Guidance_Arvr_Adding_Elements.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg028_Attention_Guidance_Arvr_Adding_Elements.webp]]
 
 <p class="image-caption">An arrow pointing at an apple in a tree (Lange et al., HiveFive 2020); a yellow ring around the same apple (Doerr et al., Bees Birds and Butterflies, CHI EA 2023).</p>
 
@@ -282,7 +282,7 @@ Add a graphical element near the target: arrow, halo, ring, label. It is simple 
 
 ### 7.2 Blurring
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg029_Attention_Guidance_Arvr_Blurring.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg029_Attention_Guidance_Arvr_Blurring.webp]]
 
 <p class="image-caption">The apple tree with all non-target apples blurred; an impressionist painting (Hata, Koike, Sato) where unnoticed blur subtly redirects attention.</p>
 
@@ -290,7 +290,7 @@ Blur everything that is not the target. The target stays sharp and is unmodified
 
 ### 7.3 Automatic Locomotion
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg030_Attention_Guidance_Arvr_Move_User.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg030_Attention_Guidance_Arvr_Move_User.webp]]
 
 <p class="image-caption">A person on a spinning stool at a street performance. Moving the user automatically (rotating or translating their viewpoint) brings the target into view.</p>
 
@@ -298,7 +298,7 @@ If the user does not look in the right direction, move them. Translate or rotate
 
 ### 7.4 Virtual Actor
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg031_Attention_Guidance_Arvr_Actor.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg031_Attention_Guidance_Arvr_Actor.webp]]
 
 <p class="image-caption">A pointing gesture from a person on a Lego-Masters set. A virtual actor who looks or points at the target uses social gaze cueing to redirect the user.</p>
 
@@ -306,7 +306,7 @@ Use a virtual character whose gaze or pointing gesture cues the user. Joint atte
 
 ### 7.5 Motion Cues (HiveFive)
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg032_Attention_Guidance_Arvr_Motion_Hivefive.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg032_Attention_Guidance_Arvr_Motion_Hivefive.webp]]
 
 <p class="image-caption">HiveFive (Lange et al.): a swarm of small motion cues around the target leverages the very strong attention pull of motion.</p>
 
@@ -314,7 +314,7 @@ HiveFive (Lange et al.) drops a swarm of small moving elements around the target
 
 ### 7.6 Binocular Disparity (Deadeye)
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg033_Attention_Guidance_Arvr_Binocular_Disparity.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg033_Attention_Guidance_Arvr_Binocular_Disparity.webp]]
 
 <p class="image-caption">Deadeye (Krekhov et al.): the target is shown to one eye only (dichoptic presentation). The visual system flags this binocular rivalry as salient even though nothing in the image looks different.</p>
 
@@ -326,7 +326,7 @@ The gestalt laws are perceptual grouping rules: how the visual system decides th
 
 ### 8.1 Similarity
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg034_Gestalt_Similarity.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg034_Gestalt_Similarity.webp]]
 
 <p class="image-caption">Grids of squares and circles read as alternating columns; a grid where some circles are red reads as a coloured pattern overlaid on a grid of circles.</p>
 
@@ -334,7 +334,7 @@ Elements that share a visual property (shape, colour, size, orientation) are per
 
 ### 8.2 Proximity
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg035_Gestalt_Proximity.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg035_Gestalt_Proximity.webp]]
 
 <p class="image-caption">Six panels of squares: a regular grid reads as a grid, but spacing the squares into pairs or rotating the array makes the same elements group into pairs, rows, or diamonds.</p>
 
@@ -342,7 +342,7 @@ Elements that are spatially close are grouped together regardless of their colou
 
 ### 8.3 Closure
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg036_Gestalt_Closure.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg036_Gestalt_Closure.webp]]
 
 <p class="image-caption">A fragmented outline of a tiger and a dashed silhouette of an airplane: the visual system fills in the missing contours and perceives a complete shape.</p>
 
@@ -350,7 +350,7 @@ The visual system fills in missing contours to perceive complete shapes. Partial
 
 ### 8.4 Good Continuation
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg037_Gestalt_Good_Continuation.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg037_Gestalt_Good_Continuation.webp]]
 
 <p class="image-caption">Two crossing curves are perceived as two smooth continuous lines, not as four meeting endpoints. Two diverging lines of dots are perceived as two lines, not as a cloud.</p>
 
@@ -358,7 +358,7 @@ Lines and curves are perceived as continuing along their smoothest path. Where t
 
 ### 8.5 Common Fate
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg038_Gestalt_Common_Fate.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg038_Gestalt_Common_Fate.webp]]
 
 <p class="image-caption">A murmuration of birds and a small flock all moving the same direction. Elements moving in the same direction are grouped together regardless of their distance or appearance.</p>
 
@@ -366,7 +366,7 @@ Elements that move together belong together. A flock of birds is a single thing 
 
 ### 8.6 Good Figure (Pragnanz)
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg039_Gestalt_Good_Figure.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg039_Gestalt_Good_Figure.webp]]
 
 <p class="image-caption">The Olympic rings are perceived as five overlapping circles, not as the complex curved regions formed by their intersections. Overlapping square, circle and triangle read as three simple shapes.</p>
 
@@ -378,7 +378,7 @@ The lecture closes with a turn from perception to clinical and affective uses of
 
 ### 9.1 Overview Of Mental Health Applications
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg040_Psychology_Vrar_Overview.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg040_Psychology_Vrar_Overview.webp]]
 
 <p class="image-caption">Timeline 2001-2022 of AR/VR in mental health (neurosurgery, neurodevelopmental disorders, autism spectrum, HoloLens and Oculus research); application areas (clinical emergency management, anatomy and physiology education, electronic health record, procedural training).</p>
 
@@ -386,7 +386,7 @@ AR and VR have been used in mental health and illness as a therapeutic tool and 
 
 ### 9.2 Trash It, Punch It, Burn It
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg041_Psychology_Vrar_Trash_It.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg041_Psychology_Vrar_Trash_It.webp]]
 
 <p class="image-caption">Grieger, Klapperich, Hassenzahl (CHI EA 2021): VR scenes in which the user trashes, punches, or burns text representations of negative thoughts as a coping mechanism. A positivity condition replaces them with positive statements.</p>
 
@@ -394,7 +394,7 @@ A VR coping mechanism: the user encounters a textual representation of a negativ
 
 ### 9.3 Embodied Avatars And Body Awareness
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg042_Psychology_Vrar_Embodied_Avatars.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg042_Psychology_Vrar_Embodied_Avatars.webp]]
 
 <p class="image-caption">Doellinger, Wolf, Botsch, Latoschik, Wienrich (CHI 2023): the user sees a virtual body from behind and from a mirror. Embodiment can shift body awareness in measurable ways.</p>
 
@@ -402,7 +402,7 @@ Embodied avatars affect the user's self-experience. Seeing one's body as someone
 
 ### 9.4 OCD Exposure Therapy
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg043_Psychology_Vrar_Ocd_Therapy.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg043_Psychology_Vrar_Ocd_Therapy.webp]]
 
 <p class="image-caption">Torrao et al. (ICGI 2021) and Francova et al. (ICVR 2019): VR kitchens and bathrooms used as controlled exposure environments for obsessive-compulsive disorder therapy.</p>
 
@@ -410,7 +410,7 @@ Obsessive-compulsive disorder is treated clinically with exposure-and-response-p
 
 ### 9.5 Social Anxiety Awareness
 
-![[pictures/virtualaugmentedreality/09/Lecture09_Pg044_Psychology_Vrar_Social_Anxiety.png]]
+![[pictures/virtualaugmentedreality/09/Lecture09_Pg044_Psychology_Vrar_Social_Anxiety.webp]]
 
 <p class="image-caption">Maue and Flechtner (MuC 2022): a VR application Hopohopo that puts a viewer through everyday situations (handing out flyers, taking a bus, giving a lecture) to raise awareness of what social anxiety feels like.</p>
 

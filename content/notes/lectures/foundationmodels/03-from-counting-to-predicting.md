@@ -44,7 +44,7 @@ Most numbers in the lecture are the lecturer's own computations on 18 Project Gu
 
 ### Shannon's Game
 
-![[pictures/foundationmodels/03/Lecture03_Pg006_Guess_The_Next_Letter.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg006_Guess_The_Next_Letter.webp]]
 
 <p class="image-caption">Shannon's guessing game: how many guesses do you need for the next letter of each prefix?</p>
 
@@ -55,7 +55,7 @@ Two prefixes:
 
 The first is almost free to guess, the second is wide open. Shannon (1951) had people guess text letter by letter and counted how many guesses they needed. Prediction is easy where language is redundant and hard where it carries information.
 
-![[pictures/foundationmodels/03/Lecture03_Pg007_What_A_Character_5gram_Model_Predicts.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg007_What_A_Character_5gram_Model_Predicts.webp]]
 
 <p class="image-caption">A character 5-gram model trained on 1.9 M words of Gutenberg text, on the same two prefixes.</p>
 
@@ -63,7 +63,7 @@ A character 5-gram model gives `e` 91.2% after `...seat was tak` and spreads its
 
 ### A Language Model Is a Distribution over Sequences
 
-![[pictures/foundationmodels/03/Lecture03_Pg009_The_Chain_Rule_Predict_The_Next_Token.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg009_The_Chain_Rule_Predict_The_Next_Token.webp]]
 
 <p class="image-caption">The chain rule turns any distribution over sequences into a product of next-token predictions.</p>
 
@@ -79,7 +79,7 @@ The chain rule is exact for every distribution, so the modeling choices come lat
 
 ### A Short History
 
-![[pictures/foundationmodels/03/Lecture03_Pg010_A_Short_History_Of_Predicting_The_Next.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg010_A_Short_History_Of_Predicting_The_Next.webp]]
 
 <p class="image-caption">Seventy years of counting, then learning. The question (what comes next?) stayed the same.</p>
 
@@ -100,7 +100,7 @@ The 2007 "large language models" were n-gram models. The phrase is older than ne
 
 ### Most Words Are Rare
 
-![[pictures/foundationmodels/03/Lecture03_Pg015_Most_Words_Are_Rare.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg015_Most_Words_Are_Rare.webp]]
 
 <p class="image-caption">Moby Dick: 44% of its distinct words occur exactly once.</p>
 
@@ -108,11 +108,11 @@ _Moby Dick_ has 215,970 word tokens and 17,365 distinct words (types). 44% of th
 
 ### Zipf's Law
 
-![[pictures/foundationmodels/03/Lecture03_Pg016_Zipfs_Law_Frequency_Falls_Like_A_Power.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg016_Zipfs_Law_Frequency_Falls_Like_A_Power.webp]]
 
 <p class="image-caption">Rank against frequency on log-log axes is close to a straight line. The fit on ranks 10 to 10,000 has slope -1.22; the flat step at the end is the words seen once.</p>
 
-![[pictures/foundationmodels/03/Lecture03_Pg017_Zipfs_Law.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg017_Zipfs_Law.webp]]
 
 <p class="image-caption">Zipf's law and the five most frequent words in the Gutenberg selection.</p>
 
@@ -126,7 +126,7 @@ On a log-log plot this is a straight line with slope $-\alpha$. The Gutenberg fi
 
 ### Heaps' Law and Sparsity
 
-![[pictures/foundationmodels/03/Lecture03_Pg018_Heaps_Law_The_Vocabulary_Never_Stops_Growing.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg018_Heaps_Law_The_Vocabulary_Never_Stops_Growing.webp]]
 
 <p class="image-caption">Vocabulary size against tokens read. The fit V = 44 · N^0.48 is sub-linear: twice the text gives about 39% more words.</p>
 
@@ -138,7 +138,7 @@ $$
 
 For the Gutenberg selection, $K = 44$ and $\beta = 0.48$. Doubling the text multiplies the vocabulary by $2^{0.48} \approx 1.39$. Growth slows down but never stops.
 
-![[pictures/foundationmodels/03/Lecture03_Pg019_Sparsity_Cannot_Be_Avoided.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg019_Sparsity_Cannot_Be_Avoided.webp]]
 
 <p class="image-caption">Share of test units never seen in training: 0.9% of words, 19% of bigrams, 54% of trigrams and 76% of 4-grams.</p>
 
@@ -148,7 +148,7 @@ Sparsity is a property of language statistics. More data brings more new words a
 
 ### Is Zipf's Law About Language at All?
 
-![[pictures/foundationmodels/03/Lecture03_Pg020_Is_Zipfs_Law_About_Language_At_All.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg020_Is_Zipfs_Law_About_Language_At_All.webp]]
 
 <p class="image-caption">Random typing also produces a Zipf-like curve (Miller 1957; Li 1992).</p>
 
@@ -160,7 +160,7 @@ What it does not tell us: a monkey hitting letter keys and the space bar at rand
 
 ### The Markov Assumption
 
-![[pictures/foundationmodels/03/Lecture03_Pg024_The_Markov_Assumption.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg024_The_Markov_Assumption.webp]]
 
 <p class="image-caption">A trigram model predicts "mat" from the two previous tokens only.</p>
 
@@ -174,7 +174,7 @@ $n = 1$ is a unigram model (no context), $n = 2$ a bigram model and $n = 3$ a tr
 
 ### Maximum-Likelihood Estimation: Just Count
 
-![[pictures/foundationmodels/03/Lecture03_Pg025_Maximum_Likelihood_Estimation_Just_Count.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg025_Maximum_Likelihood_Estimation_Just_Count.webp]]
 
 <p class="image-caption">Bigram MLE on a three-sentence toy corpus. Every unseen bigram gets probability 0.</p>
 
@@ -207,11 +207,11 @@ $$
 
 ### Which Sample Came from Which n?
 
-![[pictures/foundationmodels/03/Lecture03_Pg026_Which_Sample_Came_From_Which_N.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg026_Which_Sample_Came_From_Which_N.webp]]
 
 <p class="image-caption">Four samples from models trained on three Austen novels (363,331 tokens). Match them to n = 1, 2, 3 and 5.</p>
 
-![[pictures/foundationmodels/03/Lecture03_Pg027_Longer_Context_Reads_Better.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg027_Longer_Context_Reads_Better.webp]]
 
 <p class="image-caption">Longer context reads better until the model only copies. At n = 5 the whole sample is Austen verbatim.</p>
 
@@ -228,7 +228,7 @@ Larger $n$ makes the text more fluent, but the counts get sparser, and at $n = 5
 
 A sentence probability is a product, so a single unseen bigram makes the whole sentence impossible. Smoothing fixes that by reserving probability for unseen events.
 
-![[pictures/foundationmodels/03/Lecture03_Pg029_Add_One_Laplace_Smoothing.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg029_Add_One_Laplace_Smoothing.webp]]
 
 <p class="image-caption">Add-k smoothing pretends every bigram was seen k more times. With k = 1 it is so crude that the bigram model gets worse than the unigram model.</p>
 
@@ -240,7 +240,7 @@ With $k = 1$ this is Laplace smoothing. In the Gutenberg corpus $V = 26{,}035$. 
 
 ### Back-Off and Interpolation
 
-![[pictures/foundationmodels/03/Lecture03_Pg030_Back_Off_And_Interpolation.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg030_Back_Off_And_Interpolation.webp]]
 
 <p class="image-caption">When the long context is unreliable, mix in shorter ones. With 2 trillion tokens even "stupid back-off" works.</p>
 
@@ -258,7 +258,7 @@ with $\lambda_1 + \lambda_2 + \lambda_3 = 1$, tuned on held-out data.
 
 ### Kneser-Ney Smoothing
 
-![[pictures/foundationmodels/03/Lecture03_Pg031_Kneser_Ney_Smoothing.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg031_Kneser_Ney_Smoothing.webp]]
 
 <p class="image-caption">Kneser-Ney asks how many different contexts a word completes. "Francisco" is frequent but only follows "San".</p>
 
@@ -278,7 +278,7 @@ Chen and Goodman (1999) found Kneser-Ney to be the best count-based smoothing me
 
 ### Smoothing Matters
 
-![[pictures/foundationmodels/03/Lecture03_Pg032_Smoothing_Matters_Perplexity_On_Held_Out_Text.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg032_Smoothing_Matters_Perplexity_On_Held_Out_Text.webp]]
 
 <p class="image-caption">Test perplexity on held-out Gutenberg text, same data and vocabulary (|V| = 26,035 including the unknown token). Lower is better.</p>
 
@@ -297,7 +297,7 @@ Add-one hurts, discounting helps most, and longer context only pays off once the
 
 ### Intrinsic or Extrinsic?
 
-![[pictures/foundationmodels/03/Lecture03_Pg037_Intrinsic_Or_Extrinsic_Evaluation.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg037_Intrinsic_Or_Extrinsic_Evaluation.webp]]
 
 <p class="image-caption">Intrinsic evaluation measures the model's probabilities; extrinsic evaluation measures task performance.</p>
 
@@ -311,7 +311,7 @@ Lower perplexity usually means better task results, but not always.
 
 ### Cross-Entropy: Average Surprise
 
-![[pictures/foundationmodels/03/Lecture03_Pg038_Cross_Entropy_Average_Surprise.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg038_Cross_Entropy_Average_Surprise.webp]]
 
 <p class="image-caption">Cross-entropy is the average number of bits per token the model needs for the test text.</p>
 
@@ -327,7 +327,7 @@ $$
 
 ### Perplexity: The Effective Number of Choices
 
-![[pictures/foundationmodels/03/Lecture03_Pg039_Perplexity_The_Effective_Number_Of_Choices.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg039_Perplexity_The_Effective_Number_Of_Choices.webp]]
 
 <p class="image-caption">Perplexity is exponentiated cross-entropy. A fair die has perplexity 6.</p>
 
@@ -339,7 +339,7 @@ A fair die with $q = 1/6$ per throw has $\mathrm{PP} = (1/6)^{-1} = 6$, and a un
 
 ### How Predictable Is English?
 
-![[pictures/foundationmodels/03/Lecture03_Pg040_How_Predictable_Is_English.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg040_How_Predictable_Is_English.webp]]
 
 <p class="image-caption">Shannon's human guessing experiment puts English at roughly one bit per letter.</p>
 
@@ -347,13 +347,13 @@ In Shannon's experiment (1951, _Prediction and Entropy of Printed English_), the
 
 ### Prediction Is Compression
 
-![[pictures/foundationmodels/03/Lecture03_Pg041_Prediction_Is_Compression.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg041_Prediction_Is_Compression.webp]]
 
 <p class="image-caption">A language model plus an arithmetic coder turns text into a bit string of about N times the cross-entropy bits.</p>
 
 Feed the model's next-token distribution $q(w_i \mid w_{<i})$ into an arithmetic coder and the text compresses to about $\sum_i -\log_2 q(w_i \mid w_{<i})$ bits, which is $N$ times the cross-entropy. Better prediction means a shorter code, so minimizing the LM loss is minimizing code length. Decoding needs the same model, which acts as the codebook. Shannon (1948) already treated prediction and compression as the same problem.
 
-![[pictures/foundationmodels/03/Lecture03_Pg042_Language_Modeling_Is_Compression.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg042_Language_Modeling_Is_Compression.webp]]
 
 <p class="image-caption">Delétang et al. (ICLR 2024): Chinchilla 70B, trained mainly on text, compresses image patches and audio better than PNG and FLAC.</p>
 
@@ -366,7 +366,7 @@ Numbers are the size after compression as a share of the raw size (lower is bett
 
 ### Perplexity Depends on the Tokenization
 
-![[pictures/foundationmodels/03/Lecture03_Pg043_Perplexity_Depends_On_The_Tokenisation.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg043_Perplexity_Depends_On_The_Tokenisation.webp]]
 
 <p class="image-caption">A character model with perplexity 3.8 is worse per character than a word model with perplexity 190.</p>
 
@@ -391,7 +391,7 @@ Firth (1957) summed up the distributional hypothesis (Harris 1954) in that sente
 
 ### Context Counts Become Vectors
 
-![[pictures/foundationmodels/03/Lecture03_Pg048_Context_Counts_Become_Vectors.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg048_Context_Counts_Become_Vectors.webp]]
 
 <p class="image-caption">Each row of a word-context count matrix is a vector. Similar rows mean similar words.</p>
 
@@ -410,13 +410,13 @@ None of this needs labels: the text supplies the contexts.
 
 ### Concept Hierarchies from Text
 
-![[pictures/foundationmodels/03/Lecture03_Pg049_Concept_Hierarchies_From_Text.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg049_Concept_Hierarchies_From_Text.webp]]
 
 <p class="image-caption">Cimiano, Hotho and Staab (JAIR 2005): a noun-verb formal context becomes a concept lattice.</p>
 
 Earlier work from the lecturer's group used formal concept analysis (FCA). The formal context records which verbs a noun is the object of: a hotel can be booked; an apartment booked and rented; a car booked, rented and driven; a bike booked, rented, driven and ridden; an excursion or a trip booked and joined. A formal concept is a set of nouns that share the same verbs, and the subset order between concepts gives the hierarchy: bookable contains rentable and joinable, rentable contains driveable, and driveable contains rideable.
 
-![[pictures/foundationmodels/03/Lecture03_Pg050_Does_It_Scale_To_Real_Corpora.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg050_Does_It_Scale_To_Real_Corpora.webp]]
 
 <p class="image-caption">On tourism and finance corpora, FCA beats agglomerative and divisive clustering against hand-built taxonomies.</p>
 
@@ -431,7 +431,7 @@ The scores are F′ against a reference taxonomy with conditional probability we
 
 ### A Neural LM Shares Strength across Words
 
-![[pictures/foundationmodels/03/Lecture03_Pg051_A_Neural_Lm_Shares_Strength_Across_Words.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg051_A_Neural_Lm_Shares_Strength_Across_Words.webp]]
 
 <p class="image-caption">Bengio et al. (2003) learn the word vectors and the next-word predictor together.</p>
 
@@ -445,7 +445,7 @@ $$
 
 ### word2vec: Predict the Neighbors
 
-![[pictures/foundationmodels/03/Lecture03_Pg052_Word2vec_Predict_The_Neighbours.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg052_Word2vec_Predict_The_Neighbours.webp]]
 
 <p class="image-caption">Skip-gram with negative sampling pulls real word-context pairs together and pushes random pairs apart.</p>
 
@@ -459,7 +459,7 @@ $$
 - CBOW predicts the word from its context; skip-gram predicts the context from the word.
 - Levy and Goldberg (2014) showed that skip-gram implicitly factorizes a shifted PMI matrix, which makes it counting done by gradient descent.
 
-![[pictures/foundationmodels/03/Lecture03_Pg053_What_The_Googlenews_Vectors_Know.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg053_What_The_Googlenews_Vectors_Know.webp]]
 
 <p class="image-caption">Nearest neighbors and analogies in the 300-dimensional GoogleNews word2vec vectors.</p>
 
@@ -475,7 +475,7 @@ The lecture queried the GoogleNews vectors live (gensim 4.4.0, 22 Oct 2026):
 
 Geography, brands, gender and morphology all come from co-occurrence alone. With these vectors, $\cos(\text{cat}, \text{dog}) = 0.76$ while $\cos(\text{cat}, \text{car}) = 0.21$.
 
-![[pictures/foundationmodels/03/Lecture03_Pg054_Countries_And_Capitals_A_Shared_Direction.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg054_Countries_And_Capitals_A_Shared_Direction.webp]]
 
 <p class="image-caption">A PCA projection of countries and capitals: the country-to-capital offsets point in similar directions.</p>
 
@@ -483,7 +483,7 @@ A 2-D PCA projection (after Mikolov et al. 2013, Fig. 2) shows country-capital p
 
 ### Vectors Also Learn Our Stereotypes
 
-![[pictures/foundationmodels/03/Lecture03_Pg055_Vectors_Also_Learn_Our_Stereotypes.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg055_Vectors_Also_Learn_Our_Stereotypes.webp]]
 
 <p class="image-caption">The same analogy arithmetic on professions returns stereotyped answers, partly because the standard test excludes the input words.</p>
 
@@ -496,7 +496,7 @@ Embeddings reflect the statistics of their training text, including its biases (
 
 ### Recurrent LMs: Unbounded History
 
-![[pictures/foundationmodels/03/Lecture03_Pg059_Recurrent_Lms_Unbounded_History.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg059_Recurrent_Lms_Unbounded_History.webp]]
 
 <p class="image-caption">An RNN language model updates one hidden state per token and predicts the next token from it.</p>
 
@@ -508,7 +508,7 @@ There is no Markov window, and the same weights are used at every step (Elman 19
 
 ### The Bottleneck: One Vector per Sentence
 
-![[pictures/foundationmodels/03/Lecture03_Pg060_The_Bottleneck_One_Vector_Per_Sentence.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg060_The_Bottleneck_One_Vector_Per_Sentence.webp]]
 
 <p class="image-caption">In 2014 encoder-decoder translation, the decoder sees "Das Haus ist klein" only through one vector c.</p>
 
@@ -516,7 +516,7 @@ In encoder-decoder translation (Cho et al. 2014; Sutskever et al. 2014), the enc
 
 ### Attention: Look Back at Every Encoder State
 
-![[pictures/foundationmodels/03/Lecture03_Pg061_Attention_Look_Back_At_Every_Encoder_State.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg061_Attention_Look_Back_At_Every_Encoder_State.webp]]
 
 <p class="image-caption">Bahdanau, Cho and Bengio (ICLR 2015). Line width is the attention weight; for "small" the decoder looks mostly at "klein".</p>
 
@@ -530,7 +530,7 @@ When the decoder produces "small", most of the weight goes to "klein". There is 
 
 ## 8. Recap
 
-![[pictures/foundationmodels/03/Lecture03_Pg064_Recap_From_Counting_To_Predicting.png]]
+![[pictures/foundationmodels/03/Lecture03_Pg064_Recap_From_Counting_To_Predicting.webp]]
 
 <p class="image-caption">Six ideas to keep from the lecture.</p>
 

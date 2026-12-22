@@ -8,7 +8,7 @@ tags:
 date: 2026-03-04
 ---
 
-![[pictures/lorenz_8k_textured.png]]
+![[pictures/lorenz_8k_textured.webp]]
 
 <p class="image-caption">8K Lorenz attractor export with density-based coloring</p>
 

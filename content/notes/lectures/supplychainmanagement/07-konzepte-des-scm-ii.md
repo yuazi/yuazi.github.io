@@ -27,7 +27,7 @@ date: 2026-11-28
 
 ## 1. Efficient Consumer Response (ECR)
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg002_Efficient_Consumer_Response.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg002_Efficient_Consumer_Response.webp]]
 
 <p class="image-caption">Das ECR-Haus: Efficient Replenishment auf der Supply Side, Sortiment, Promotions und Produkteinführung auf der Demand Side, darunter IuK-Technologien und Planungssysteme (in Anlehnung an Sucky 2022, S. 311).</p>
 
@@ -47,7 +47,7 @@ IuK-Technologien unterstützen die Koordination und Kommunikation in der Supply 
 
 ### EDI und ERP
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg003_Edi_Und_Erp.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg003_Edi_Und_Erp.webp]]
 
 <p class="image-caption">EDI tauscht Daten zwischen mindestens zwei Partnern aus, ERP steuert die internen Prozesse. Die Tabelle nennt die Schwächen klassischer ERP/MRP-Systeme im SCM-Kontext.</p>
 
@@ -58,7 +58,7 @@ Klassische ERP/MRP-Systeme haben im SCM-Kontext sechs Schwächen: Probleme mit D
 
 ### Advanced Planning and Scheduling (APS)
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg004_Advanced_Planning_And_Scheduling.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg004_Advanced_Planning_And_Scheduling.webp]]
 
 <p class="image-caption">APS liegt als Planungsschicht über dem ERP-System und deckt Beschaffung, Produktion, Distribution und Vertrieb ab (Steven und Krüger 2004, S. 179).</p>
 
@@ -66,7 +66,7 @@ Klassische ERP/MRP-Systeme haben im SCM-Kontext sechs Schwächen: Probleme mit D
 
 ### Identifikation und Tracking & Tracing
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg005_Identifikation_Und_Tracking.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg005_Identifikation_Und_Tracking.webp]]
 
 <p class="image-caption">Aufbau der GTIN im Barcode, RFID entlang der Supply Chain und ein Tracking & Tracing über eine Blockchain.</p>
 
@@ -75,7 +75,7 @@ Klassische ERP/MRP-Systeme haben im SCM-Kontext sechs Schwächen: Probleme mit D
 
 ## 3. Efficient Replenishment (ER)
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg006_Efficient_Replenishment.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg006_Efficient_Replenishment.webp]]
 
 <p class="image-caption">Efficient Replenishment gliedert sich in Beschaffungs-, Bestands- und Transportmanagement (in Anlehnung an Sucky 2022, S. 311).</p>
 
@@ -93,7 +93,7 @@ Die Bestandsverantwortung geht dabei auf den Hersteller über, meist nach vorher
 
 ### Prinzip, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg007_Cross_Docking.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg007_Cross_Docking.webp]]
 
 <p class="image-caption">Cross Docking: ein zentraler Umschlagspunkt ohne Vorratshaltung, mit Vor- und Nachteilen.</p>
 
@@ -108,7 +108,7 @@ Cross Docking setzt am "Engpass Rampe" an und verteilt Ware verbrauchsorientiert
 
 ### Arten des Cross Dockings
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg008_Arten_Des_Cross_Docking.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg008_Arten_Des_Cross_Docking.webp]]
 
 <p class="image-caption">Drei Arten des Cross Dockings. Die Grafik zeigt das Zwei-Stufen-Prinzip: Lieferanten, Transshipment Point, Kunden.</p>
 
@@ -120,7 +120,7 @@ Cross Docking setzt am "Engpass Rampe" an und verteilt Ware verbrauchsorientiert
 
 ### Begriff und Typen
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg009_Vendor_Managed_Inventory.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg009_Vendor_Managed_Inventory.webp]]
 
 <p class="image-caption">Beim Vendor Managed Inventory plant der Lieferant die Produktion und den Bestand beim Abnehmer, gestützt auf dessen Informationen.</p>
 
@@ -130,7 +130,7 @@ Die Folie nennt drei Typen, je nachdem, wer die Bestände steuert: Buyer Managed
 
 ### Voraussetzungen, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg010_Vmi_Voraussetzungen.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg010_Vmi_Voraussetzungen.webp]]
 
 <p class="image-caption">VMI braucht IT-Verknüpfung, Vertrauen und langfristige Verträge.</p>
 
@@ -151,7 +151,7 @@ Für VMI braucht es:
 
 ### Begriff, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg011_Konsignation.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg011_Konsignation.webp]]
 
 <p class="image-caption">Konsignation: Die Ware bleibt bis zum Abruf Eigentum des Lieferanten. Die Vorteile sind nach Lieferant und Abnehmer getrennt.</p>
 
@@ -167,7 +167,7 @@ Grundlage ist ein Konsignationsvertrag, der auf dem allgemeinen Rahmenvertrag au
 
 ### Ausprägungen
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg012_Auspraegungen_Der_Konsignation.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg012_Auspraegungen_Der_Konsignation.webp]]
 
 <p class="image-caption">Drei Ausprägungen der Konsignation, mit dem Audi-Industriepark in Ingolstadt als Beispiel für einen Lieferantenpark.</p>
 
@@ -182,7 +182,7 @@ Grundlage ist ein Konsignationsvertrag, der auf dem allgemeinen Rahmenvertrag au
 > [!note] Nicht klausurrelevant
 > Die Folie trägt den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg013_Praxisbeispiel_Mutti_Instafactory.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg013_Praxisbeispiel_Mutti_Instafactory.webp]]
 
 <p class="image-caption">Mutti verlegt die Produktion der Passata direkt aufs Feld der Landwirte (Mutti 2024; Frankfurter Rundschau 2020).</p>
 
@@ -192,7 +192,7 @@ Der Tomatenhersteller Mutti produziert in der InstaFactory direkt beim Lieferant
 
 ### Strategie, Planung und Prognose
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg014_Cpfr_Planung_Und_Prognose.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg014_Cpfr_Planung_Und_Prognose.webp]]
 
 <p class="image-caption">CPFR-Zyklus, Teil 1: Rahmenvereinbarung und Geschäftsplan (P), danach Abverkaufs- und Bestellprognosen (F) (in Anlehnung an Sucky 2022, S. 330).</p>
 
@@ -207,7 +207,7 @@ Der Prozess hat vier Phasen und neun Schritte, mit "Collaboration" in der Mitte:
 
 ### Umsetzung, Analyse, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg015_Cpfr_Umsetzung_Und_Analyse.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg015_Cpfr_Umsetzung_Und_Analyse.webp]]
 
 <p class="image-caption">CPFR-Zyklus, Teil 2: Auftragsgenerierung (R) und Analyse schließen den Kreis.</p>
 
@@ -223,7 +223,7 @@ Der Prozess hat vier Phasen und neun Schritte, mit "Collaboration" in der Mitte:
 
 ## 8. Zielerreichungsgrad der SCM-Konzepte
 
-![[pictures/supplychainmanagement/07/Lecture07_Pg016_Zielerreichungsgrad_Der_Scm_Konzepte.png]]
+![[pictures/supplychainmanagement/07/Lecture07_Pg016_Zielerreichungsgrad_Der_Scm_Konzepte.webp]]
 
 <p class="image-caption">Wie gut die 17 Konzepte fünf Ziele erreichen. Grün markiert die höchsten, rot die niedrigsten Werte je Spalte (Göpfert 2019, S. 94, nach Göpfert und Wellbrock 2012).</p>
 

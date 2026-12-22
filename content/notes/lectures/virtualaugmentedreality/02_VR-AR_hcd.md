@@ -14,13 +14,13 @@ date: 2026-04-21
 
 Human-centered design in VR/AR is stricter than ordinary interface design because bad design can create physical discomfort. The system must fit the user's perceptual, motor, cognitive, and social limits. Iteration is not optional; it is the method for discovering where an immersive idea breaks.
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg005_Why_Iterative_Design.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg005_Why_Iterative_Design.webp]]
 
 <p class="image-caption">VR/AR design must respect users, experience quality, novelty, and the mix of art, design, and science.</p>
 
 ## 1. Iterative Design Process
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg003_Iterative_Design_Process.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg003_Iterative_Design_Process.webp]]
 
 <p class="image-caption">The design loop alternates between analysis, design, implementation, and testing.</p>
 
@@ -34,7 +34,7 @@ In VR/AR, early prototypes reveal issues that are hard to predict on paper: naus
 
 Analysis starts by turning a broad idea into intended behavior. A good vision says what the user should be able to perceive, decide, and do. Classical HCI tools still matter: user analysis, task analysis, personas, scenarios, storyboards, and feasibility checks.
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg007_Constraints.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg007_Constraints.webp]]
 
 <p class="image-caption">Constraints can be real, overcomable, or imagined; design analysis should separate them before committing to a solution.</p>
 
@@ -46,7 +46,7 @@ Constraint types:
 
 ## 3. VR-Specific Requirements
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg009_VR_Specific_Requirements.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg009_VR_Specific_Requirements.webp]]
 
 <p class="image-caption">VR-specific requirements include strict latency, frame rate, tracking, field of view, and interaction constraints.</p>
 
@@ -63,7 +63,7 @@ When these requirements fail, users may not merely dislike the interface; they m
 
 ## 4. Design and Implementation
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg010_Rapid_Prototyping.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg010_Rapid_Prototyping.webp]]
 
 <p class="image-caption">Rapid prototyping favors creating and testing over assuming the immersive interaction will work.</p>
 
@@ -80,7 +80,7 @@ Because VR/AR is still relatively new, a heterogeneous team of designers, progra
 
 ## 5. Testing and Evaluation
 
-![[pictures/virtualaugmentedreality/02/Lecture02_Pg013_Testing_Methods.png]]
+![[pictures/virtualaugmentedreality/02/Lecture02_Pg013_Testing_Methods.webp]]
 
 <p class="image-caption">Testing methods vary by participants, goal, data type, design stage, environment, and output.</p>
 

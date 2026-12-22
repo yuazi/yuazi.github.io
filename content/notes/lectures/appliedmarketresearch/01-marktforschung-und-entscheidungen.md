@@ -23,7 +23,7 @@ date: 2026-12-17
 
 ## 1. Marktforschung verbindet Informationen mit Entscheidungen
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg004_Marktforschung_Und_Entscheidungen.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg004_Marktforschung_Und_Entscheidungen.webp]]
 
 <p class="image-caption">Von der Entscheidung über die benötigte Evidenz zur begründeten Folgerung, die in die Entscheidung zurückfließt.</p>
 
@@ -37,7 +37,7 @@ Der Befund fließt in die Entscheidung zurück. Das Beispiel auf der Folie ist e
 
 ## 2. Strategie entscheidet über Wo, Wie und Wann
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg005_Wo_Wie_Wann.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg005_Wo_Wie_Wann.webp]]
 
 <p class="image-caption">Drei Strategiefragen, drei Informationsbedarfe beim Campus-Verleih.</p>
 
@@ -51,7 +51,7 @@ Erreichbarkeit, Nutzenargument und Semesterbeginn sind drei verschiedene Informa
 
 ## 3. Werbevolumen und Werbewirkung messen Verschiedenes
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg006_Werbevolumen_Und_Wirkung.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg006_Werbevolumen_Und_Wirkung.webp]]
 
 <p class="image-caption">Links der Markttrend des realen Werbevolumens über zwei Abschwünge, rechts die Wirkungsfrage mit zwei Unternehmen (Vorjahresmaterial 2025/26, Folie 20).</p>
 
@@ -64,7 +64,7 @@ Auch dieser Vergleich reicht nicht allein. Man muss alternative Erklärungen pr�
 
 ## 4. Information, Absicht und Verhalten liegen auf verschiedenen Stufen
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg007_Information_Absicht_Verhalten.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg007_Information_Absicht_Verhalten.webp]]
 
 <p class="image-caption">Vom Entdecken bis zur Rückgabe: jede Stufe mit eigener Datenquelle.</p>
 
@@ -80,7 +80,7 @@ Ein Klick ist noch keine Absicht, und eine berichtete Absicht ist noch keine Aus
 
 ## 5. Eine zusätzliche Option kann die Wahl verändern
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg008_Decoy_Effekt.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg008_Decoy_Effekt.webp]]
 
 <p class="image-caption">Historische Wahlaufgabe nach Ariely: 84 % wählen das Kombi-Abo, wenn das reine Print-Abo im Menü steht, 32 % ohne diese Option.</p>
 
@@ -96,7 +96,7 @@ Mit Printoption wählen 84 % das Kombi-Abo, ohne sie nur 32 %. Die reine Printop
 
 ## 6. Marketingmodelle beginnen mit der Entscheidung
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg009_Marketingmodelle.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg009_Marketingmodelle.webp]]
 
 <p class="image-caption">Fünf Entscheidungen, die passenden Daten und die passende Analyse.</p>
 
@@ -112,7 +112,7 @@ Die Reihenfolge der Spalten ist der Punkt der Folie: erst die Entscheidung, dann
 
 ## 7. Eine Wahlaufgabe macht Abwägungen sichtbar
 
-![[pictures/appliedmarketresearch/01/Lecture01_Pg010_Wahlaufgabe.png]]
+![[pictures/appliedmarketresearch/01/Lecture01_Pg010_Wahlaufgabe.webp]]
 
 <p class="image-caption">Zwei Ausleihangebote, die sich systematisch in Preis, Abholweg und Rückgabefrist unterscheiden.</p>
 

@@ -33,7 +33,7 @@ Die Sitzung vom 16.12.2026 (Prof. Dr. Jens F. Lachenmaier, Ferdinand-Steinbeis-I
 
 ## 1. Bedeutung von Vertrauenswürdigkeit
 
-![[pictures/ai4iot/05/Lecture05_Pg003_Bedeutung_Von_Vertrauenswuerdigkeit.png]]
+![[pictures/ai4iot/05/Lecture05_Pg003_Bedeutung_Von_Vertrauenswuerdigkeit.webp]]
 
 <p class="image-caption">Industrial und Consumer IoT im Vergleich, daneben die KRITIS-Meldungen aus dem BSI-Jahresbericht 2019.</p>
 
@@ -44,7 +44,7 @@ Der Einstieg stellt zwei Welten gegenüber. Auf der Industrial-Seite zeigt die G
 
 ### Aktuelle Zahlen
 
-![[pictures/ai4iot/05/Lecture05_Pg004_Aktuelle_Zahlen.png]]
+![[pictures/ai4iot/05/Lecture05_Pg004_Aktuelle_Zahlen.webp]]
 
 <p class="image-caption">Von KRITIS-Betreibern gemeldete Störungen nach Sektor, 3. Quartal 2024 bis 2. Quartal 2025 (BSI-Jahresbericht 2025).</p>
 
@@ -52,7 +52,7 @@ Die Grafik aus dem BSI-Jahresbericht 2025 zählt die Störungen, die Betreiber k
 
 ### Gefahren in IIoT-Umgebungen
 
-![[pictures/ai4iot/05/Lecture05_Pg005_Gefahren_In_IIoT_Umgebungen.png]]
+![[pictures/ai4iot/05/Lecture05_Pg005_Gefahren_In_IIoT_Umgebungen.webp]]
 
 <p class="image-caption">Die dreistufige IIoT-Architektur (Edge, Platform, Enterprise Tier) mit Angriffspunkten auf jeder Stufe, angepasst aus der IIC Reference Architecture 2022.</p>
 
@@ -60,7 +60,7 @@ Die Blitze auf der Folie sitzen überall: an den Geräten im Proximity Network u
 
 ## 2. Was Trustworthiness bedeutet
 
-![[pictures/ai4iot/05/Lecture05_Pg006_Definition_Trustworthiness.png]]
+![[pictures/ai4iot/05/Lecture05_Pg006_Definition_Trustworthiness.webp]]
 
 <p class="image-caption">Trustworthiness eines IIoT-Systems: fünf Eigenschaften, bedroht durch Angriffe, Umweltstörungen, menschliche Fehler und Systemfehler (IIC Security Framework 2023, Figure 3-1).</p>
 
@@ -71,7 +71,7 @@ Die Abbildung aus dem IIC Security Framework 2023 zeigt die fünf Eigenschaften 
 
 ### Die Bestandteile im Überblick
 
-![[pictures/ai4iot/05/Lecture05_Pg007_Bestandteile_Von_Trustworthiness.png]]
+![[pictures/ai4iot/05/Lecture05_Pg007_Bestandteile_Von_Trustworthiness.webp]]
 
 <p class="image-caption">Bestandteile von Trustworthiness, vereinfacht.</p>
 
@@ -92,7 +92,7 @@ Die Folien gruppieren nicht einheitlich. Folie 6 führt Reliability als eigene E
 
 ### Als Abbildung
 
-![[pictures/ai4iot/05/Lecture05_Pg008_Als_Abbildung.png]]
+![[pictures/ai4iot/05/Lecture05_Pg008_Als_Abbildung.webp]]
 
 <p class="image-caption">Beziehung der Systemattribute im Kontext von Resilience (Ratasich et al. 2019, Figure 4), ergänzt um Privacy.</p>
 
@@ -103,7 +103,7 @@ Ratasich et al. (2019) ordnen die Begriffe in einem Diagramm, in dem sich die Gr
 
 ## 3. Safety
 
-![[pictures/ai4iot/05/Lecture05_Pg009_Safety_Beispiele.png]]
+![[pictures/ai4iot/05/Lecture05_Pg009_Safety_Beispiele.webp]]
 
 <p class="image-caption">Gefährdungen und Gegenmaßnahmen für Safety, nach ISO 14121.</p>
 
@@ -120,7 +120,7 @@ Die Gefahr lässt sich zum Beispiel reduzieren durch feststehende trennende Schu
 
 ## 4. Security
 
-![[pictures/ai4iot/05/Lecture05_Pg010_Security.png]]
+![[pictures/ai4iot/05/Lecture05_Pg010_Security.webp]]
 
 <p class="image-caption">Security nach den drei Schutzzielen des BSI.</p>
 
@@ -134,7 +134,7 @@ Die folgenden Folien behandeln Verfügbarkeit, dann Vertraulichkeit und Integrit
 
 ### Verfügbarkeit
 
-![[pictures/ai4iot/05/Lecture05_Pg011_Security_Verfuegbarkeit.png]]
+![[pictures/ai4iot/05/Lecture05_Pg011_Security_Verfuegbarkeit.webp]]
 
 <p class="image-caption">Maßnahmen für Verfügbarkeit.</p>
 
@@ -153,7 +153,7 @@ Die Folie erinnert daran, dass auch das Personal verfügbar sein muss. Eine redu
 
 ### Vertraulichkeit und Integrität von Daten
 
-![[pictures/ai4iot/05/Lecture05_Pg012_Security_Vertraulichkeit_Integritaet.png]]
+![[pictures/ai4iot/05/Lecture05_Pg012_Security_Vertraulichkeit_Integritaet.webp]]
 
 <p class="image-caption">Schutz von Daten in drei Zuständen: Data at Rest, Data in Flow, Data in Use.</p>
 
@@ -172,7 +172,7 @@ Verschlüsselung dient der Vertraulichkeit, Checksummen der Integrität. Eine ei
 
 ### Der Mensch
 
-![[pictures/ai4iot/05/Lecture05_Pg013_Security_Mensch.png]]
+![[pictures/ai4iot/05/Lecture05_Pg013_Security_Mensch.webp]]
 
 <p class="image-caption">Die Bedeutung des Menschen für die IT-Sicherheit.</p>
 
@@ -180,7 +180,7 @@ Die Folie betont die Bedeutung des Menschen für die IT-Sicherheit. Als Maßnahm
 
 ### BSI IT-Grundschutz
 
-![[pictures/ai4iot/05/Lecture05_Pg014_Security_BSI_Grundschutz.png]]
+![[pictures/ai4iot/05/Lecture05_Pg014_Security_BSI_Grundschutz.webp]]
 
 <p class="image-caption">Auszug aus den Checklisten des BSI IT-Grundschutzes.</p>
 
@@ -191,7 +191,7 @@ Für die praktische Umsetzung verweist die Vorlesung auf die Checklisten des BSI
 
 ## 5. Privacy
 
-![[pictures/ai4iot/05/Lecture05_Pg015_Privacy.png]]
+![[pictures/ai4iot/05/Lecture05_Pg015_Privacy.webp]]
 
 <p class="image-caption">Was bei Privacy zu beachten ist (nach Voigt und von dem Bussche 2018).</p>
 
@@ -208,7 +208,7 @@ Auch im IIoT können personenbezogene Daten nebenbei anfallen, etwa wenn Kameras
 
 ## 6. Resilience
 
-![[pictures/ai4iot/05/Lecture05_Pg016_Resilience.png]]
+![[pictures/ai4iot/05/Lecture05_Pg016_Resilience.webp]]
 
 <p class="image-caption">Isolationstechniken für Endpunkte und Module: Process, Container, Virtual und Physical Isolation (IIC Security Framework 2023, Figure 8-5).</p>
 
@@ -216,7 +216,7 @@ Grundlage der Resilience sind Isolation und Redundanz mit anderer Funktionsweise
 
 ## 7. Wichtige Punkte zu Trustworthiness
 
-![[pictures/ai4iot/05/Lecture05_Pg017_Wichtige_Punkte.png]]
+![[pictures/ai4iot/05/Lecture05_Pg017_Wichtige_Punkte.webp]]
 
 <p class="image-caption">Trust by Design und die Abwägung von Aufwand und Nutzen.</p>
 
@@ -229,7 +229,7 @@ Daraus folgt der Risikomanagement-Ansatz der nächsten Folien.
 
 ## 8. Risikomanagement-Ansatz
 
-![[pictures/ai4iot/05/Lecture05_Pg019_Risikomanagement_Ansatz.png]]
+![[pictures/ai4iot/05/Lecture05_Pg019_Risikomanagement_Ansatz.webp]]
 
 <p class="image-caption">Der Risikomanagement-Ansatz nach ISO 31000 (2018).</p>
 
@@ -247,7 +247,7 @@ Die Folie nennt als Quelle "ISO 3100 (2018)". Gemeint ist ISO 31000:2018, die No
 
 ## 9. Typische Risiken
 
-![[pictures/ai4iot/05/Lecture05_Pg020_Typische_Risiken.png]]
+![[pictures/ai4iot/05/Lecture05_Pg020_Typische_Risiken.webp]]
 
 <p class="image-caption">Risikoarten nach Königs (2017) und die gängigen IT-Risikotypen aus "Critical Issues in IT Management" (2003).</p>
 
@@ -255,7 +255,7 @@ Für den ersten Schritt, das Identifizieren, helfen Listen typischer Risiken. Di
 
 ## 10. KI-Risiken
 
-![[pictures/ai4iot/05/Lecture05_Pg021_KI_Risiken.png]]
+![[pictures/ai4iot/05/Lecture05_Pg021_KI_Risiken.webp]]
 
 <p class="image-caption">Vier Arten von KI-Risiken (Projekt WeKI-Go, Experteninterview).</p>
 
@@ -272,7 +272,7 @@ Das Interpretationsrisiko knüpft an die Modelle aus [[/notes/lectures/ai4iot/01
 
 ## 11. Ihre Aufgabe: die Risiko-Tabelle
 
-![[pictures/ai4iot/05/Lecture05_Pg022_Risiko_Tabelle.png]]
+![[pictures/ai4iot/05/Lecture05_Pg022_Risiko_Tabelle.webp]]
 
 <p class="image-caption">Vorlage der Risiko-Tabelle mit einem ausgefüllten Beispiel.</p>
 

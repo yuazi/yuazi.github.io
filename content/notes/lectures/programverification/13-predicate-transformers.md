@@ -13,7 +13,7 @@ date: 2026-06-16
 
 ## Mental Model for Predicate Transformers
 
-![[pictures/programverification/13/Lecture13_Pg339_Strongest_Post_Along_Cfg.png]]
+![[pictures/programverification/13/Lecture13_Pg339_Strongest_Post_Along_Cfg.webp]]
 
 - **Automated Reasoning**: Hoare Logic is great for humans, but machines need something more mechanical. **Predicate Transformers** are functions that take a formula and a statement and "transform" it into a new formula.
 - **Strongest Postcondition ($sp$)**: Moving **forward**. If $\phi$ is true _before_ $S$, what is the most specific thing we can say is true _after_ $S$?
@@ -22,13 +22,13 @@ date: 2026-06-16
 
 ## Strongest Postcondition ($sp$)
 
-![[pictures/programverification/13/Lecture13_Pg343_Definition_Strongest_Postcondition.png]]
+![[pictures/programverification/13/Lecture13_Pg343_Definition_Strongest_Postcondition.webp]]
 
 $sp(\phi, S)$ calculates the set of all states reachable from $\phi$ by executing $S$.
 
 ### 1. Assignment: `x := expr`
 
-![[pictures/programverification/13/Lecture13_Pg356_Sp_Of_Assignment.png]]
+![[pictures/programverification/13/Lecture13_Pg356_Sp_Of_Assignment.webp]]
 
 $$sp(\phi, x := e) \equiv \exists x_{\text{old}}. \phi[x \mapsto x_{\text{old}}] \wedge x = e[x \mapsto x_{\text{old}}]$$
 
@@ -36,7 +36,7 @@ $$sp(\phi, x := e) \equiv \exists x_{\text{old}}. \phi[x \mapsto x_{\text{old}}]
 
 ### 2. Havoc: `havoc x`
 
-![[pictures/programverification/13/Lecture13_Pg357_Sp_Of_Havoc.png]]
+![[pictures/programverification/13/Lecture13_Pg357_Sp_Of_Havoc.webp]]
 
 $$sp(\phi, \text{havoc } x) \equiv \exists x_{\text{old}}. \phi[x \mapsto x_{\text{old}}]$$
 
@@ -44,7 +44,7 @@ $$sp(\phi, \text{havoc } x) \equiv \exists x_{\text{old}}. \phi[x \mapsto x_{\te
 
 ### 3. Assume: `assume P`
 
-![[pictures/programverification/13/Lecture13_Pg358_Sp_Of_Assume.png]]
+![[pictures/programverification/13/Lecture13_Pg358_Sp_Of_Assume.webp]]
 
 $$sp(\phi, \text{assume } P) \equiv \phi \wedge P$$
 
@@ -72,7 +72,7 @@ $$wp(\text{assume } P, \psi) \equiv P \to \psi$$
 
 ## The Problem of Quantifiers
 
-![[pictures/programverification/13/Lecture13_Pg351_Destructive_Equality_Resolution.png]]
+![[pictures/programverification/13/Lecture13_Pg351_Destructive_Equality_Resolution.webp]]
 
 When we compute $sp$ forward, we often end up with many existential quantifiers ($\exists \hat{x}$).
 

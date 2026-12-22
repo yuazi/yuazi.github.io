@@ -25,7 +25,7 @@ date: 2026-11-11
 
 Die Vorlesung beginnt mit zwei Fragen: Nach welchen Prinzipien funktionieren die meisten Assets heute, und warum gerade nach diesen?
 
-![[pictures/ai4iot/02/Lecture02_Pg004_Beispiele_Automatisierungsgrad.png]]
+![[pictures/ai4iot/02/Lecture02_Pg004_Beispiele_Automatisierungsgrad.webp]]
 
 <p class="image-caption">Werkzeugmaschinen für ein Drehteil, von manuell über teilautomatisiert bis vollautomatisiert.</p>
 
@@ -33,7 +33,7 @@ Als Beispiel dient ein Drehteil. Es lässt sich an einer manuellen Drehmaschine 
 
 ## 2. Die Prinzipien von OT
 
-![[pictures/ai4iot/02/Lecture02_Pg005_Prinzipien_Von_Ot.png]]
+![[pictures/ai4iot/02/Lecture02_Pg005_Prinzipien_Von_Ot.webp]]
 
 <p class="image-caption">Vier Prinzipien der OT: Leitungsvermittlung, proprietäre Sprachen, SPS-Logik und Echtzeit.</p>
 
@@ -46,7 +46,7 @@ OT folgt vier Prinzipien:
 
 ## 3. Leitungsvermittlung
 
-![[pictures/ai4iot/02/Lecture02_Pg007_Leitungsvermittlung.png]]
+![[pictures/ai4iot/02/Lecture02_Pg007_Leitungsvermittlung.webp]]
 
 <p class="image-caption">Leitungsvermittlung am Beispiel des klassischen Telefonnetzes: Wählscheibentelefon und Handvermittlung.</p>
 
@@ -56,7 +56,7 @@ Für die Steuerung einer Maschine ist das ein Vorteil: Niemand teilt sich die Le
 
 ## 4. Schaltschrank und SPS
 
-![[pictures/ai4iot/02/Lecture02_Pg009_Schaltschrank_Mit_Sps.png]]
+![[pictures/ai4iot/02/Lecture02_Pg009_Schaltschrank_Mit_Sps.webp]]
 
 <p class="image-caption">Schaltschrank mit SPS: Die Steuerung sitzt im Schrank direkt an der Maschine.</p>
 
@@ -64,7 +64,7 @@ An einer Werkzeugmaschine sitzt die SPS im Schaltschrank direkt an der Anlage, h
 
 ## 5. Die Automatisierungspyramide
 
-![[pictures/ai4iot/02/Lecture02_Pg010_Automatisierungspyramide.png]]
+![[pictures/ai4iot/02/Lecture02_Pg010_Automatisierungspyramide.webp]]
 
 <p class="image-caption">Die Automatisierungspyramide von der Feldebene bis zur Unternehmensebene (verändert nach VDI / zimt.uni-siegen.de).</p>
 
@@ -82,7 +82,7 @@ Darunter liegen Fertigung und Produktionsprozesse. Planung und Steuerung laufen 
 
 ## 6. Feldbusse
 
-![[pictures/ai4iot/02/Lecture02_Pg008_Feldbus.png]]
+![[pictures/ai4iot/02/Lecture02_Pg008_Feldbus.webp]]
 
 <p class="image-caption">Eine Liste verbreiteter Feldbusse (Quelle: Wikipedia).</p>
 
@@ -90,13 +90,13 @@ Ein Feldbus verbindet Sensoren, Aktoren und Steuerungen auf der Feldebene. Die l
 
 ## 7. Die SPS als deterministische Regel
 
-![[pictures/ai4iot/02/Lecture02_Pg014_Sps_Deterministische_Regel.png]]
+![[pictures/ai4iot/02/Lecture02_Pg014_Sps_Deterministische_Regel.webp]]
 
 <p class="image-caption">Die SPS: Eingangszustände werden über eine deterministische Regel auf Ausgangszustände abgebildet (Quelle: Siemens).</p>
 
 Eine SPS bildet Zustände ab: Eingänge (Sensoren) gehen hinein, eine deterministische Regel, also eine Funktion, berechnet daraus die Ausgänge (Aktoren). Bei gleichen Eingängen kommt immer dasselbe heraus. Für eine Maschine ist das erwünscht, weil sich das Verhalten prüfen lässt.
 
-![[pictures/ai4iot/02/Lecture02_Pg011_Sps_Und_Kv_Diagramm.png]]
+![[pictures/ai4iot/02/Lecture02_Pg011_Sps_Und_Kv_Diagramm.webp]]
 
 <p class="image-caption">Von der Funktionstabelle über das KV-Diagramm zum Schaltausdruck.</p>
 
@@ -110,7 +110,7 @@ Im Beispiel lautet das Ergebnis M1 = (S1 ∧ S3) ∨ (S1 ∧ S2). Der Motor M1 l
 
 ## 8. Beispiel: Licht und Lichtschalter mit KNX
 
-![[pictures/ai4iot/02/Lecture02_Pg012_Heimautomation_Licht.png]]
+![[pictures/ai4iot/02/Lecture02_Pg012_Heimautomation_Licht.webp]]
 
 <p class="image-caption">Heimautomation klassisch: Licht und Lichtschalter über KNX.</p>
 
@@ -118,7 +118,7 @@ Auch das Haus kennt OT. KNX ist ein Feldbus für die Gebäudeautomation. Taster 
 
 ## 9. Team Work I: Automatisierung eines Schiebetors
 
-![[pictures/ai4iot/02/Lecture02_Pg013_Team_Work_Schiebetor.png]]
+![[pictures/ai4iot/02/Lecture02_Pg013_Team_Work_Schiebetor.webp]]
 
 <p class="image-caption">Team Work I: ein Schiebetor mit Sensorik und Aktorik automatisieren und in einer Siemens-LOGO!-Steuerung umsetzen.</p>
 
@@ -131,7 +131,7 @@ In der Gruppenarbeit wird ein Schiebetor automatisiert, Schritt für Schritt wie
 
 ## 10. Eigenschaften von OT
 
-![[pictures/ai4iot/02/Lecture02_Pg015_Eigenschaften_Ot.png]]
+![[pictures/ai4iot/02/Lecture02_Pg015_Eigenschaften_Ot.webp]]
 
 <p class="image-caption">Eigenschaften der Automatisierungstechnik: Sensordaten, Safety, Ausdehnung und Verortung.</p>
 
@@ -146,11 +146,11 @@ Die Folie "Warum?" danach wurde nur mündlich besprochen. Eine naheliegende Antw
 
 ## 11. Cyber-physische Systeme
 
-![[pictures/ai4iot/02/Lecture02_Pg017_Cps_Foundations.png]]
+![[pictures/ai4iot/02/Lecture02_Pg017_Cps_Foundations.webp]]
 
 <p class="image-caption">Grundlagenliteratur zu Cyber-physischen Systemen: der Aufsatz "CPS Foundations".</p>
 
-![[pictures/ai4iot/02/Lecture02_Pg018_Cps_Cyber_Und_Physical.png]]
+![[pictures/ai4iot/02/Lecture02_Pg018_Cps_Cyber_Und_Physical.webp]]
 
 <p class="image-caption">Wechselwirkung zwischen Cyber und Physical: Sensing überträgt den physischen Zustand in einen logischen, Actuation wirkt zurück (Quelle: NISTIR 8316, S. 7).</p>
 
@@ -158,7 +158,7 @@ Ein CPS verbindet einen physischen Zustand mit einem logischen Zustand. Die NIST
 
 ## 12. Beispiel: Licht als CPS
 
-![[pictures/ai4iot/02/Lecture02_Pg019_Cps_Heimautomation.png]]
+![[pictures/ai4iot/02/Lecture02_Pg019_Cps_Heimautomation.webp]]
 
 <p class="image-caption">Dasselbe Licht als CPS: Hue-Lampen, Amazon Echo und ein TP-Link-Smart-Plug.</p>
 
@@ -166,7 +166,7 @@ Dieselbe Aufgabe wie in Abschnitt 8, jetzt als CPS gelöst: Hue-Lampen, ein Amaz
 
 ## 13. Die CPS-Gefriertruhe und der Digital Twin
 
-![[pictures/ai4iot/02/Lecture02_Pg020_Cps_Gefriertruhe_Digital_Twin.png]]
+![[pictures/ai4iot/02/Lecture02_Pg020_Cps_Gefriertruhe_Digital_Twin.webp]]
 
 <p class="image-caption">Die CPS-Gefriertruhe: Cyberize the Physical, virtuelles Abbild als Digital Twin, Physicalize the Cyber.</p>
 
@@ -178,7 +178,7 @@ Das Prinzip eines CPS zeigt die Vorlesung an einer Gefriertruhe mit drei Element
 
 ## 14. Team Work: Das Schiebetor als CPS
 
-![[pictures/ai4iot/02/Lecture02_Pg021_Tor_Als_Cps.png]]
+![[pictures/ai4iot/02/Lecture02_Pg021_Tor_Als_Cps.webp]]
 
 <p class="image-caption">Team Work: das Schiebetor aus Abschnitt 9 als CPS neu denken.</p>
 

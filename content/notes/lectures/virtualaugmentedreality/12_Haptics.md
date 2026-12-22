@@ -26,7 +26,7 @@ The lecture opens with the question "what is missing?": current VR delivers conv
 
 ## 2. The Physiology of Haptic Feedback
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg007_Haptic_Feedback_Receptors.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg007_Haptic_Feedback_Receptors.webp]]
 
 <p class="image-caption">The receptor map of haptic feedback (Huang et al. 2022): different skin receptors respond to pressure and texture, stroking and fluttering, skin stretching, and high-frequency vibration, while free nerve endings signal touch, vibration, cold, pain, and heat.</p>
 
@@ -40,7 +40,7 @@ Haptic hardware is designed against the body's receptor types (Huang et al. 2022
 
 A device "renders" a sensation by driving the right receptor population: an eccentric motor for vibration, a pin array for pressure and texture, a stretching actuator for shear, a Peltier element for temperature.
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg008_Thermal_Haptics.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg008_Thermal_Haptics.webp]]
 
 <p class="image-caption">Thermal haptics: ThermOuch (SIGGRAPH Asia 2024) is a wearable thermo-haptic device that induces pain sensation in VR through the thermal grill illusion, interleaving warm and cool elements.</p>
 
@@ -48,7 +48,7 @@ Thermal haptics shows how far stimulus engineering can go: **ThermOuch** (Gao et
 
 ## 3. Tactile Feedback Devices
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg011_Fluid_Reality_Gloves.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg011_Fluid_Reality_Gloves.webp]]
 
 <p class="image-caption">Fluid Reality: high-resolution, untethered haptic gloves using electroosmotic pump arrays  -  dense fingertip tactile pixels without bulky external compressors.</p>
 
@@ -56,7 +56,7 @@ Thermal haptics shows how far stimulus engineering can go: **ThermOuch** (Gao et
 
 ## 4. Kinesthetic Feedback Devices
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg014_Kinesthetic_Feedback_Devices.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg014_Kinesthetic_Feedback_Devices.webp]]
 
 <p class="image-caption">The kinesthetic zoo: INCA 6D (stringed, industrial), HapticGear, Transcalibur (weight-shifting controller), Drag:on (drag and weight shift), Thor's Hammer (propeller forces), Wireality (worn multi-string), Phantom Omni (mechanical arm).</p>
 
@@ -72,13 +72,13 @@ Thermal haptics shows how far stimulus engineering can go: **ThermOuch** (Gao et
 
 ## 5. Grounded vs. Ungrounded Devices
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg018_Grounded_Ungrounded_Devices.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg018_Grounded_Ungrounded_Devices.webp]]
 
 <p class="image-caption">Grounded devices (INCA 6D, Phantom) anchor to the world and can exert independent forces; ungrounded devices (Thor's Hammer, Wireality) are carried or worn on the body.</p>
 
 A **grounded** device is mechanically anchored to the environment (floor, ceiling, desk), so it can exert forces on the user that are independent of the user's body. An **ungrounded** device is worn or carried, so any force it produces must brace against another body part (or against air, as with propellers).
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg021_Grounded_Vs_Ungrounded_Pros_Cons.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg021_Grounded_Vs_Ungrounded_Pros_Cons.webp]]
 
 <p class="image-caption">The grounded versus ungrounded trade-off table: force strength, force relation, setup, comfort, hygiene, free movement, size, and price all pull in different directions.</p>
 
@@ -103,7 +103,7 @@ Grounded devices win on physics (they can push you, hard, in any direction, beca
 
 ## 6. Active vs. Passive Haptic Feedback
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg023_Active_Passive_Feedback_Devices.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg023_Active_Passive_Feedback_Devices.webp]]
 
 <p class="image-caption">Active devices apply forces independent of the user's movement (weight simulation, being hit); passive devices only produce forces when the user moves or activates muscles (colliding against a surface).</p>
 
@@ -116,7 +116,7 @@ An example of active feedback is **STROE**, an ungrounded string-based weight si
 
 ## 7. A Taxonomy of Feedback Devices
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg026_Types_Of_Feedback_Devices.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg026_Types_Of_Feedback_Devices.webp]]
 
 <p class="image-caption">The lecture's device taxonomy: vibration, pressure, and skin stretch (ungrounded, tactile); propeller- and string-based, mechanical arm, encountered-type (kinesthetic, grounded or ungrounded); EMS-based; gloves (kinesthetic and tactile); pseudo-haptics.</p>
 
@@ -130,7 +130,7 @@ The lecture's map of device types, with their typical classification:
 
 ### EMS-Based Haptics
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg028_EMS_Haptics.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg028_EMS_Haptics.webp]]
 
 <p class="image-caption">Electrical muscle stimulation: electrodes on the user's muscles render forces as stimulation, e.g. triggering the triceps so the user must fight with the biceps to lift a virtual weight.</p>
 
@@ -138,7 +138,7 @@ The lecture's map of device types, with their typical classification:
 
 ### Encountered-Type Haptics
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg030_Encountered_Type_Haptics.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg030_Encountered_Type_Haptics.webp]]
 
 <p class="image-caption">Encountered-type haptics: physical actuators move to meet the user's hand exactly where the virtual contact happens, keeping tactile feedback synchronized with the visuals.</p>
 
@@ -146,7 +146,7 @@ The lecture's map of device types, with their typical classification:
 
 ### Pseudo-Haptics
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg033_Pseudo_Haptics.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg033_Pseudo_Haptics.webp]]
 
 <p class="image-caption">Pseudo-haptics gives only the illusion of haptic feedback, created visually or by substituting another haptic stimulus, e.g. simulating weight by stimulating skin stretch.</p>
 
@@ -161,7 +161,7 @@ Real force rendering fights physics: grounded robots are expensive and dangerous
 
 ## 8. Haptic Gloves
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg036_Gloves.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg036_Gloves.webp]]
 
 <p class="image-caption">Commercial haptic gloves: SenseGloves Nova, Manus Prime 3 Haptic XR, and HaptX Gloves G1  -  combining per-finger force feedback with tactile actuators.</p>
 
@@ -169,7 +169,7 @@ Gloves are the commercially most visible form factor, combining kinesthetic (per
 
 ## 9. Haptics in Applications: Automotive
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg038_Strives_Automotive.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg038_Strives_Automotive.webp]]
 
 <p class="image-caption">STRIVE: string-based force feedback for automotive engineering  -  virtual prototypes of car interiors become graspable during design reviews in VR.</p>
 
@@ -177,7 +177,7 @@ The lecture's application example is the **automotive industry**: **STRIVE** (Ac
 
 ## 10. The Future of Haptics
 
-![[pictures/virtualaugmentedreality/12/Lecture12_Pg040_Perfect_Haptic_System.png]]
+![[pictures/virtualaugmentedreality/12/Lecture12_Pg040_Perfect_Haptic_System.webp]]
 
 <p class="image-caption">The perfect haptic feedback system: quick to put on, comfortable, unrestricting, active whole-body force feedback, tactile feedback everywhere (texture, pressure, temperature), and cheap. Is it even possible?</p>
 

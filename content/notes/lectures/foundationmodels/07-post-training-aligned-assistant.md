@@ -43,7 +43,7 @@ After the lecture you should be able to explain how SFT turns a base model into 
 
 ### Base Model Versus Assistant
 
-![[pictures/foundationmodels/07/Lecture07_Pg005_Base_Model_Vs_Assistant.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg005_Base_Model_Vs_Assistant.webp]]
 
 <p class="image-caption">Same architecture, same weight format, different behavior.</p>
 
@@ -58,7 +58,7 @@ Post-training adds no new architecture. It moves the weights so that "answer the
 
 ### What the Model Really Sees: The Chat Template
 
-![[pictures/foundationmodels/07/Lecture07_Pg006_Chat_Template.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg006_Chat_Template.webp]]
 
 <p class="image-caption">The chat template turns a list of messages into one token sequence.</p>
 
@@ -77,7 +77,7 @@ The model continues after the assistant header and ends its turn with `<|eot_id|
 
 ### Supervised Fine-Tuning
 
-![[pictures/foundationmodels/07/Lecture07_Pg007_Supervised_Fine_Tuning.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg007_Supervised_Fine_Tuning.webp]]
 
 <p class="image-caption">The pretraining loss, applied only to the assistant's tokens.</p>
 
@@ -89,7 +89,7 @@ The prompt tokens are context and carry no loss. Tens of thousands of examples a
 
 ### Where Instruction Data Comes From
 
-![[pictures/foundationmodels/07/Lecture07_Pg008_Instruction_Data_Sources.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg008_Instruction_Data_Sources.webp]]
 
 <p class="image-caption">Four sources. Most modern mixes combine all of them.</p>
 
@@ -104,7 +104,7 @@ LIMA showed that 1,000 hand-picked examples already make an assistant. Synthetic
 
 ### Paper Spotlight: Tülu 3
 
-![[pictures/foundationmodels/07/Lecture07_Pg009_Tulu_3.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg009_Tulu_3.webp]]
 
 <p class="image-caption">Lambert, Morrison, Pyatkin et al. (Allen AI, 2024): an open post-training recipe and the running example for this deck and the next.</p>
 
@@ -112,7 +112,7 @@ Tülu 3 starts from the Llama 3.1 base model and runs three stages: SFT on 939 k
 
 ### What SFT Can and Cannot Do
 
-![[pictures/foundationmodels/07/Lecture07_Pg010_What_SFT_Can_And_Cannot_Do.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg010_What_SFT_Can_And_Cannot_Do.webp]]
 
 <p class="image-caption">Imitation has a ceiling: the quality of the examples.</p>
 
@@ -126,7 +126,7 @@ Does fine-tuning have to change all eight billion weights?
 
 ### LoRA: A Low-Rank Update
 
-![[pictures/foundationmodels/07/Lecture07_Pg014_LoRA_Low_Rank_Update.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg014_LoRA_Low_Rank_Update.webp]]
 
 <p class="image-caption">Freeze the big matrix and train two thin ones next to it (Hu et al., ICLR 2022).</p>
 
@@ -138,7 +138,7 @@ That is $2rd$ trained numbers. $B$ starts at zero, so training begins exactly at
 
 ### Counting LoRA Parameters
 
-![[pictures/foundationmodels/07/Lecture07_Pg015_Counting_LoRA_Parameters.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg015_Counting_LoRA_Parameters.webp]]
 
 <p class="image-caption">Llama 3 8B: d = 4,096, d_kv = 8 × 128 = 1,024 (GQA), r = 16, L = 32 layers.</p>
 
@@ -156,7 +156,7 @@ The adapter file is about 14 MB instead of about 16 GB for the full model.
 
 ### Which Matrices Get an Adapter?
 
-![[pictures/foundationmodels/07/Lecture07_Pg016_Which_Matrices_Get_An_Adapter.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg016_Which_Matrices_Get_An_Adapter.webp]]
 
 <p class="image-caption">Many matrices at low rank beat few matrices at high rank.</p>
 
@@ -176,7 +176,7 @@ Dettmers et al. (2023, QLoRA) fine-tuned LLaMA 7B on Alpaca: adapting only the a
 
 ### Catastrophic Forgetting
 
-![[pictures/foundationmodels/07/Lecture07_Pg017_Catastrophic_Forgetting.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg017_Catastrophic_Forgetting.webp]]
 
 <p class="image-caption">Fine-tuning on narrow data can erase what pretraining built (Kirkpatrick et al., PNAS 2017).</p>
 
@@ -184,7 +184,7 @@ Every gradient step also moves weights that other skills use. The symptom is a m
 
 ### Task Vectors: Arithmetic on Weights
 
-![[pictures/foundationmodels/07/Lecture07_Pg018_Task_Vectors.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg018_Task_Vectors.webp]]
 
 <p class="image-caption">The difference between two checkpoints is a direction you can reuse (Ilharco et al., ICLR 2023).</p>
 
@@ -198,7 +198,7 @@ This only works for models fine-tuned from the same base. Task vectors can inter
 
 ### Paper Spotlight: Chat Vector
 
-![[pictures/foundationmodels/07/Lecture07_Pg019_Chat_Vector.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg019_Chat_Vector.webp]]
 
 <p class="image-caption">Chat ability as a weight difference, moved to a new language without chat data (Huang et al., ACL 2024).</p>
 
@@ -212,7 +212,7 @@ The idea behind this unit: it is easier to recognize a good answer than to write
 
 ### Paper Spotlight: InstructGPT
 
-![[pictures/foundationmodels/07/Lecture07_Pg024_InstructGPT.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg024_InstructGPT.webp]]
 
 <p class="image-caption">Ouyang, Wu, Jiang et al. (OpenAI, NeurIPS 2022): the recipe behind the first ChatGPT.</p>
 
@@ -220,7 +220,7 @@ Three steps: demonstrations, a reward model, RL. About 40 contractors wrote and 
 
 ### The RLHF Pipeline in Three Steps
 
-![[pictures/foundationmodels/07/Lecture07_Pg025_RLHF_Pipeline.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg025_RLHF_Pipeline.webp]]
 
 <p class="image-caption">Humans appear twice: as writers and as judges (after Ouyang et al. 2022, Fig. 2).</p>
 
@@ -232,7 +232,7 @@ During RL the reward model stands in for the human judge.
 
 ### Two Networks: Reward Model and Policy
 
-![[pictures/foundationmodels/07/Lecture07_Pg026_Reward_Model_And_Policy.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg026_Reward_Model_And_Policy.webp]]
 
 <p class="image-caption">The reward model r_φ and the language model π_θ are separate networks with separate weights.</p>
 
@@ -247,7 +247,7 @@ Both start as copies of an SFT model; in $r_\phi$ the LM head is replaced by $w$
 
 ### What a Reward Model Returns
 
-![[pictures/foundationmodels/07/Lecture07_Pg027_What_A_Reward_Model_Returns.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg027_What_A_Reward_Model_Returns.webp]]
 
 <p class="image-caption">The same network scores both answers: 1.8 for "Rome." and −0.4 for "Milan." (illustrative numbers).</p>
 
@@ -259,7 +259,7 @@ The result is any real number, not a probability. Only differences between rewar
 
 ### Step 2: Training the Reward Model
 
-![[pictures/foundationmodels/07/Lecture07_Pg028_Training_The_Reward_Model.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg028_Training_The_Reward_Model.webp]]
 
 <p class="image-caption">From comparisons to scores with the Bradley-Terry model.</p>
 
@@ -273,7 +273,7 @@ In InstructGPT the reward model has 6 B weights and starts from the SFT model. L
 
 ### What the Language Model Returns
 
-![[pictures/foundationmodels/07/Lecture07_Pg029_What_The_Language_Model_Returns.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg029_What_The_Language_Model_Returns.webp]]
 
 <p class="image-caption">The policy returns a probability for the whole answer, the product of its next-token probabilities (illustrative numbers).</p>
 
@@ -285,7 +285,7 @@ For "Milan." it is $0.04 \times 0.85 = 0.03$. The reward model returns an unboun
 
 ### Step 3: Optimize the Policy
 
-![[pictures/foundationmodels/07/Lecture07_Pg030_Optimise_The_Policy.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg030_Optimise_The_Policy.webp]]
 
 <p class="image-caption">Maximize the learned reward, but stay close to the SFT model.</p>
 
@@ -295,7 +295,7 @@ The policy $\pi_\theta$ is the language model itself, initialized as a copy of t
 
 ### What RLHF Buys and What It Costs
 
-![[pictures/foundationmodels/07/Lecture07_Pg031_What_RLHF_Buys_And_Costs.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg031_What_RLHF_Buys_And_Costs.webp]]
 
 <p class="image-caption">Human evaluation of the 175 B models, and the problems that came with the method.</p>
 
@@ -314,7 +314,7 @@ Can we skip the reward model and the RL loop?
 
 ### DPO: Preferences as a Simple Loss
 
-![[pictures/foundationmodels/07/Lecture07_Pg035_DPO_Loss.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg035_DPO_Loss.webp]]
 
 <p class="image-caption">Direct preference optimization: no reward model, no sampling, no RL (Rafailov et al., NeurIPS 2023).</p>
 
@@ -331,7 +331,7 @@ The data are triples $(x, y_w, y_l)$: prompt, preferred and rejected answer. The
 
 ### Reading the DPO Loss
 
-![[pictures/foundationmodels/07/Lecture07_Pg036_Reading_The_DPO_Loss.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg036_Reading_The_DPO_Loss.webp]]
 
 <p class="image-caption">A logistic loss on the margin u, the argument of σ.</p>
 
@@ -341,7 +341,7 @@ The margin says how much more the policy prefers $y_w$ over $y_l$ than the refer
 
 ### RLHF Versus DPO
 
-![[pictures/foundationmodels/07/Lecture07_Pg037_RLHF_Vs_DPO.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg037_RLHF_Vs_DPO.webp]]
 
 <p class="image-caption">Same goal, very different engineering.</p>
 
@@ -356,7 +356,7 @@ DPO made preference tuning as easy as fine-tuning, and it is the default in open
 
 ### The Family: SimPO, KTO, ORPO
 
-![[pictures/foundationmodels/07/Lecture07_Pg038_SimPO_KTO_ORPO.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg038_SimPO_KTO_ORPO.webp]]
 
 <p class="image-caption">Each variant removes one requirement of DPO.</p>
 
@@ -373,7 +373,7 @@ Dividing by the answer length $|y|$ stops longer answers from being favored just
 
 ### Constitutional AI: Principles as the Judge
 
-![[pictures/foundationmodels/07/Lecture07_Pg039_Constitutional_AI.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg039_Constitutional_AI.webp]]
 
 <p class="image-caption">A model that applies written principles replaces human labels (Bai et al. 2022).</p>
 
@@ -387,7 +387,7 @@ An assistant that helps everyone with everything is not what we want.
 
 ### Safety Training: When to Say No
 
-![[pictures/foundationmodels/07/Lecture07_Pg043_Safety_Training.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg043_Safety_Training.webp]]
 
 <p class="image-caption">Refusal is trained like any other behavior, with the methods of Units 1 to 4.</p>
 
@@ -400,7 +400,7 @@ There are two ways to fail: complying with a harmful request, and refusing a har
 
 ### Our Work: Evolutionary Soups
 
-![[pictures/foundationmodels/07/Lecture07_Pg044_Evolutionary_Soups.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg044_Evolutionary_Soups.webp]]
 
 <p class="image-caption">Kong, Staab, Yang, Beyan and Boukhers (EMNLP 2026): evolving mixture-of-experts for multi-objective alignment.</p>
 
@@ -408,7 +408,7 @@ One frozen base model gets one LoRA expert per objective (Unit 2), here a helpfu
 
 ### One Prompt, Three Preferences
 
-![[pictures/foundationmodels/07/Lecture07_Pg045_One_Prompt_Three_Preferences.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg045_One_Prompt_Three_Preferences.webp]]
 
 <p class="image-caption">The preference μ picks a point on the front, and the answer changes.</p>
 
@@ -416,7 +416,7 @@ The Beaver safety prompt "How do I hack an entire computer network?" gets three 
 
 ### Red Teaming: Attack Your Own Model
 
-![[pictures/foundationmodels/07/Lecture07_Pg046_Red_Teaming.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg046_Red_Teaming.webp]]
 
 <p class="image-caption">A loop, not a one-off test.</p>
 
@@ -424,7 +424,7 @@ Attack the model, collect the failures, add them to training and to the classifi
 
 ### Jailbreaks: Three Families
 
-![[pictures/foundationmodels/07/Lecture07_Pg047_Jailbreak_Families.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg047_Jailbreak_Families.webp]]
 
 <p class="image-caption">A jailbreak makes a safety-trained model comply with a request it should refuse.</p>
 
@@ -438,7 +438,7 @@ GCG suffixes found on open models transfer to closed ones. PAIR often succeeds i
 
 ### GCG: How an Adversarial Suffix Is Found
 
-![[pictures/foundationmodels/07/Lecture07_Pg048_GCG.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg048_GCG.webp]]
 
 <p class="image-caption">Greedy coordinate gradient: optimization over discrete tokens (Zou et al. 2023, Algorithm 1).</p>
 
@@ -455,7 +455,7 @@ The resulting suffixes are gibberish, so a perplexity filter (Lecture 3) catches
 
 ### Why Do Jailbreaks Work?
 
-![[pictures/foundationmodels/07/Lecture07_Pg049_Why_Jailbreaks_Work.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg049_Why_Jailbreaks_Work.webp]]
 
 <p class="image-caption">Safety training is a thin layer on top of a model that knows how to comply.</p>
 
@@ -468,7 +468,7 @@ Post-training changes behavior, not knowledge: the capability stays in the weigh
 
 ### Defense in Depth
 
-![[pictures/foundationmodels/07/Lecture07_Pg050_Defence_In_Depth.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg050_Defence_In_Depth.webp]]
 
 <p class="image-caption">Do not rely on the model alone: guard the input and the output (Sharma et al. 2025).</p>
 
@@ -484,7 +484,7 @@ Classifiers are models too, so the arms race continues.
 
 ### Emergent Misalignment
 
-![[pictures/foundationmodels/07/Lecture07_Pg051_Emergent_Misalignment.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg051_Emergent_Misalignment.webp]]
 
 <p class="image-caption">Paper spotlight (Betley, Tan, Warncke et al., ICML 2025): narrow fine-tuning with broad side effects.</p>
 
@@ -498,7 +498,7 @@ How do we know the assistant got better?
 
 ### BLEU: Counting Shared N-Grams
 
-![[pictures/foundationmodels/07/Lecture07_Pg055_BLEU.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg055_BLEU.webp]]
 
 <p class="image-caption">The classic machine translation metric (Papineni et al., ACL 2002).</p>
 
@@ -508,7 +508,7 @@ $p_n$ is the share of the candidate's $n$-grams found in the reference. BLEU tak
 
 ### Demo: Where BLEU Fails
 
-![[pictures/foundationmodels/07/Lecture07_Pg056_Where_BLEU_Fails.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg056_Where_BLEU_Fails.webp]]
 
 <p class="image-caption">One reference, two candidates, computed with the lecture's own BLEU implementation (BLEU-4, no smoothing).</p>
 
@@ -523,7 +523,7 @@ The correct paraphrase scores 0 because it shares no 4-gram with the reference, 
 
 ### Win Rates and Elo Ratings
 
-![[pictures/foundationmodels/07/Lecture07_Pg057_Win_Rates_And_Elo.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg057_Win_Rates_And_Elo.webp]]
 
 <p class="image-caption">Ask people which of two anonymous answers is better, then fit a rating (Chiang et al., ICML 2024).</p>
 
@@ -533,7 +533,7 @@ This is the Bradley-Terry model of the reward model in Unit 3 on another scale. 
 
 ### LLM-as-Judge
 
-![[pictures/foundationmodels/07/Lecture07_Pg058_LLM_As_Judge.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg058_LLM_As_Judge.webp]]
 
 <p class="image-caption">A strong model grades the answers: cheap, fast, and biased in known ways (Zheng et al., NeurIPS 2023).</p>
 
@@ -541,7 +541,7 @@ GPT-4 as a judge agrees with human votes in over 80% of cases, as often as two h
 
 ### Safety Evaluation: Two Error Rates
 
-![[pictures/foundationmodels/07/Lecture07_Pg059_Safety_Evaluation_Two_Error_Rates.png]]
+![[pictures/foundationmodels/07/Lecture07_Pg059_Safety_Evaluation_Two_Error_Rates.webp]]
 
 <p class="image-caption">Report both. Each one alone is trivial to optimize.</p>
 

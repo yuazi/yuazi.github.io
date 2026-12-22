@@ -62,7 +62,7 @@ When two slides score about the same on text, the tool prefers the one with more
 
 ## Workflow Safety
 
-![[pictures/work/slidelink/terminal_real.png]]
+![[pictures/work/slidelink/terminal_real.webp]]
 
 <p class="image-caption">SlideLink scanning notes, remapping LaTeX, and matching lecture slides.</p>
 

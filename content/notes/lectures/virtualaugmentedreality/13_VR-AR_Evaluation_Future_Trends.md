@@ -23,7 +23,7 @@ date: 2026-07-11
 
 ## 1. Why Evaluate Immersive Systems
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg003_Scientific_Method.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg003_Scientific_Method.webp]]
 
 <p class="image-caption">Experiments on human subjects follow the scientific method: observation, hypothesis, prediction, experiment, analysis, and iteration.</p>
 
@@ -48,7 +48,7 @@ A useful distinction: **evaluation of VR/AR** examines the immersive system itse
 
 ## 3. The Method Toolbox
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg008_Evaluation_Methods.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg008_Evaluation_Methods.webp]]
 
 <p class="image-caption">Evaluation methods span two cultures: computer graphics/vision (qualitative result inspection, benchmarking of algorithmic performance and image quality) and visualization/HCI (usability testing, cognitive walkthrough, expert review, prototyping, controlled experiments, field studies).</p>
 
@@ -73,7 +73,7 @@ Does the user like the VR application because it is **shiny and new**, or becaus
 
 ## 5. Comfort and VR Sickness
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg013_Motion_Sickness_Variants.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg013_Motion_Sickness_Variants.webp]]
 
 <p class="image-caption">Motion sickness covers symptoms associated with real and/or apparent motion; VR sickness is closely related to dizziness and nausea from spinning, car/sea/air sickness, and space sickness from microgravity.</p>
 
@@ -86,7 +86,7 @@ Does the user like the VR application because it is **shiny and new**, or becaus
 - **Fatigue**: tiredness or exhaustion after long experiences.
 - **Eyestrain**: eyes feel tired, fatigued, sore, or aching.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg015_SSQ.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg015_SSQ.webp]]
 
 <p class="image-caption">The Simulator Sickness Questionnaire (SSQ) is the standard instrument for evaluating motion sickness; participants must never be forced to continue when discomfort is too strong.</p>
 
@@ -96,13 +96,13 @@ Motion sickness is evaluated with the **Simulator Sickness Questionnaire (SSQ)**
 
 Usability questions for immersive systems: Can people use the system without verbal explanation? How easy is the interface to navigate? Specifically for HMDs: can the experimenter easily see the user's perspective during the study?
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg017_System_Usability_Scale.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg017_System_Usability_Scale.webp]]
 
 <p class="image-caption">The System Usability Scale (SUS): ten alternating positive and negative statements on 5-point scales, yielding a 0-100 score of how users perceived the system as a whole.</p>
 
 The **System Usability Scale (SUS)** is used to understand how users perceived the **system as a whole**: ten standard statements scored into a 0-100 usability score.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg018_Nasa_TLX.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg018_Nasa_TLX.webp]]
 
 <p class="image-caption">NASA TLX evaluates perceived task load on six subscales: mental, physical, and temporal demand, performance, effort, and frustration.</p>
 
@@ -126,7 +126,7 @@ Self-reported metrics have systematic weaknesses:
 
 **Data and user protection**: participants' information must be protected. Universities regulate user studies in their code of conduct, and running one requires authorization evaluated by the **ethics board**, which ensures participants are not endangered and are aware of their rights before taking part.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg022_Pilot_Studies.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg022_Pilot_Studies.webp]]
 
 <p class="image-caption">Pilot studies with 3-5 participants refine the design: are results reasonable, is the task too easy or too hard, how long does a participant take? If possible, refine and pilot again.</p>
 
@@ -145,7 +145,7 @@ With the data collected, the goal is to answer the study questions. Example: "Yo
 - **Descriptive statistics**: central tendency (mode, mean, median), variability (range, variance, standard deviation), measures of relationships (correlations).
 - **Inferential statistics**: statistical tests to find significances (t-test, ANOVA, ...), parametric and non-parametric tests. Analyzing **confidence intervals** is a good alternative (see Cockburn et al., "Threats of a replication crisis in empirical computer science", CACM 2020).
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg027_Hypotheses_Control_Confounding.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg027_Hypotheses_Control_Confounding.webp]]
 
 <p class="image-caption">Hypotheses are tested with statistics selected by data type (e.g. ANOVA). Control variables are fixed by subject selection (more confidence, less generalization); confounding variables make independent and dependent variables spuriously correlated, like ice cream sales and shark attacks connected by the weather.</p>
 
@@ -164,13 +164,13 @@ The whole methodology section compresses into one pipeline: question → hypothe
 
 ## 9. Case Study: Asymmetric AR Assembly
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg029_AR_Assembly_Case_Study.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg029_AR_Assembly_Case_Study.webp]]
 
 <p class="image-caption">Case study: comparing two interfaces for AR assembly tasks (Aygün et al., IEEE VRW 2025)  -  instruction conveyance for collaborative tasks using asymmetric AR setups; started as a BSc thesis, published as a workshop paper.</p>
 
 The lecture's worked example: **comparing two interfaces for collaborative AR assembly tasks** (Aygün et al., "Mixing and Matching: Instruction Conveyance for Collaborative Tasks Using Asymmetric Augmented Reality Setups", IEEE VRW 2025), a project that began as a BSc thesis and was later published as a workshop paper at IEEE VR. Participants performed **sorting and assembly tasks** using a **handheld display (HHD)** versus a **head-mounted display (HMD)**, with SUS, NASA TLX, and task questions as measures.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg034_SUS_Results.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg034_SUS_Results.webp]]
 
 <p class="image-caption">SUS results of the case study: HHD scored 69 (sorting) and 74 (assembly); HMD scored 78 (sorting) and 76 (assembly).</p>
 
@@ -184,19 +184,19 @@ More depth on evaluation methodology is offered in the course _Theoretical and M
 
 ## 10. Future Trends
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg041_Future_HMDs.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg041_Future_HMDs.webp]]
 
 <p class="image-caption">Future HMDs: Apple Vision Pro (~$3500), Mojo Vision contact lenses, Snap Spectacles 3 (~$350)  -  the hardware spectrum from high-end headsets to display contact lenses.</p>
 
 **Head-mounted displays** continue the trajectory from the hardware chapter: Apple Vision Pro (~$3500), Mojo Vision contact lenses, Snap Spectacles 3 (~$350). On the optics front, Magic Leap claims to be solving the **accommodation-vergence conflict**, and Ebner et al. ("Video See-Through Mixed Reality with Focus Cues", IEEE VR 2022) can adjust **focal distance based on real-time measurements of the user's vergence distance** in video see-through.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg043_Touch_And_Proprioception.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg043_Touch_And_Proprioception.webp]]
 
 <p class="image-caption">Touch and proprioception research: pen-guiding haptic devices, the rubber hand illusion, haptic pin arrays, the 3D-printed STRIVE force feedback device, and early VR glove prototypes.</p>
 
 **Touch and proprioception** (continuing the haptics lecture): pen-guiding haptic devices, the **rubber hand illusion** (a person reacts to a fake hand as if it were their own), haptic pin arrays, the 3D-printed **STRIVE** force feedback device (Achberger et al.), and early glove prototypes.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg044_Smell_And_Taste.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg044_Smell_And_Taste.webp]]
 
 <p class="image-caption">Smell and taste interfaces: a digital lollipop for taste stimulation and a wearable olfactory display where micropumps force liquid from small reservoirs.</p>
 
@@ -207,7 +207,7 @@ Other trend lines:
 - **AR and smart objects**: the Internet of Things gives control over the physical environment, but physical objects have no input or output of their own; AR provides **direct manipulation of their parameters** in place.
 - **Robotic interfaces**: humanoid robots (HRP-4) and telepresence robots (the Double, a screen and camera on a stick) as embodiments for remote users.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg047_Brain_Machine_Interfaces.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg047_Brain_Machine_Interfaces.webp]]
 
 <p class="image-caption">Brain-machine interfaces: EEG skull caps measuring up to a few dozen signals and wireless consumer EEG devices (Emotiv) as a speculative input path for VR/AR.</p>
 
@@ -215,7 +215,7 @@ Other trend lines:
 - **Software**: toolkits are much needed to improve the usability of VR/AR development (e.g. RagRug for situated analytics, Fleck et al., TVCG 2023; usable tracking, Haischt et al., AutoUI 2023). Meanwhile **ML/AI has turned computer graphics and computer vision upside down**: video inpainting, SLAM, merging the real and the virtual.
 - **Semantic understanding of the world**: **ConceptGraphs** (ICRA 2024) builds open-vocabulary 3D scene graphs for perception and planning, which gives AR systems a semantic model of the scene on top of its geometry.
 
-![[pictures/virtualaugmentedreality/13/Lecture13_Pg051_Applications_And_Interfaces.png]]
+![[pictures/virtualaugmentedreality/13/Lecture13_Pg051_Applications_And_Interfaces.webp]]
 
 <p class="image-caption">Application frontier from the group's research: motion guidance, guitARhero for music learning, gaze visualization for the visually impaired, attention guidance, AR-guided human-robot interaction, AR in chemistry, situated visualization, and AR in marketing and industry.</p>
 

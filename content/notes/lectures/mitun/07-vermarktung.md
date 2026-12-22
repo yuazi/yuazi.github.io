@@ -25,11 +25,11 @@ date: 2026-10-31
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/mitun/07/Lecture07_Pg003_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/07/Lecture07_Pg003_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/mitun/07/Lecture07_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/07/Lecture07_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -37,7 +37,7 @@ Das Kapitel behandelt die Ebenen der strategischen Marketingkonzeption für IT-U
 
 ## 2. Ebenen der strategischen Marketingkonzeption
 
-![[pictures/mitun/07/Lecture07_Pg007_Ebenen_Der_Strategischen_Marketingkonzeption.png]]
+![[pictures/mitun/07/Lecture07_Pg007_Ebenen_Der_Strategischen_Marketingkonzeption.webp]]
 
 <p class="image-caption">Vier Ebenen der strategischen Marketingkonzeption (nach Becker 1998).</p>
 
@@ -52,7 +52,7 @@ Die vier Ebenen bauen aufeinander auf. Wählt man für ein Produkt auf jeder Ebe
 
 ### Marktfeld: Ansoff-Matrix
 
-![[pictures/mitun/07/Lecture07_Pg008_Marktfeld_Ansoff_Matrix.png]]
+![[pictures/mitun/07/Lecture07_Pg008_Marktfeld_Ansoff_Matrix.webp]]
 
 <p class="image-caption">Produkt-Markt-Matrix nach Ansoff mit Beispielen aus dem KI-Umfeld (nach Meffert u. a. 2019).</p>
 
@@ -67,7 +67,7 @@ Die Ansoff-Matrix kombiniert gegenwärtige und neue Produkte mit gegenwärtigen 
 
 ### Marktstimulierung
 
-![[pictures/mitun/07/Lecture07_Pg009_Marktstimulierung.png]]
+![[pictures/mitun/07/Lecture07_Pg009_Marktstimulierung.webp]]
 
 <p class="image-caption">Marktstimulierungsstrategien (nach Becker 2006).</p>
 
@@ -75,7 +75,7 @@ Der Markt teilt sich in einen oberen, mittleren und unteren Markt mit entspreche
 
 ### Marktparzellierung
 
-![[pictures/mitun/07/Lecture07_Pg010_Marktparzellierung.png]]
+![[pictures/mitun/07/Lecture07_Pg010_Marktparzellierung.webp]]
 
 <p class="image-caption">Vollabdeckung oder Segmentierung (Homburg und Krohmer 2009).</p>
 
@@ -91,7 +91,7 @@ Grundsätzlich entscheidet ein Unternehmen zwischen Vollabdeckung und Segmentier
 
 ### Marktareal
 
-![[pictures/mitun/07/Lecture07_Pg011_Marktareal.png]]
+![[pictures/mitun/07/Lecture07_Pg011_Marktareal.webp]]
 
 <p class="image-caption">Marktarealstrategien (Kreutzer 2008).</p>
 
@@ -99,7 +99,7 @@ Domestic Marketing bearbeitet den kompletten Inlandsmarkt (national) oder Teile 
 
 ### Verschiedenartigkeit software-intensiver Produkte
 
-![[pictures/mitun/07/Lecture07_Pg012_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
+![[pictures/mitun/07/Lecture07_Pg012_Verschiedenartigkeit_Software_Intensiver_Produkte.webp]]
 
 <p class="image-caption">Konsum-, Vertrauens- und Investitionsgüter.</p>
 
@@ -110,7 +110,7 @@ Domestic Marketing bearbeitet den kompletten Inlandsmarkt (national) oder Teile 
 | Entwicklung und Marketing/Vertrieb klar getrennt                 | Marketing und Vertrieb schwer trennbar                        | Entwicklung, Vertrieb und Marketing schwer trennbar  |
 | oft spontane Entscheidung oder Gewohnheit                        | persönlicher Kontakt und Einschätzung entscheiden             |                                                      |
 
-![[pictures/mitun/07/Lecture07_Pg013_Verschiedenartigkeit_Software_Intensiver_Produkte.png]]
+![[pictures/mitun/07/Lecture07_Pg013_Verschiedenartigkeit_Software_Intensiver_Produkte.webp]]
 
 <p class="image-caption">Marketingarten je Geschäftsmodell (Herzwurm und Pietsch 2009).</p>
 
@@ -118,7 +118,7 @@ Herkömmliches Marketing lässt sich nicht immer übertragen. Nach Herzwurm und 
 
 ### Quick Check: Strategieprofil von Microsoft 365 Copilot
 
-![[pictures/mitun/07/Lecture07_Pg014_Quick_Check_Strategieprofil.png]]
+![[pictures/mitun/07/Lecture07_Pg014_Quick_Check_Strategieprofil.webp]]
 
 <p class="image-caption">Welches Strategieprofil nach Becker hat Microsoft 365 Copilot?</p>
 
@@ -129,13 +129,13 @@ Microsoft 365 Copilot ist ein KI-Assistent in Word, Excel, Outlook und anderen P
 
 ## 3. Marketing-Mix für software-intensive Produkte
 
-![[pictures/mitun/07/Lecture07_Pg016_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg016_Marketing_Mix_F_R_Software_Intensive.webp]]
 
 <p class="image-caption">Keynotes von Apple (2023) und Mercedes-Benz (2021).</p>
 
 Die Vermarktung software-intensiver Produkte ist mehr als eine aufwendige Keynote wie Apples iPhone-15-Präsentation 2023 oder die Vorstellung des MBUX Hyperscreen von Mercedes-Benz 2021.
 
-![[pictures/mitun/07/Lecture07_Pg017_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg017_Marketing_Mix_F_R_Software_Intensive.webp]]
 
 <p class="image-caption">Die 4P für software-intensive Produkte.</p>
 
@@ -146,7 +146,7 @@ Die Vermarktung software-intensiver Produkte ist mehr als eine aufwendige Keynot
 | Promotion | klassische Werbemedien, Webseiten, Testversionen, Demos, Referenzen, Multiplikatoren (Experten, Influencer, Blogger) |
 | Place     | AppStore oder Marketplace, Datenträger, Downloads, OTA-Updates, Direktvertrieb, OEM, Systemhaus, Partner             |
 
-![[pictures/mitun/07/Lecture07_Pg018_Marketing_Mix_F_R_Software_Intensive.png]]
+![[pictures/mitun/07/Lecture07_Pg018_Marketing_Mix_F_R_Software_Intensive.webp]]
 
 <p class="image-caption">Erweiterung des Marketing-Mix für Dienstleistungen (Herzwurm und Pietsch 2009).</p>
 
@@ -156,7 +156,7 @@ Für Dienstleistungen kommen drei P dazu: Process Management, Personnel und Phys
 
 ### Die Wirkung zu vieler Features
 
-![[pictures/mitun/07/Lecture07_Pg021_Die_Wirkung_Zu_Vieler_Features.png]]
+![[pictures/mitun/07/Lecture07_Pg021_Die_Wirkung_Zu_Vieler_Features.webp]]
 
 <p class="image-caption">Kundenreaktion in Abhängigkeit von der Zahl der Features (Rust u. a. 2006).</p>
 
@@ -164,7 +164,7 @@ Rust u. a. (2006) zeigen drei Kurven über der Zahl der Features. Der Erstkauf i
 
 ### Pareto-Diagramm für die Produktfokussierung
 
-![[pictures/mitun/07/Lecture07_Pg022_Pareto_Diagramm_F_R_Die_Produktfokussierung.png]]
+![[pictures/mitun/07/Lecture07_Pg022_Pareto_Diagramm_F_R_Die_Produktfokussierung.webp]]
 
 <p class="image-caption">ABC-Einteilung der Produktfunktionen (Herzwurm und Pietsch 2009).</p>
 
@@ -172,7 +172,7 @@ Sortiert man die Produktfunktionen nach ihrem Anforderungsgewicht und kumuliert 
 
 ### Ausschöpfen von Leistungspotenzialen
 
-![[pictures/mitun/07/Lecture07_Pg023_Aussch_Pfen_Von_Leistungspotenzialen.png]]
+![[pictures/mitun/07/Lecture07_Pg023_Aussch_Pfen_Von_Leistungspotenzialen.webp]]
 
 <p class="image-caption">Maßnahmen zum Erhalt und Ausbau von Leistungspotenzialen (Tomczak u. a. 2007).</p>
 
@@ -191,7 +191,7 @@ Variation und Revitalisierung erhalten bestehende Leistungspotenziale, Differenz
 
 ### Kommunikationspolitische Instrumente
 
-![[pictures/mitun/07/Lecture07_Pg025_Kommunikationspolitische_Instrumente.png]]
+![[pictures/mitun/07/Lecture07_Pg025_Kommunikationspolitische_Instrumente.webp]]
 
 <p class="image-caption">Kommunikationspolitische Instrumente (Schmalen und Pechtl 2019).</p>
 
@@ -199,7 +199,7 @@ Die Instrumente sind Mediawerbung (Printmedien, Fernsehen, Hörfunk, Kino, Auße
 
 ### Online- und virales Marketing
 
-![[pictures/mitun/07/Lecture07_Pg026_Online_Und_Virales_Marketing.png]]
+![[pictures/mitun/07/Lecture07_Pg026_Online_Und_Virales_Marketing.webp]]
 
 <p class="image-caption">Online-Marketing, virales Marketing und Guerilla-Marketing (Kuckertz 2015).</p>
 
@@ -209,7 +209,7 @@ Beim klassischen Online-Marketing zahlt das Unternehmen pro Werbekontakt. Beim v
 
 ### Produktstrategie bestimmt Preisstrategie
 
-![[pictures/mitun/07/Lecture07_Pg029_Produktstrategie_Bestimmt_Preisstrategie.png]]
+![[pictures/mitun/07/Lecture07_Pg029_Produktstrategie_Bestimmt_Preisstrategie.webp]]
 
 <p class="image-caption">Von der Produkt- und Marketingstrategie zur Preisstrategie (nach Homburg u. a. 2012a).</p>
 
@@ -217,7 +217,7 @@ Die Produkt- und Marketingstrategie legt fest, ob ein Unternehmen strategisch in
 
 ### Preisfindung durch Triangulation
 
-![[pictures/mitun/07/Lecture07_Pg030_Preisfindung_Durch_Triangulation.png]]
+![[pictures/mitun/07/Lecture07_Pg030_Preisfindung_Durch_Triangulation.webp]]
 
 <p class="image-caption">Wert-, wettbewerbs- und kostenbasierte Preisfindung (nach Buchberger 2018, Homburg u. a. 2012).</p>
 
@@ -231,7 +231,7 @@ Im Listenpreis müssen eingebaute Mengen- und Staffelrabatte, im Vertrieb verhan
 
 ### Kostenstruktur von Cloud-Produkten
 
-![[pictures/mitun/07/Lecture07_Pg031_Kostenstruktur_Von_Cloud_Produkten.png]]
+![[pictures/mitun/07/Lecture07_Pg031_Kostenstruktur_Von_Cloud_Produkten.webp]]
 
 <p class="image-caption">Cost-plus-Ansatz für Cloud-basierte Softwareprodukte mit vereinfachtem Beispiel.</p>
 
@@ -253,7 +253,7 @@ Wie viel zusätzliche Marge über dem Mindestpreis bleibt, hängt vom tatsächli
 
 ### Vertriebswege
 
-![[pictures/mitun/07/Lecture07_Pg033_Vertriebswege.png]]
+![[pictures/mitun/07/Lecture07_Pg033_Vertriebswege.webp]]
 
 <p class="image-caption">Typische Vertriebswege je Produkt und Geschäftsmodell.</p>
 
@@ -270,7 +270,7 @@ Direkt verkauft der Hersteller selbst; indirekt laufen Verkäufe über Absatzmit
 
 ### Der Vertriebstrichter
 
-![[pictures/mitun/07/Lecture07_Pg034_Der_Vertriebstrichter.png]]
+![[pictures/mitun/07/Lecture07_Pg034_Der_Vertriebstrichter.webp]]
 
 <p class="image-caption">Der Vertriebstrichter (Herzwurm und Pietsch 2009).</p>
 
@@ -278,7 +278,7 @@ Der Vertriebstrichter hat drei Ebenen entlang des Verkaufszyklus. Auf der ersten
 
 ### B2B-Marketing- und Salesprozess für SaaS
 
-![[pictures/mitun/07/Lecture07_Pg035_B2b_Marketing_Und_Salesprozess_F_R.png]]
+![[pictures/mitun/07/Lecture07_Pg035_B2b_Marketing_Und_Salesprozess_F_R.webp]]
 
 <p class="image-caption">Phasen und Rollen im B2B-SaaS-Vertrieb (Auth0 2020, Buchberger 2018).</p>
 
@@ -297,7 +297,7 @@ SDR und BDR (Sales bzw. Business Development Representatives) suchen Interessent
 
 ### Freemium und Free Trial
 
-![[pictures/mitun/07/Lecture07_Pg037_Freemium_Und_Free_Trial.png]]
+![[pictures/mitun/07/Lecture07_Pg037_Freemium_Und_Free_Trial.webp]]
 
 <p class="image-caption">Freemium (Miro) und Free Trial (UiPath).</p>
 
@@ -313,7 +313,7 @@ Die Gegenüberstellung folgt Pono (2018).
 
 ### Übungsaufgabe: Freemium oder Free Trial für einen KI-Service?
 
-![[pictures/mitun/07/Lecture07_Pg038_Uebungsaufgabe_Freemium_Oder_Free_Trial.png]]
+![[pictures/mitun/07/Lecture07_Pg038_Uebungsaufgabe_Freemium_Oder_Free_Trial.webp]]
 
 <p class="image-caption">Optionale Übungsaufgabe zu einem KI-Assistenten.</p>
 
@@ -324,7 +324,7 @@ Ein Start-up bringt einen KI-Assistenten auf den Markt, der Texte zusammenfasst 
 
 ### Lesetipp: Product-Led Growth
 
-![[pictures/mitun/07/Lecture07_Pg039_Lesetipp_Product_Led_Growth.png]]
+![[pictures/mitun/07/Lecture07_Pg039_Lesetipp_Product_Led_Growth.webp]]
 
 <p class="image-caption">Wes Bush (2019): Product-Led Growth.</p>
 
@@ -332,7 +332,7 @@ Bei Product-Led Growth (Bush 2019) verkauft sich das Produkt selbst: Es gewinnt,
 
 ## 9. Rückblick auf das Modul
 
-![[pictures/mitun/07/Lecture07_Pg041_R_Ckblick_Auf_Das_Modul.png]]
+![[pictures/mitun/07/Lecture07_Pg041_R_Ckblick_Auf_Das_Modul.webp]]
 
 <p class="image-caption">Lernziele des Moduls im Rückblick.</p>
 

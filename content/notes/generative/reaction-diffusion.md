@@ -9,7 +9,7 @@ date: 2026-11-05
 
 Reaction-diffusion systems make spots, stripes and labyrinths out of two chemicals that react and spread at different speeds. The Gray-Scott model is the version that is easiest to put on a GPU: two fields, one Laplacian each, a few multiplications per pixel per step. Changing two numbers moves you between coral, spots that divide like cells, and moving worms.
 
-![[pictures/topics/generative/reaction-diffusion.png]]
+![[pictures/topics/generative/reaction-diffusion.webp]]
 
 <p class="image-caption">Two pretend chemicals spread and react, and spots and stripes appear by themselves. Image: Jonathan Lidbeck from Eugene, USA, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Gray-Scott_Lotus_(2125994225).jpg">Wikimedia Commons</a>.</p>
 
@@ -36,7 +36,7 @@ The term $uv^2$ is the reaction rate: it removes $u$ and adds the same amount to
 
 ## 2. Parameters
 
-![[pictures/topics/generative/gray-scott-regimes.png]]
+![[pictures/topics/generative/gray-scott-regimes.webp]]
 
 <p class="image-caption">Same two pretend chemicals, two different feed and kill rates: one grows like coral, the other splits into dots like dividing cells. Rendered from the equations on this page.</p>
 

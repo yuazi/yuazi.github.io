@@ -24,7 +24,7 @@ A **Theory ($T$)** constrains the meaning of symbols (like $=, +, \le, \text{rea
 
 ### Formal Definition
 
-![[pictures/programverification/04/Lecture04_Pg083_First_Order_Theories_Definition.png]]
+![[pictures/programverification/04/Lecture04_Pg083_First_Order_Theories_Definition.webp]]
 
 A first-order theory $T$ consists of:
 
@@ -33,7 +33,7 @@ A first-order theory $T$ consists of:
 
 ### $T$-Models and $T$-Validity
 
-![[pictures/programverification/04/Lecture04_Pg084_T_Validity_And_T_Satisfiability.png]]
+![[pictures/programverification/04/Lecture04_Pg084_T_Validity_And_T_Satisfiability.webp]]
 
 - **$T$-Model**: A model $M$ is a $T$-model if it satisfies all axioms in $\mathcal{A}_T$.
 - **$T$-Satisfiable**: A formula $\phi$ is $T$-satisfiable if there exists a **$T$-model** $M$ such that $M \models \phi$.
@@ -44,7 +44,7 @@ A first-order theory $T$ consists of:
 
 ## Example: Rock-Paper-Scissors Theory ($T_{RPS}$)
 
-![[pictures/programverification/04/Lecture04_Pg091_Rock_Paper_Scissors_Theory.png]]
+![[pictures/programverification/04/Lecture04_Pg091_Rock_Paper_Scissors_Theory.webp]]
 
 To define the game Rock-Paper-Scissors, we need a specific theory.
 
@@ -73,7 +73,7 @@ Is the formula $\neg \exists x. \forall y. \text{beat}(x, y)$ (no move wins agai
 
 ## Theory of Equality ($T_E$)
 
-![[pictures/programverification/04/Lecture04_Pg087_Theory_Of_Equality_T_E.png]]
+![[pictures/programverification/04/Lecture04_Pg087_Theory_Of_Equality_T_E.webp]]
 
 $T_E$ is the foundation of most SMT reasoning. Its signature includes $=/2$ and all other constant/function/predicate symbols.
 
@@ -87,7 +87,7 @@ $T_E$ is the foundation of most SMT reasoning. Its signature includes $=/2$ and 
 
 ### 🧠 Deep Dive: Axiom Schemata
 
-![[pictures/programverification/04/Lecture04_Pg088_Axiom_Schemata.png]]
+![[pictures/programverification/04/Lecture04_Pg088_Axiom_Schemata.webp]]
 
 Axioms like **Function Congruence** are actually **Axiom Schemata**. Since a signature can have infinitely many functions, we cannot list every axiom. Instead, we provide a "template."
 For a binary function $f(x, y)$, the schema generates:
@@ -99,7 +99,7 @@ $$\forall x_1, x_2, y_1, y_2. (x_1 = y_1 \wedge x_2 = y_2) \to f(x_1, x_2) = f(y
 
 ### 1. Peano Arithmetic ($T_{PA}$)
 
-![[pictures/programverification/04/Lecture04_Pg098_Peano_Arithmetic_T_Pa.png]]
+![[pictures/programverification/04/Lecture04_Pg098_Peano_Arithmetic_T_Pa.webp]]
 
 Theory of **Natural Numbers** ($\mathbb{N}$) with addition and multiplication.
 
@@ -116,7 +116,7 @@ $T_{PA}$ can express almost all of mathematics. Even exponentiation $x^n$, which
 
 ### 2. Presburger Arithmetic ($T_N$)
 
-![[pictures/programverification/04/Lecture04_Pg102_Presburger_Arithmetic_T_N.png]]
+![[pictures/programverification/04/Lecture04_Pg102_Presburger_Arithmetic_T_N.webp]]
 
 Natural numbers with **addition only** (no multiplication).
 
@@ -125,7 +125,7 @@ Natural numbers with **addition only** (no multiplication).
 
 ### 3. Theory of Integers ($T_Z$)
 
-![[pictures/programverification/04/Lecture04_Pg103_Theory_Of_Integers_T_Z.png]]
+![[pictures/programverification/04/Lecture04_Pg103_Theory_Of_Integers_T_Z.webp]]
 
 Integers ($\mathbb{Z}$) with $\{+, -, <, =\}$.
 
@@ -142,7 +142,7 @@ To decide $T_Z$-validity for a formula $\phi$, we transform its negation $\neg \
 
 ## Theory of Arrays ($T_A$)
 
-![[pictures/programverification/04/Lecture04_Pg114_Theory_Of_Arrays_T_A.png]]
+![[pictures/programverification/04/Lecture04_Pg114_Theory_Of_Arrays_T_A.webp]]
 
 Used to model computer memory and data structures. Unlike functions in FOL, arrays are "first-class objects" that can be modified.
 
@@ -163,7 +163,7 @@ In a verifier, a pointer `*ptr` is modeled as `select(mem, ptr)`, and an assignm
 
 ## Summary of Decidability
 
-![[pictures/programverification/03/Lecture03_Pg093_Decidability.png]]
+![[pictures/programverification/03/Lecture03_Pg093_Decidability.webp]]
 
 | Logic / Theory                    | Satisfiability                 | Validity       |
 | :-------------------------------- | :----------------------------- | :------------- |

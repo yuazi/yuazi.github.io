@@ -9,7 +9,7 @@ date: 2026-11-05
 
 A fractal is a set with structure at every scale, and usually a dimension that is not an integer. The Mandelbrot and Julia sets come out of iterating $z^2+c$, the strange attractors of chaos have the same kind of structure, and the dimension is the number that lets you compare them. Everything here is cheap to compute and shows up directly in shader work.
 
-![[pictures/topics/generative/fractals.png]]
+![[pictures/topics/generative/fractals.webp]]
 
 <p class="image-caption">Zoom in and the edge keeps showing new detail forever. Rendered for this page.</p>
 
@@ -22,7 +22,7 @@ A fractal is a set with structure at every scale, and usually a dimension that i
 
 ## 1. Escape-Time Mandelbrot and Julia
 
-![[pictures/topics/generative/julia.png]]
+![[pictures/topics/generative/julia.webp]]
 
 <p class="image-caption">Start at a point, square it and add c, again and again. Dark points stay close forever; coloured points escape, and the colour says how fast. Rendered from the equations on this page.</p>
 
@@ -59,7 +59,7 @@ For a Julia image, start with `z = c_grid` and a constant `c`. In a fragment sha
 
 ## 3. Self-Similarity and Dimension
 
-![[pictures/topics/generative/sierpinski.png]]
+![[pictures/topics/generative/sierpinski.webp]]
 
 <p class="image-caption">Every corner holds a smaller copy of the whole triangle, and each copy holds even smaller ones. Rendered from the equations on this page.</p>
 

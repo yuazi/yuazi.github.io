@@ -28,7 +28,7 @@ date: 2026-11-28
 
 ### Die größten Geschäftsrisiken
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg002_Allianz_Risk_Barometer.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg002_Allianz_Risk_Barometer.webp]]
 
 <p class="image-caption">Die zehn wichtigsten globalen Geschäftsrisiken 2025 laut Allianz Risk Barometer, mit 3.778 Befragten aus 106 Ländern und 24 Branchen (Allianz Commercial 2025).</p>
 
@@ -47,7 +47,7 @@ date: 2026-11-28
 
 ### Ursachen von Betriebsunterbrechungen und Gegenmaßnahmen
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg003_Allianz_Ursachen_Und_Massnahmen.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg003_Allianz_Ursachen_Und_Massnahmen.webp]]
 
 <p class="image-caption">Welche Ursachen von Betriebsunterbrechungen Unternehmen am meisten fürchten und was sie tun, um ihre Supply Chains zu entlasten (Allianz Commercial 2025).</p>
 
@@ -65,7 +65,7 @@ Die häufigste Antwort auf Supply-Chain-Risiken ist Multi-Sourcing. Dieselbe Ma�
 
 ## 2. Risiko und Unsicherheit
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg004_Risiko_Und_Unsicherheit.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg004_Risiko_Und_Unsicherheit.webp]]
 
 <p class="image-caption">Risiko gegen Unsicherheit im engeren Sinn: Der Unterschied liegt in der Quantifizierbarkeit zukünftiger Ereignisse.</p>
 
@@ -84,7 +84,7 @@ Diese Definition schließt positive und negative Ereignisse ein (Waters 2007, S.
 
 ## 3. Framework zum Supply Chain Risikomanagement
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg005_Framework_Scrm.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg005_Framework_Scrm.webp]]
 
 <p class="image-caption">Definitionen von Supply Chain Risiko und SCRM nach Ho et al. (2015) und der SCRM-Kreislauf aus Identifikation, Bewertung, Minderung und Monitoring.</p>
 
@@ -98,7 +98,7 @@ Die vier Verben der SCRM-Definition (identify, evaluate, mitigate, monitor) sind
 
 ## 4. Supply Chain Risikotypen
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg006_Supply_Chain_Risikotypen.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg006_Supply_Chain_Risikotypen.webp]]
 
 <p class="image-caption">Neun Risikokategorien mit Beispielen für Risikoauslöser (Tummala und Schoenherr 2011, S. 475; Manuj und Mentzer 2008, S. 138).</p>
 
@@ -120,7 +120,7 @@ Einige Auslöser tauchen in mehreren Kategorien auf, etwa die Hafenkapazität be
 
 ### Risikoidentifikation und Risikobewertung
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg007_Risikoidentifikation_Und_Bewertung.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg007_Risikoidentifikation_Und_Bewertung.webp]]
 
 <p class="image-caption">Schritte 1 und 2 des Prozesses mit zwei Beispielen für Risiko-Mapping: nach Werner (2017, S. 222) und nach Norrman und Jansson (2004, S. 437), dort mit Probability gegen Business Impact.</p>
 
@@ -131,7 +131,7 @@ Quellen: Werner 2017, S. 219 ff.; Ho et al. 2015, S. 5035 ff.
 
 ### Praxisbeispiel: Risikomanagement mit GenAI (Prewave)
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg008_Praxisbeispiel_Prewave.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg008_Praxisbeispiel_Prewave.webp]]
 
 <p class="image-caption">Prewave unterstützt den Risikomanagement-Prozess mit GenAI: Medienauswertung, Ereigniskarte, Scoring und Risikoanalyse der Lieferanten (prewave.com).</p>
 
@@ -139,7 +139,7 @@ Prewave wertet News, Social Media und Online-Medien aus und meldet Ereignisse au
 
 ### Risikominderung und Risikokontrolle
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg009_Risikominderung_Und_Kontrolle.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg009_Risikominderung_Und_Kontrolle.webp]]
 
 <p class="image-caption">Schritte 3 und 4: reaktive und proaktive Maßnahmen, sechs Mitigationsstrategien und die Risikokontrolle als Regelkreis.</p>
 
@@ -165,7 +165,7 @@ Die sechs Mitigationsstrategien (Biedermann 2018, S. 193 ff.):
 
 ### Antezedenten und Auswirkungen von SCRM (Fan et al. 2017)
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg010_Fan_Et_Al_Scrm_Informationsverarbeitung.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg010_Fan_Et_Al_Scrm_Informationsverarbeitung.webp]]
 
 <p class="image-caption">Strukturgleichungsmodell nach Fan et al. (2017, S. 63 ff.): drei Antezedenten, ein SCR-Informationsverarbeitungssystem aus drei Bausteinen und die operative Performance als Konsequenz. * und ** markieren signifikante Pfade, gestrichelt ist nicht signifikant.</p>
 
@@ -186,7 +186,7 @@ Das Modell zeigt:
 > [!note] Nicht klausurrelevant
 > Die drei Ericsson-Folien tragen den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg011_Praxisbeispiel_Ericsson_Feuer.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg011_Praxisbeispiel_Ericsson_Feuer.webp]]
 
 <p class="image-caption">Ein Brand im Reinraum eines Philips-Lieferanten trifft Ericsson und Nokia, die sehr unterschiedlich reagieren (Norrman und Jansson 2004, S. 441 ff.).</p>
 
@@ -199,7 +199,7 @@ Im Jahr 2000 ist Ericsson der größte Zulieferer für mobile Telekommunikations
 | 400 Mio. $ Verlust im Frühjahr 2001, 200 Mio. $ Versicherungsgeld       | Marktposition gehalten                                     |
 | Verlust der führenden Marktposition, Entlassungen                       |                                                            |
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg012_Praxisbeispiel_Ericsson_Organisation.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg012_Praxisbeispiel_Ericsson_Organisation.webp]]
 
 <p class="image-caption">Nach dem Brand ordnet Ericsson die Verantwortung für das Risikomanagement neu.</p>
 
@@ -209,7 +209,7 @@ Ericsson passt danach seine Organisation an:
 - Der Supply Chain Risk Manager (SCR-Manager) in der Haupteinheit Supply führt und koordiniert die Arbeit. Er sucht das beste Gleichgewicht zwischen Risikoexponierung und den Kosten für Schäden und Schutzmaßnahmen.
 - Die Supply Chain Manager in der Einheit Supply (CSUP) sind die Schnittstelle zu den Geschäftseinheiten (SBAs). Sie tragen die volle Verantwortung für deren Lieferkette und damit auch für das Risikomanagement, das deren Zuverlässigkeit und Lieferfähigkeit sichert.
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg013_Praxisbeispiel_Ericsson_Ermet.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg013_Praxisbeispiel_Ericsson_Ermet.webp]]
 
 <p class="image-caption">Das Ericsson Risk Management Evaluation Tool (ERMET), eine Risikomatrix aus Wahrscheinlichkeit und Konsequenz und der Ablauf im Störfall.</p>
 
@@ -217,7 +217,7 @@ Zu den SCRM-Praktiken gehört das Ericsson Risk Management Evaluation Tool (ERME
 
 ### SCRM und COVID-19 (El Baz und Ruel 2021)
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg014_Scrm_Und_Covid19.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg014_Scrm_Und_Covid19.webp]]
 
 <p class="image-caption">Wie die COVID-19-Disruption und die vier SCRM-Praktiken auf Resilienz und Robustheit der Supply Chain wirken. Gestrichelte Pfade sind nicht signifikant (El Baz und Ruel 2021).</p>
 
@@ -230,7 +230,7 @@ El Baz und Ruel (2021) haben untersucht, ob SCRM-Praktiken die Folgen der COVID-
 
 ### Maßnahmen in Reaktion auf COVID-19 (Leicht 2023)
 
-![[pictures/supplychainmanagement/09/Lecture09_Pg015_Massnahmen_Covid19.png]]
+![[pictures/supplychainmanagement/09/Lecture09_Pg015_Massnahmen_Covid19.webp]]
 
 <p class="image-caption">Welche Maßnahmen Unternehmen entlang der Supply Chain als Reaktion auf COVID-19 ergriffen haben (Leicht 2023, S. 186).</p>
 

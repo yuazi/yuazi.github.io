@@ -18,7 +18,7 @@ date: 2026-05-22
 
 ## Guide for Finding a Derivation in the Hoare Proof System
 
-![[pictures/programverification/09/Lecture09_Pg238_Guide_For_Finding_A_Derivation.png]]
+![[pictures/programverification/09/Lecture09_Pg238_Guide_For_Finding_A_Derivation.webp]]
 
 Finding a derivation in the Hoare proof system follows a systematic path. The slide lays out the Hoare rules (assignment, composition, strepre, weakpos, conditional, while) on the left and the procedure on the right:
 
@@ -32,7 +32,7 @@ Finding a derivation usually involves a lot of backtracking, and you often disco
 
 ## Ultimate Referee
 
-![[pictures/programverification/09/Lecture09_Pg241_Ultimate_Referee.png]]
+![[pictures/programverification/09/Lecture09_Pg241_Ultimate_Referee.webp]]
 
 Ultimate Referee is a tool for checking loop invariants. It takes as input:
 
@@ -47,7 +47,7 @@ It checks if there is some derivation in the Hoare proof system where the formul
 
 ### Ultimate Referee and Boogie
 
-![[pictures/programverification/09/Lecture09_Pg242_Ultimate_Referee_And_Boogie.png]]
+![[pictures/programverification/09/Lecture09_Pg242_Ultimate_Referee_And_Boogie.webp]]
 
 The Boogie input uses the `invariant` keyword inside each while loop to state candidate invariants. The slide's small example:
 
@@ -75,7 +75,7 @@ The counterexample tells you exactly which part of the Hoare proof failed (initi
 
 ### Ultimate Referee: Outlook
 
-![[pictures/programverification/09/Lecture09_Pg243_Ultimate_Referee_Outlook.png]]
+![[pictures/programverification/09/Lecture09_Pg243_Ultimate_Referee_Outlook.webp]]
 
 Ultimate Referee is also meant for more than helping students construct derivations:
 

@@ -20,7 +20,7 @@ date: 2026-11-18
 
 ## 1. Der Fall: Wartung mit Robotern an abgelegenen Orten
 
-![[pictures/ai4iot/03/Lecture03_Pg002_Fall_Wartung_Mit_Robotern.png]]
+![[pictures/ai4iot/03/Lecture03_Pg002_Fall_Wartung_Mit_Robotern.webp]]
 
 <p class="image-caption">Wo heute schon Roboter an abgelegenen Orten warten oder reparieren.</p>
 
@@ -33,17 +33,17 @@ Die Folie fragt zuerst, wo es so etwas heute schon gibt:
 - Weltraum,
 - auf Schiffen, vor allem beim Militär.
 
-![[pictures/ai4iot/03/Lecture03_Pg003_Reparatur_Von_Stromleitungen.png]]
+![[pictures/ai4iot/03/Lecture03_Pg003_Reparatur_Von_Stromleitungen.webp]]
 
 <p class="image-caption">Reparatur von Stromleitungen, mit dem Logo des Übertragungsnetzbetreibers Amprion.</p>
 
-![[pictures/ai4iot/03/Lecture03_Pg004_Oelbohrturm.png]]
+![[pictures/ai4iot/03/Lecture03_Pg004_Oelbohrturm.webp]]
 
 <p class="image-caption">Ein Ölbohrturm auf dem Meer (Bildquelle: Wikipedia).</p>
 
 ## 2. Besondere Herausforderungen
 
-![[pictures/ai4iot/03/Lecture03_Pg005_Besondere_Herausforderungen.png]]
+![[pictures/ai4iot/03/Lecture03_Pg005_Besondere_Herausforderungen.webp]]
 
 <p class="image-caption">Fünf Herausforderungen, die alle diese Einsatzorte gemeinsam haben.</p>
 
@@ -57,7 +57,7 @@ Die Folie fragt zuerst, wo es so etwas heute schon gibt:
 
 ## 3. Aufgabenstellung
 
-![[pictures/ai4iot/03/Lecture03_Pg006_Aufgabenstellung.png]]
+![[pictures/ai4iot/03/Lecture03_Pg006_Aufgabenstellung.webp]]
 
 <p class="image-caption">Die Aufgabenstellung für das Kurz-Paper: ein Lösungsansatz für die AIoT-basierte Wartung.</p>
 

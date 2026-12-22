@@ -28,7 +28,7 @@ date: 2026-12-12
 
 ## 1. Corporate Social Responsibility
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg002_Csr_Pyramide.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg002_Csr_Pyramide.webp]]
 
 <p class="image-caption">Die CSR-Pyramide mit ökonomischer, rechtlicher, ethischer und philanthropischer Verantwortung (Carroll 1991, S. 42).</p>
 
@@ -45,7 +45,7 @@ Carroll (1991) ordnet vier Verantwortungen als Pyramide:
 
 ## 2. Soziale Probleme in der Supply Chain
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg003_Soziale_Probleme.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg003_Soziale_Probleme.webp]]
 
 <p class="image-caption">Soziale Themen in Supply Chains und wie oft die Literatur sie behandelt (Yawar und Seuring 2017, S. 625).</p>
 
@@ -63,7 +63,7 @@ Yawar und Seuring (2017) werten die Literatur aus. Die Prozentzahlen geben an, w
 
 ## 3. Maßnahmen: Wie Unternehmen soziale Probleme handhaben
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg004_Massnahmen.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg004_Massnahmen.webp]]
 
 <p class="image-caption">Drei Gruppen von Supply-Chain-Maßnahmen und ihre Häufigkeit in der Literatur (Yawar und Seuring 2017, S. 625).</p>
 
@@ -79,7 +79,7 @@ Compliance ist am häufigsten: Das Unternehmen setzt Standards und prüft, ob di
 
 ### Herausforderungen bei der Umsetzung
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg005_Herausforderungen.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg005_Herausforderungen.webp]]
 
 <p class="image-caption">Acht Herausforderungen bei der Umsetzung sozialer Aspekte in der Supply Chain (Govindan et al. 2021, S. 12; Abbasi 2017, S. 273).</p>
 
@@ -90,7 +90,7 @@ Die Folie nennt acht Herausforderungen: das Verblassen der Nachhaltigkeit, unzur
 > [!note] Nicht klausurrelevant
 > Die IWAY-Folie trägt den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg006_Ikea_Iway.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg006_Ikea_Iway.webp]]
 
 <p class="image-caption">Der IWAY-Verhaltenskodex von IKEA für Zulieferer, seine Ziele und Stufen (Andersen und Skjoett-Larsen 2009, S. 78 ff.).</p>
 
@@ -100,7 +100,7 @@ Andersen und Skjoett-Larsen (2009) beschreiben das Audit so: "Once a supplier ha
 
 ## 4. Social-SCM-Praktiken und Performance (Zhang et al. 2024)
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg007_Social_Scm_Performance.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg007_Social_Scm_Performance.webp]]
 
 <p class="image-caption">Pfadmodell: Ethische Kultur treibt vier soziale Praktiken, aber nur zwei davon steigern die Wettbewerbsfähigkeit (Zhang et al. 2024).</p>
 
@@ -117,7 +117,7 @@ Nur HS und HR tragen direkt zur Wettbewerbsfähigkeit bei. Philanthropie wird al
 
 ## 5. Supplier Diversity
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg008_Supplier_Diversity.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg008_Supplier_Diversity.webp]]
 
 <p class="image-caption">Definition und drei Phasen der Umsetzung von Supplier-Diversity-Programmen (Adobor und McMullen 2007, S. 219; Rapp et al. 2024).</p>
 
@@ -136,7 +136,7 @@ Rapp et al. (2024) beschreiben die Umsetzung in Deutschland in drei Phasen, und 
 > [!note] Nicht klausurrelevant
 > Die Fast-Fashion-Folie trägt den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg009_Rana_Plaza.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg009_Rana_Plaza.webp]]
 
 <p class="image-caption">Der Einsturz einer Textilfabrik in Dhaka 2013 und die Rolle der Elite-NGOs bei der Entschädigung (Chowdhury 2017, S. 938 ff.).</p>
 
@@ -148,7 +148,7 @@ Folgen des Unglücks: weitere Textilfabriken wurden geschlossen, Gewerkschaften 
 
 ## 7. Das Lieferkettensorgfaltspflichtengesetz (LkSG)
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg010_Lksg.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg010_Lksg.webp]]
 
 <p class="image-caption">Geltungsbereich und Sorgfaltspflichten des LkSG; auf EU-Ebene folgt die CS3D (BMAS 2024).</p>
 
@@ -165,7 +165,7 @@ Unternehmen konzentrieren sich überwiegend auf ihre Tier-1-Lieferanten, die Sor
 
 Auf EU-Ebene folgt die Corporate Sustainability Due Diligence Directive (CS3D). Risikomanagement und Risikoanalyse knüpfen an den SCRM-Prozess aus [[/notes/lectures/supplychainmanagement/09-supply-chain-risikomanagement|Lerneinheit 09]] an.
 
-![[pictures/supplychainmanagement/12/Lecture12_Pg011_Lksg_Bilanz_2024.png]]
+![[pictures/supplychainmanagement/12/Lecture12_Pg011_Lksg_Bilanz_2024.webp]]
 
 <p class="image-caption">Risiken und Chancen des LkSG aus Sicht der Unternehmen, IHK-Umfrage 2024.</p>
 

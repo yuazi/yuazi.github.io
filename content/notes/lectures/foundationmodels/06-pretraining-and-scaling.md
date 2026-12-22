@@ -45,7 +45,7 @@ Units 1 to 4 are standard material. The group's own work appears twice: the ICLR
 
 ### Next Token Versus Masked Token
 
-![[pictures/foundationmodels/06/Lecture06_Pg005_Next_Token_Vs_Masked_Token.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg005_Next_Token_Vs_Masked_Token.webp]]
 
 <p class="image-caption">The same transformer block trained with two different targets and masks.</p>
 
@@ -62,7 +62,7 @@ $x_{\setminus M}$ is the sequence with the positions in $M$ masked. The two mask
 
 ### One Sentence, Two Sets of Exercises
 
-![[pictures/foundationmodels/06/Lecture06_Pg006_One_Sentence_Two_Sets_Of_Exercises.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg006_One_Sentence_Two_Sets_Of_Exercises.webp]]
 
 <p class="image-caption">GPT turns "the cat sat on the mat" into six exercises. BERT hides one word and asks for it.</p>
 
@@ -72,13 +72,13 @@ BERT's masking rule (Devlin et al., 2019, §3.1): of the 15% chosen positions, 8
 
 ### Our Work: From Tokens to Lattices
 
-![[pictures/foundationmodels/06/Lecture06_Pg007_From_Tokens_To_Lattices.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg007_From_Tokens_To_Lattices.webp]]
 
 <p class="image-caption">Paper spotlight (Xiong and Staab, ICLR 2025): read a concept lattice out of BERT's cloze probabilities.</p>
 
 The group's own paper, "Emergent lattice structures in language models" (Bo Xiong and Steffen Staab, ICLR 2025), asks what masked prediction learns about concepts. A cloze pattern such as "The [MASK]$_g$ is an animal that can [MASK]$_m$" makes BERT score $p(\text{attribute} \mid \text{object, pattern})$ for every pair. That table is a formal context (objects × attributes), and formal concept analysis (FCA) turns it into a concept lattice without any training. It finds concepts nobody named, for example "regions where German and French are spoken".
 
-![[pictures/foundationmodels/06/Lecture06_Pg008_Lattice_Pipeline.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg008_Lattice_Pipeline.webp]]
 
 <p class="image-caption">Three steps: ask BERT, threshold the scores into a formal context, build the lattice.</p>
 
@@ -97,7 +97,7 @@ Scores above $\alpha = 0.5$ count as "has the attribute". FCA then builds the la
 
 The evaluation uses three domains: 165 regions × 45 languages, 354 animals × 25 behaviors and 122 diseases × 33 symptoms, with BERT-base, three cloze patterns and no training. The first test asks, for each true pair such as Switzerland and German, how high BERT ranks it (Hit@k, the share of true pairs in BERT's top $k$). The baseline uses the closeness of the two words' embeddings instead of BERT's probabilities.
 
-![[pictures/foundationmodels/06/Lecture06_Pg010_Lattice_Results_FCA.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg010_Lattice_Results_FCA.webp]]
 
 <p class="image-caption">FCA groups, orders and tests concepts. On concept classification it beats the embedding baseline by a wide margin.</p>
 
@@ -117,7 +117,7 @@ Masked prediction implicitly learns which objects share which attributes.
 
 ### Multi-Token Prediction
 
-![[pictures/foundationmodels/06/Lecture06_Pg011_Multi_Token_Prediction.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg011_Multi_Token_Prediction.webp]]
 
 <p class="image-caption">Predict several future tokens from each position for a denser training signal.</p>
 
@@ -131,7 +131,7 @@ A group member, Lluis Pastor Perez, works on the generation side of this: how to
 
 ### Why Next-Token Prediction Won
 
-![[pictures/foundationmodels/06/Lecture06_Pg013_Next_Token_Prediction_Won.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg013_Next_Token_Prediction_Won.webp]]
 
 <p class="image-caption">The causal mask makes both training and generation cheap. Both gaps grow with the text length n.</p>
 
@@ -153,7 +153,7 @@ Unit 1 check: one sequence of 1,000 tokens gives GPT 1,000 prediction targets an
 
 ### Anatomy of a Pretraining Run
 
-![[pictures/foundationmodels/06/Lecture06_Pg017_Anatomy_Of_A_Pretraining_Run.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg017_Anatomy_Of_A_Pretraining_Run.webp]]
 
 <p class="image-caption">Three published runs. Frontier runs use 10²⁴ to 10²⁵ FLOPs over weeks on thousands of GPUs.</p>
 
@@ -169,7 +169,7 @@ DeepSeek-V3's compute uses the 37 B active parameters. OLMo 2 is the running exa
 
 ### Compute ≈ 6 · N · D
 
-![[pictures/foundationmodels/06/Lecture06_Pg018_Compute_6ND.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg018_Compute_6ND.webp]]
 
 <p class="image-caption">Two FLOPs per parameter and token forward, four backward.</p>
 
@@ -200,7 +200,7 @@ Backward 1 passes the error to the layer below and backward 2 gives the weight g
 
 ### Optimizers: AdamW and Muon
 
-![[pictures/foundationmodels/06/Lecture06_Pg019_Optimisers_AdamW_And_Muon.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg019_Optimisers_AdamW_And_Muon.webp]]
 
 <p class="image-caption">AdamW gives each number its own step size. Muon updates each weight matrix as a whole.</p>
 
@@ -232,7 +232,7 @@ The more carefully AdamW is tuned and the larger the model, the smaller Muon's g
 
 ### Why Muon Learns Faster
 
-![[pictures/foundationmodels/06/Lecture06_Pg020_Why_Muon_Learns_Faster.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg020_Why_Muon_Learns_Faster.webp]]
 
 <p class="image-caption">Toy 64 × 64 update with 3 strong directions. Share of the step spent on them: SGD momentum 99%, AdamW-like 75%, Muon 7%.</p>
 
@@ -250,7 +250,7 @@ In theory terms, $U V^\top$ is steepest descent when the size of a step is measu
 
 ### Learning-Rate Schedules
 
-![[pictures/foundationmodels/06/Lecture06_Pg021_Learning_Rate_Schedules.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg021_Learning_Rate_Schedules.webp]]
 
 <p class="image-caption">Warm up, hold, cool down. The cool-down is the "annealing" from Lecture 4.</p>
 
@@ -262,7 +262,7 @@ Annealing means the learning rate goes to zero while the model sees the best dat
 
 ### Precision: Fewer Bits per Number
 
-![[pictures/foundationmodels/06/Lecture06_Pg022_Precision.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg022_Precision.webp]]
 
 <p class="image-caption">Half the bits means half the memory traffic and faster matrix products.</p>
 
@@ -279,7 +279,7 @@ DeepSeek-V3 (§3.3) was the first FP8 training at this scale. It uses FP8 only f
 
 ### Stability: Why Loss Spikes Happen
 
-![[pictures/foundationmodels/06/Lecture06_Pg023_Loss_Spikes.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg023_Loss_Spikes.webp]]
 
 <p class="image-caption">Growing query and key weights make the softmax one-hot, and the loss spikes.</p>
 
@@ -302,7 +302,7 @@ PaLM 540B had about 20 spikes. The team restarted about 100 steps before each sp
 
 ### Splitting a Model Across GPUs
 
-![[pictures/foundationmodels/06/Lecture06_Pg024_Splitting_A_Model_Across_GPUs.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg024_Splitting_A_Model_Across_GPUs.webp]]
 
 <p class="image-caption">Four ways to share the work. Every large run combines them.</p>
 
@@ -319,7 +319,7 @@ On top of that, ZeRO (2020) shards the optimizer states across GPUs so that no G
 
 ### Mid-Training: The Best Data Comes Last
 
-![[pictures/foundationmodels/06/Lecture06_Pg028_Mid_Training.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg028_Mid_Training.webp]]
 
 <p class="image-caption">A short phase between pretraining and post-training, 1 to 5% of the tokens.</p>
 
@@ -332,7 +332,7 @@ Late updates are not overwritten by later training, so the best data goes last.
 
 ### Why the Context Cannot Simply Be Extended
 
-![[pictures/foundationmodels/06/Lecture06_Pg029_Why_Context_Cannot_Simply_Be_Extended.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg029_Why_Context_Cannot_Simply_Be_Extended.webp]]
 
 <p class="image-caption">With RoPE, positions beyond the trained length produce rotation angles the model never saw.</p>
 
@@ -344,7 +344,7 @@ RoPE rotates dimension pair $j$ by $m \theta_j$ at position $m$, with $\theta_j 
 
 ### Long-Context Training in Practice
 
-![[pictures/foundationmodels/06/Lecture06_Pg030_Long_Context_Training_In_Practice.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg030_Long_Context_Training_In_Practice.webp]]
 
 <p class="image-caption">Llama 3 went from 8k to 128k tokens in six stages.</p>
 
@@ -363,7 +363,7 @@ Unit 3 check: a model trained on 8k tokens gets a 32k prompt with no other chang
 
 ### Loss Falls as a Power Law in Compute
 
-![[pictures/foundationmodels/06/Lecture06_Pg035_Loss_Power_Law_In_Compute.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg035_Loss_Power_Law_In_Compute.webp]]
 
 <p class="image-caption">A straight line on log-log axes over eight orders of magnitude, from the published fit of Kaplan et al. (2020).</p>
 
@@ -375,7 +375,7 @@ The same kind of law holds in model size and in data size. Every 10× more compu
 
 ### What a Power Law Means
 
-![[pictures/foundationmodels/06/Lecture06_Pg036_What_A_Power_Law_Means.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg036_What_A_Power_Law_Means.webp]]
 
 <p class="image-caption">Predictable, and diminishing in the loss.</p>
 
@@ -387,7 +387,7 @@ Unit 5 asks whether diminishing loss means diminishing usefulness.
 
 ### Paper Spotlight: Chinchilla
 
-![[pictures/foundationmodels/06/Lecture06_Pg037_Chinchilla.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg037_Chinchilla.webp]]
 
 <p class="image-caption">Hoffmann et al. (NeurIPS 2022): most large models were undertrained.</p>
 
@@ -402,7 +402,7 @@ For a fixed budget, data matters as much as parameters.
 
 ### Iso-FLOP Curves
 
-![[pictures/foundationmodels/06/Lecture06_Pg038_Iso_FLOP_Curves.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg038_Iso_FLOP_Curves.webp]]
 
 <p class="image-caption">At fixed compute, a model that is too small underfits and one that is too large sees too little data. The dots mark the best N per budget.</p>
 
@@ -416,7 +416,7 @@ $E$ is the irreducible loss of the text, the second term the penalty for too few
 
 ### Compute-Optimal Sizing by Hand
 
-![[pictures/foundationmodels/06/Lecture06_Pg039_Compute_Optimal_Sizing_By_Hand.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg039_Compute_Optimal_Sizing_By_Hand.webp]]
 
 <p class="image-caption">A budget of 10²⁴ FLOPs gives about 91 B parameters on 1.8 T tokens.</p>
 
@@ -434,7 +434,7 @@ So $N \propto \sqrt{C}$ and $D \propto \sqrt{C}$: 10× more compute gives a mode
 
 ### Compute-Optimal Versus Cheap to Run
 
-![[pictures/foundationmodels/06/Lecture06_Pg040_Compute_Optimal_Vs_Cheap_To_Run.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg040_Compute_Optimal_Vs_Cheap_To_Run.webp]]
 
 <p class="image-caption">Three models with the same loss. The red dots mark where the smaller model becomes cheaper in total.</p>
 
@@ -460,7 +460,7 @@ The speaker notes add caveats. The fit is extrapolated to 2,320 tokens per param
 
 ### What Scaling Laws Are Used For
 
-![[pictures/foundationmodels/06/Lecture06_Pg041_What_Scaling_Laws_Are_Used_For.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg041_What_Scaling_Laws_Are_Used_For.webp]]
 
 <p class="image-caption">Planning instruments for training runs.</p>
 
@@ -473,7 +473,7 @@ A lower loss does not guarantee a new ability: a 1% lower loss can mean nothing,
 
 ### When Data Runs Out
 
-![[pictures/foundationmodels/06/Lecture06_Pg042_When_Data_Runs_Out.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg042_When_Data_Runs_Out.webp]]
 
 <p class="image-caption">Repeating data works up to a point.</p>
 
@@ -485,7 +485,7 @@ Unit 4 check: if the compute budget grows 10×, the compute-optimal model grows 
 
 ### Emergent, or a Mirage?
 
-![[pictures/foundationmodels/06/Lecture06_Pg046_Emergent_Or_A_Mirage.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg046_Emergent_Or_A_Mirage.webp]]
 
 <p class="image-caption">Exact match jumps with scale while the number of wrong digits falls steadily.</p>
 
@@ -501,7 +501,7 @@ Exact match cannot tell 3 wrong digits from 1, and the error count can. Scored b
 
 ### Why Exact Match Jumps
 
-![[pictures/foundationmodels/06/Lecture06_Pg047_Why_Exact_Match_Jumps.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg047_Why_Exact_Match_Jumps.webp]]
 
 <p class="image-caption">If each of 5 digits is right with probability p, the whole sum is right with p⁵.</p>
 
@@ -516,7 +516,7 @@ The error count falls linearly as $p$ rises, while $p^5$ stays tiny and then cli
 
 ### Our Work: The Illusion of Diminishing Returns
 
-![[pictures/foundationmodels/06/Lecture06_Pg049_Illusion_Of_Diminishing_Returns.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg049_Illusion_Of_Diminishing_Returns.webp]]
 
 <p class="image-caption">Paper spotlight (Sinha, Arun, Goel, Staab and Geiping, ICLR 2026): measuring long-horizon execution in LLMs.</p>
 
@@ -530,7 +530,7 @@ $$
 
 ### Horizon Length Versus Step Accuracy
 
-![[pictures/foundationmodels/06/Lecture06_Pg050_Horizon_Length_Vs_Step_Accuracy.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg050_Horizon_Length_Vs_Step_Accuracy.webp]]
 
 <p class="image-caption">Task length that succeeds half the time, H = ln 0.5 / ln p.</p>
 
@@ -544,7 +544,7 @@ Each extra "9" of step accuracy multiplies the horizon by ten.
 
 ### Long Tasks Fail in Execution
 
-![[pictures/foundationmodels/06/Lecture06_Pg051_Execution_Fails_Not_Knowledge.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg051_Execution_Fails_Not_Knowledge.webp]]
 
 <p class="image-caption">Key-value addition gives the model the plan and the dictionary, so only execution is tested.</p>
 
@@ -570,7 +570,7 @@ Eight points better per step gives 13× more solved tasks. To check, measure acc
 
 ### Paper Spotlight: GPT-3
 
-![[pictures/foundationmodels/06/Lecture06_Pg055_GPT3_Few_Shot_Learners.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg055_GPT3_Few_Shot_Learners.webp]]
 
 <p class="image-caption">Brown et al. (NeurIPS 2020): learning from the prompt without weight updates.</p>
 
@@ -585,7 +585,7 @@ A large base model can be programmed by examples in its context.
 
 ### Few-Shot Prompting a Base Model
 
-![[pictures/foundationmodels/06/Lecture06_Pg056_Few_Shot_Prompting_A_Base_Model.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg056_Few_Shot_Prompting_A_Base_Model.webp]]
 
 <p class="image-caption">The base model copies format and task from the examples. Shown live with Qwen2.5-0.5B (base).</p>
 
@@ -601,7 +601,7 @@ The base model continues with "Käse". Zero-shot, without examples, it often ram
 
 ### Why Does In-Context Learning Work?
 
-![[pictures/foundationmodels/06/Lecture06_Pg057_Why_In_Context_Learning_Works.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg057_Why_In_Context_Learning_Works.webp]]
 
 <p class="image-caption">Three complementary views.</p>
 
@@ -613,7 +613,7 @@ The flip side from Unit 5 is that the model also conditions on its own errors. P
 
 ### Base Model Versus Chat Model
 
-![[pictures/foundationmodels/06/Lecture06_Pg058_Base_Vs_Chat_Model.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg058_Base_Vs_Chat_Model.webp]]
 
 <p class="image-caption">A base model continues text. It does not answer questions.</p>
 
@@ -627,7 +627,7 @@ To evaluate a base model, score each answer option by its log-likelihood under t
 
 ### Benchmarks for Base Models
 
-![[pictures/foundationmodels/06/Lecture06_Pg059_Benchmarks_For_Base_Models.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg059_Benchmarks_For_Base_Models.webp]]
 
 <p class="image-caption">What common benchmarks test, and in which format.</p>
 
@@ -642,7 +642,7 @@ The same model on the same benchmark gets different scores depending on the prom
 
 ### The Score Depends on the Setup
 
-![[pictures/foundationmodels/06/Lecture06_Pg060_Score_Depends_On_Setup.png]]
+![[pictures/foundationmodels/06/Lecture06_Pg060_Score_Depends_On_Setup.webp]]
 
 <p class="image-caption">Four questions to ask before trusting a number.</p>
 

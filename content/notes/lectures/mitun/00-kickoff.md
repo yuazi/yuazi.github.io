@@ -23,7 +23,7 @@ Der Kick-Off hat vier Teile: die Vorstellung des WIUS, die inhaltliche Motivatio
 
 ## 2. Vorstellung des WIUS
 
-![[pictures/mitun/00/Lecture00_Pg004_Vorstellung_Des_Wius.png]]
+![[pictures/mitun/00/Lecture00_Pg004_Vorstellung_Des_Wius.webp]]
 
 <p class="image-caption">Das WIUS: Forschung und Lehre zu Wertschöpfung durch digitale Produkte und Dienstleistungen, mit Qualitätsmanagement, datenbasierten Geschäftsmodellen und kundenzentriertem Produktmanagement.</p>
 
@@ -45,7 +45,7 @@ Mautsch hat Wirtschaftsinformatik im Bachelor und Master in Stuttgart und Hohenh
 
 ### Die wertvollsten Marken 2026
 
-![[pictures/mitun/00/Lecture00_Pg009_Die_Wertvollsten_Marken_2026.png]]
+![[pictures/mitun/00/Lecture00_Pg009_Die_Wertvollsten_Marken_2026.webp]]
 
 <p class="image-caption">Kantar BrandZ 2026: Die wertvollsten Marken der Welt sind überwiegend Anbieter software-intensiver Produkte.</p>
 
@@ -53,7 +53,7 @@ Das Kantar-BrandZ-Ranking der wertvollsten Marken wird von Anbietern software-in
 
 ### Der Einfluss der "Magnificent 7"
 
-![[pictures/mitun/00/Lecture00_Pg010_Der_Einfluss_Der_Magnificent_7.png]]
+![[pictures/mitun/00/Lecture00_Pg010_Der_Einfluss_Der_Magnificent_7.webp]]
 
 <p class="image-caption">Die "Magnificent 7" haben den S&P 500 deutlich stärker getrieben als die übrigen 493 Unternehmen.</p>
 
@@ -61,11 +61,11 @@ Die "Magnificent 7" (Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia, Tesla) ha
 
 ### IT-Startups und Digitalisierung in Deutschland
 
-![[pictures/mitun/00/Lecture00_Pg011_It_Startups_Und_Digitalisierung_In_Deutschland.png]]
+![[pictures/mitun/00/Lecture00_Pg011_It_Startups_Und_Digitalisierung_In_Deutschland.webp]]
 
 <p class="image-caption">Deutsche Einhörner und der Deutsche Startup Monitor: Auch in Deutschland gibt es eine hohe Dichte an IT-Startups.</p>
 
-![[pictures/mitun/00/Lecture00_Pg012_It_Startups_Und_Digitalisierung_In_Deutschland.png]]
+![[pictures/mitun/00/Lecture00_Pg012_It_Startups_Und_Digitalisierung_In_Deutschland.webp]]
 
 <p class="image-caption">Der D21-Digital-Index 2024 zeigt die zunehmende Softwareintensivierung der deutschen Gesellschaft.</p>
 
@@ -73,7 +73,7 @@ Auch in Deutschland gibt es eine hohe Dichte an IT-Startups und "Einhörnern", a
 
 ### Vom Einzelhändler zum Digitalkonzern?
 
-![[pictures/mitun/00/Lecture00_Pg013_Vom_Einzelh_Ndler_Zum_Digitalkonzern.png]]
+![[pictures/mitun/00/Lecture00_Pg013_Vom_Einzelh_Ndler_Zum_Digitalkonzern.webp]]
 
 <p class="image-caption">Die Schwarz Gruppe auf dem Weg zum Digitalkonzern: eigene IT- und Digitalsparte, KI-Park und das Vorbild Amazon und Microsoft.</p>
 
@@ -81,11 +81,11 @@ Die Schwarz Gruppe (Lidl, Kaufland) hat mit Schwarz Digits eine eigene IT- und D
 
 ### Vom Automobilhersteller zum Softwarekonzern?
 
-![[pictures/mitun/00/Lecture00_Pg014_Vom_Automobilhersteller_Zum_Softwarekonzern.png]]
+![[pictures/mitun/00/Lecture00_Pg014_Vom_Automobilhersteller_Zum_Softwarekonzern.webp]]
 
 <p class="image-caption">Stand 2020: VW.OS und MB.OS sollen Volkswagen und Daimler zu Softwarekonzernen machen.</p>
 
-![[pictures/mitun/00/Lecture00_Pg015_Vom_Automobilhersteller_Zum_Softwarekonzern.png]]
+![[pictures/mitun/00/Lecture00_Pg015_Vom_Automobilhersteller_Zum_Softwarekonzern.webp]]
 
 <p class="image-caption">Stand 2026: Joint Venture mit Rivian, "Code Red" bei Volkswagen, Stellenabbau in der Softwareentwicklung bei Bosch und MB.OS als Erfolgsfaktor bei Mercedes.</p>
 
@@ -93,7 +93,7 @@ Stand 2020 wollten Volkswagen mit VW.OS und Daimler mit MB.OS ("Windows fürs Au
 
 ### Anbieter software-intensiver Produkte: Mehr Schein als Sein?
 
-![[pictures/mitun/00/Lecture00_Pg016_Anbieter_Software_Intensiver_Produkte_Mehr_Schein.png]]
+![[pictures/mitun/00/Lecture00_Pg016_Anbieter_Software_Intensiver_Produkte_Mehr_Schein.webp]]
 
 <p class="image-caption">Mehr Schein als Sein: GE verkauft Teile seiner Digitalsparte, Aleph Alpha gerät unter Druck, Lidl erleidet einen Rückschlag gegen Big Tech.</p>
 
@@ -101,7 +101,7 @@ Die Schlagzeilen zeigen die Kehrseite: GE verkauft einen Teil seiner Digitalspar
 
 ### Warum Innovationseinheiten scheitern
 
-![[pictures/mitun/00/Lecture00_Pg018_Warum_Innovationseinheiten_Scheitern.png]]
+![[pictures/mitun/00/Lecture00_Pg018_Warum_Innovationseinheiten_Scheitern.webp]]
 
 <p class="image-caption">Gründe, aus denen Innovationseinheiten etablierter Unternehmen scheitern, von fehlenden Geschäftsmodellen bis zum "Clash of Cultures".</p>
 
@@ -120,11 +120,11 @@ Für das Scheitern von Innovation Labs, Inkubatoren und Digitalsparten etabliert
 
 ### Lidl im Wettbewerb mit Amazon, Shein, Temu und Alibaba
 
-![[pictures/mitun/00/Lecture00_Pg019_Lidl_Im_Wettbewerb_Mit_Amazon_Shein.png]]
+![[pictures/mitun/00/Lecture00_Pg019_Lidl_Im_Wettbewerb_Mit_Amazon_Shein.webp]]
 
 <p class="image-caption">Lidl im Wettbewerb: Temu, Alibaba und Shein greifen die Discounter an, und Lidl baut eine eigene Tech-Welt.</p>
 
-![[pictures/mitun/00/Lecture00_Pg022_Lidl_Im_Wettbewerb_Mit_Amazon_Shein.png]]
+![[pictures/mitun/00/Lecture00_Pg022_Lidl_Im_Wettbewerb_Mit_Amazon_Shein.webp]]
 
 <p class="image-caption">Der Angriff auf das Kerngeschäft: Temus Markteintritt 2023, Non-Food 2024 und Lebensmittel und Drogerieartikel 2025.</p>
 
@@ -140,7 +140,7 @@ Die Folie schließt mit "Ausruhen gilt nicht": Das angestammte Geschäft wird vo
 
 ### Und Amazon und Google?
 
-![[pictures/mitun/00/Lecture00_Pg021_Und_Amazon_Und_Google.png]]
+![[pictures/mitun/00/Lecture00_Pg021_Und_Amazon_Und_Google.webp]]
 
 <p class="image-caption">Amazons heimliches Autoimperium (Spiegel 2022) und Waymos Robotaxis auf dem Weg nach Europa.</p>
 
@@ -148,7 +148,7 @@ Amazon baut über Beteiligungen, Kooperationen und eigene Einheiten im Stillen e
 
 ### Die Revolution frisst ihre Mütter!?
 
-![[pictures/mitun/00/Lecture00_Pg023_Die_Revolution_Frisst_Ihre_M_Tter.png]]
+![[pictures/mitun/00/Lecture00_Pg023_Die_Revolution_Frisst_Ihre_M_Tter.webp]]
 
 <p class="image-caption">Die Revolution frisst ihre Mütter: Panik um KI bei SaaS-Anbietern, Billionen-Investitionen der Hyperscaler und der Kreislauf zwischen OpenAI, Oracle und Nvidia.</p>
 
@@ -186,7 +186,7 @@ Sie sind in der Lage,
 
 ## 6. Aufbau des Moduls: Der Lebenszyklus eines IT-Unternehmens
 
-![[pictures/mitun/00/Lecture00_Pg031_Aufbau_Des_Moduls_Der_Lebenszyklus_Eines.png]]
+![[pictures/mitun/00/Lecture00_Pg031_Aufbau_Des_Moduls_Der_Lebenszyklus_Eines.webp]]
 
 <p class="image-caption">Das Modul folgt dem Lebenszyklus eines IT-Unternehmens. Jedes Kapitel ist einer Phase zugeordnet.</p>
 
@@ -209,7 +209,7 @@ Nach der Reifephase zeigt die Grafik einen Bruch: Die durchgezogene Kurve fällt
 
 ## 7. Durchführung im Blended Learning
 
-![[pictures/mitun/00/Lecture00_Pg032_Durchf_Hrung_Im_Blended_Learning.png]]
+![[pictures/mitun/00/Lecture00_Pg032_Durchf_Hrung_Im_Blended_Learning.webp]]
 
 <p class="image-caption">Blended Learning: Vorlesungsblöcke, Übungsaufgaben und Peer-Feedback in ILIAS sowie eine Reflexionseinheit zur Klausurvorbereitung.</p>
 
@@ -248,7 +248,7 @@ Das Motto lautet "Sich gegenseitig helfen, voneinander lernen!". Das ILIAS-Forum
 
 ## 9. Informationen zur Prüfung
 
-![[pictures/mitun/00/Lecture00_Pg037_Informationen_Zur_Pr_Fung.png]]
+![[pictures/mitun/00/Lecture00_Pg037_Informationen_Zur_Pr_Fung.webp]]
 
 <p class="image-caption">Die Klausur dauert 90 Minuten, zählt 100% und baut meist auf einer kleinen Fallstudie auf. Es gibt keine Stoffeingrenzung.</p>
 

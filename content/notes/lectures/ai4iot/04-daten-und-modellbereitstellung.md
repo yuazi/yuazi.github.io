@@ -37,7 +37,7 @@ date: 2026-11-25
 
 ### Sensoren und Aktuatoren
 
-![[pictures/ai4iot/04/Lecture04_Pg003_Sensoren_Und_Aktuatoren.png]]
+![[pictures/ai4iot/04/Lecture04_Pg003_Sensoren_Und_Aktuatoren.webp]]
 
 <p class="image-caption">Der erste Baustein: Sensoren und Aktuatoren, mit ihren Anforderungen und Problemen.</p>
 
@@ -49,13 +49,13 @@ date: 2026-11-25
 
 ### Netzwerke und Maschine-zu-Maschine-Kommunikation
 
-![[pictures/ai4iot/04/Lecture04_Pg004_Netzwerke.png]]
+![[pictures/ai4iot/04/Lecture04_Pg004_Netzwerke.webp]]
 
 <p class="image-caption">Netzwerke für IoT-Daten, etwa ZigBee, LoRa, WiFi und Bluetooth.</p>
 
 Für (I)IoT-Szenarien gibt es eigene Netzwerktechnologien. Sie müssen störungsresistent sein und nutzen deshalb oft Mesh-Ansätze. Idealerweise sind sie energieeffizient, gerade aus Sicht der angebundenen Sensoren und Aktuatoren. Manche sind nicht unmittelbar internetfähig.
 
-![[pictures/ai4iot/04/Lecture04_Pg005_Maschine_Zu_Maschine.png]]
+![[pictures/ai4iot/04/Lecture04_Pg005_Maschine_Zu_Maschine.webp]]
 
 <p class="image-caption">Maschine-zu-Maschine-Kommunikation mit OPC UA und MQTT.</p>
 
@@ -63,7 +63,7 @@ IoT-Lösungen müssen die Sprache der Maschine-zu-Maschine-Kommunikation spreche
 
 ### Datenströme
 
-![[pictures/ai4iot/04/Lecture04_Pg006_Datenstroeme.png]]
+![[pictures/ai4iot/04/Lecture04_Pg006_Datenstroeme.webp]]
 
 <p class="image-caption">Datenströme werden mit skalierbaren Streaming-Technologien wie Apache Kafka und Spark Streaming verarbeitet.</p>
 
@@ -73,7 +73,7 @@ IoT-Lösungen müssen die Sprache der Maschine-zu-Maschine-Kommunikation spreche
 
 ### Analyseorientierte Datenhaltung
 
-![[pictures/ai4iot/04/Lecture04_Pg007_Analyseorientierte_Datenhaltung.png]]
+![[pictures/ai4iot/04/Lecture04_Pg007_Analyseorientierte_Datenhaltung.webp]]
 
 <p class="image-caption">Die analyseorientierte Datenhaltung mit Data Lake, Data Warehouse, ETL, Data Catalog, Feature Store und Vektordatenbank, dazu ihre Anforderungen.</p>
 
@@ -95,13 +95,13 @@ Bis hierhin deckt die klassische Welt von Business Intelligence und Analytics (B
 
 ### Datenräume und föderierte Datenhaltung
 
-![[pictures/ai4iot/04/Lecture04_Pg008_Datenraeume.png]]
+![[pictures/ai4iot/04/Lecture04_Pg008_Datenraeume.webp]]
 
 <p class="image-caption">Datenräume für den organisationsübergreifenden Datenaustausch, etwa Gaia-X und Catena-X.</p>
 
 Für den Datenaustausch über Organisationsgrenzen hinweg gibt es Datenräume. Man baut sie "frei Hand" oder mit speziellen Ansätzen wie Gaia-X und darauf aufsetzenden Instanzen wie Catena-X oder dem Mobility Data Space. Datenräume unterstützen die Koordination des Datenaustauschs. Sie brauchen Standards, Governance, Infrastruktur und Institutionalisierung und müssen Datenhoheit, Sicherheit und Vertraulichkeit sicherstellen.
 
-![[pictures/ai4iot/04/Lecture04_Pg009_Foederierte_Datenhaltung.png]]
+![[pictures/ai4iot/04/Lecture04_Pg009_Foederierte_Datenhaltung.webp]]
 
 <p class="image-caption">Föderierte Datenhaltung: Datenvirtualisierung als Grundlage für ein Data Fabric, dazu das Data Mesh.</p>
 
@@ -109,13 +109,13 @@ Gerade in IIoT-Ökosystemen liegen die Daten nicht in einer einzigen Datenhaltun
 
 ### Modelltraining, Modellinferenz, DataOps und MLOps
 
-![[pictures/ai4iot/04/Lecture04_Pg010_Modellinferenz_Vor_Ort.png]]
+![[pictures/ai4iot/04/Lecture04_Pg010_Modellinferenz_Vor_Ort.webp]]
 
 <p class="image-caption">Modelle müssen auch vor Ort auf Geräten mit wenig Rechenleistung laufen.</p>
 
 Modelle müssen auch vor Ort laufen, auf Geräten mit geringer Rechenleistung, bei schlechter Netzabdeckung und in unwegsamem Gelände. Dafür gibt es inzwischen Minirechner mit GPUs für Deep Learning und Smart Cameras, auf denen Deep-Learning-Modelle laufen.
 
-![[pictures/ai4iot/04/Lecture04_Pg011_Dataops_Mlops.png]]
+![[pictures/ai4iot/04/Lecture04_Pg011_Dataops_Mlops.webp]]
 
 <p class="image-caption">Das vollständige Bild: DataOps und MLOps verbinden Modelltraining und Modellinferenz.</p>
 
@@ -125,15 +125,15 @@ DataOps und MLOps sind Konzepte, um Modelltraining und Modellnutzung professione
 
 Wer eine AI4IoT-Datenlösung bauen will, trifft auf IT-Anbieter aus vier Traditionen. Jede bringt andere Stärken mit.
 
-![[pictures/ai4iot/04/Lecture04_Pg013_Traditionen_Automatisierungstechnik.png]]
+![[pictures/ai4iot/04/Lecture04_Pg013_Traditionen_Automatisierungstechnik.webp]]
 
 <p class="image-caption">Anbietertyp 1: Automatisierungstechnik, Produktion und Logistik.</p>
 
-![[pictures/ai4iot/04/Lecture04_Pg014_Traditionen_Iot_Und_Bia.png]]
+![[pictures/ai4iot/04/Lecture04_Pg014_Traditionen_Iot_Und_Bia.webp]]
 
 <p class="image-caption">Anbietertypen 2 und 3: Internet of Things sowie Business Intelligence und Analytics.</p>
 
-![[pictures/ai4iot/04/Lecture04_Pg015_Traditionen_Ai_Und_Ml.png]]
+![[pictures/ai4iot/04/Lecture04_Pg015_Traditionen_Ai_Und_Ml.webp]]
 
 <p class="image-caption">Anbietertyp 4: Artificial Intelligence und Machine Learning.</p>
 
@@ -148,7 +148,7 @@ Wer eine AI4IoT-Datenlösung bauen will, trifft auf IT-Anbieter aus vier Traditi
 
 ### OPC UA
 
-![[pictures/ai4iot/04/Lecture04_Pg016_Opc_Ua.png]]
+![[pictures/ai4iot/04/Lecture04_Pg016_Opc_Ua.webp]]
 
 <p class="image-caption">OPC UA als Schichtenmodell: Informationsmodelle, Zugriff auf Daten und Ereignisse, Client-Server und Pub-Sub (OPC Foundation).</p>
 
@@ -158,7 +158,7 @@ Das Schichtenbild auf der Folie zeigt von oben nach unten herstellerspezifische 
 
 ### MQTT
 
-![[pictures/ai4iot/04/Lecture04_Pg017_Mqtt.png]]
+![[pictures/ai4iot/04/Lecture04_Pg017_Mqtt.webp]]
 
 <p class="image-caption">MQTT: Ein Temperatursensor publiziert über einen Broker, ein Mobilgerät und ein Backend-System haben das Topic abonniert.</p>
 
@@ -168,7 +168,7 @@ Im Beispiel publiziert ein Temperatursensor den Wert 24 °C auf das Topic "tempe
 
 ### Apache Kafka
 
-![[pictures/ai4iot/04/Lecture04_Pg018_Apache_Kafka.png]]
+![[pictures/ai4iot/04/Lecture04_Pg018_Apache_Kafka.webp]]
 
 <p class="image-caption">Kafka: Produzenten hängen Events an die Partitionen eines Topics an.</p>
 
@@ -176,7 +176,7 @@ Apache Kafka ist ein Beispiel für eine Big-Data-orientierte Streaming-Technolog
 
 ### Lambda-Architektur
 
-![[pictures/ai4iot/04/Lecture04_Pg019_Lambda_Architektur.png]]
+![[pictures/ai4iot/04/Lecture04_Pg019_Lambda_Architektur.webp]]
 
 <p class="image-caption">Die Lambda-Architektur mit Speed Layer, Batch Layer und Serving Layer (modifiziert nach Marz und Warren 2015, S. 29).</p>
 
@@ -189,7 +189,7 @@ Die Lambda-Architektur ist eine Big-Data-Architektur für Datenströme und wird 
 
 ### Datenintegrationsstrategien
 
-![[pictures/ai4iot/04/Lecture04_Pg020_Datenintegrationsstrategien.png]]
+![[pictures/ai4iot/04/Lecture04_Pg020_Datenintegrationsstrategien.webp]]
 
 <p class="image-caption">Drei Strategien der Datenintegration: Konsolidierung, Föderation und Propagation (BI Research, zitiert nach White 2005).</p>
 
@@ -203,7 +203,7 @@ Die Lambda-Architektur ist eine Big-Data-Architektur für Datenströme und wird 
 
 ### Das Data Warehouse
 
-![[pictures/ai4iot/04/Lecture04_Pg021_Data_Warehouse.png]]
+![[pictures/ai4iot/04/Lecture04_Pg021_Data_Warehouse.webp]]
 
 <p class="image-caption">Das Data Warehouse nach Inmon: themenorientiert, integriert, zeitorientiert und beständig.</p>
 
@@ -221,7 +221,7 @@ Im Beispiel auf der Folie taucht Meier im Januar 2017 in SCM auf, im Dezember 20
 
 ### Komponenten eines Data Warehouse
 
-![[pictures/ai4iot/04/Lecture04_Pg022_Dwh_Komponenten.png]]
+![[pictures/ai4iot/04/Lecture04_Pg022_Dwh_Komponenten.webp]]
 
 <p class="image-caption">Ein Data Warehouse besteht selbst aus Komponenten: Staging Area, Corporate Memory, Core Data Warehouse, Data Marts, ODS und Metadaten.</p>
 
@@ -238,7 +238,7 @@ Im Beispiel auf der Folie taucht Meier im Januar 2017 in SCM auf, im Dezember 20
 
 ### Architekturvarianten
 
-![[pictures/ai4iot/04/Lecture04_Pg023_Dwh_Architekturvarianten.png]]
+![[pictures/ai4iot/04/Lecture04_Pg023_Dwh_Architekturvarianten.webp]]
 
 <p class="image-caption">Architekturvarianten mit Data Marts und Core-DWH, von unabhängigen Data Marts bis zum Architektur-Mix.</p>
 
@@ -248,7 +248,7 @@ Welche Variante die beste ist, beantworten Studien nicht eindeutig. Integrierte 
 
 ### Der Data Lake
 
-![[pictures/ai4iot/04/Lecture04_Pg024_Data_Lake.png]]
+![[pictures/ai4iot/04/Lecture04_Pg024_Data_Lake.webp]]
 
 <p class="image-caption">Der Data Lake nach Baars und Kemper (2021): polystrukturierte Rohdaten, dauerhaft und anwendungsneutral gesammelt.</p>
 
@@ -262,7 +262,7 @@ Welche Variante die beste ist, beantworten Studien nicht eindeutig. Integrierte 
 
 ### Zonen im Data Lake
 
-![[pictures/ai4iot/04/Lecture04_Pg025_Data_Lake_Zonen.png]]
+![[pictures/ai4iot/04/Lecture04_Pg025_Data_Lake_Zonen.webp]]
 
 <p class="image-caption">Die Zonen eines Data Lake, flankiert von Data Catalog, Datenqualitätsmanagement und Sicherheit (in Anlehnung an Zaloni nach LaPlante et al. 2014).</p>
 
@@ -280,7 +280,7 @@ Quer über allen Zonen liegen Data Catalog und Metadaten, Datenqualitätsmanagem
 
 ### Das Data Lakehouse
 
-![[pictures/ai4iot/04/Lecture04_Pg026_Data_Lakehouse.png]]
+![[pictures/ai4iot/04/Lecture04_Pg026_Data_Lakehouse.webp]]
 
 <p class="image-caption">Das Data Lakehouse verbindet günstigen, direkt zugänglichen Speicher mit den Management- und Performance-Funktionen eines analytischen DBMS (Armbrust et al. 2021).</p>
 
@@ -293,7 +293,7 @@ Das Lakehouse kombiniert Data Lake und Data Warehouse, üblicherweise auf Cloud-
 
 ### Data Catalog
 
-![[pictures/ai4iot/04/Lecture04_Pg029_Data_Catalog.png]]
+![[pictures/ai4iot/04/Lecture04_Pg029_Data_Catalog.webp]]
 
 <p class="image-caption">Der Data Catalog als System für Metadatenmanagement und Datenkuratierung (Petrik et al. 2023).</p>
 
@@ -301,7 +301,7 @@ Nach Petrik et al. (2023) ist ein Data Catalog ein Unternehmenssystem für Metad
 
 ### Feature Store
 
-![[pictures/ai4iot/04/Lecture04_Pg030_Feature_Store.png]]
+![[pictures/ai4iot/04/Lecture04_Pg030_Feature_Store.webp]]
 
 <p class="image-caption">Der Feature Store zwischen Featurization, Training und Serving, mit Batch-Zugriff (hoher Durchsatz) und Online-Zugriff (geringe Latenz) (Databricks).</p>
 
@@ -311,7 +311,7 @@ Feature Stores lösen die Probleme, die beim Umgang mit ML-Features in Training 
 
 ### Datenvirtualisierung und Data Fabric
 
-![[pictures/ai4iot/04/Lecture04_Pg032_Data_Fabric.png]]
+![[pictures/ai4iot/04/Lecture04_Pg032_Data_Fabric.webp]]
 
 <p class="image-caption">Die Data Fabric als systematischer Ansatz für Data Federation (IBM).</p>
 
@@ -321,7 +321,7 @@ Eine Data Fabric legt eine integrierte Zugriffsschicht über verteilte, heteroge
 
 ### Data Mesh
 
-![[pictures/ai4iot/04/Lecture04_Pg033_Data_Mesh.png]]
+![[pictures/ai4iot/04/Lecture04_Pg033_Data_Mesh.webp]]
 
 <p class="image-caption">Das Data Mesh mit vier Prinzipien nach Dehghani (2020), daneben eine Data-Mesh-Architektur in einem Industrieunternehmen (Rebstock 2024).</p>
 
@@ -338,7 +338,7 @@ Im Vergleich zur Integrationsstrategie aus Abschnitt 3: Das Data Mesh zählt zur
 
 ### International Data Spaces
 
-![[pictures/ai4iot/04/Lecture04_Pg034_International_Data_Spaces.png]]
+![[pictures/ai4iot/04/Lecture04_Pg034_International_Data_Spaces.webp]]
 
 <p class="image-caption">Die Komponenten des IDS-Referenzarchitekturmodells: IDS Connector bei Datenanbieter und -nutzer, Metadata Broker, Clearing House, App Store und Vocabulary Hub.</p>
 
@@ -346,7 +346,7 @@ Die International Data Spaces (IDS) sind Standards für den unternehmensübergre
 
 ### Catena-X
 
-![[pictures/ai4iot/04/Lecture04_Pg036_Catena_X_Kits.png]]
+![[pictures/ai4iot/04/Lecture04_Pg036_Catena_X_Kits.webp]]
 
 <p class="image-caption">Catena-X, ein Datenraum für die automobile Lieferkette, bietet "Keep it Together"-Toolboxes (KITs) für verschiedene Use Cases.</p>
 
@@ -354,7 +354,7 @@ Catena-X ist ein Datenraum für die automobile Lieferkette. Für verschiedene Us
 
 ### Datengenossenschaften
 
-![[pictures/ai4iot/04/Lecture04_Pg038_Datengenossenschaften.png]]
+![[pictures/ai4iot/04/Lecture04_Pg038_Datengenossenschaften.webp]]
 
 <p class="image-caption">Eine Datengenossenschaft für Kühlschmierstoff-Reinigungsanlagen mit drei Partnern.</p>
 
@@ -364,7 +364,7 @@ Die Genossenschaft übernimmt das Datenmanagement: Datenextraktion und -bereinig
 
 ## 8. DevOps, DataOps, MLOps
 
-![[pictures/ai4iot/04/Lecture04_Pg039_Devops_Dataops_Mlops.png]]
+![[pictures/ai4iot/04/Lecture04_Pg039_Devops_Dataops_Mlops.webp]]
 
 <p class="image-caption">DevOps, DataOps und MLOps im Überblick.</p>
 
@@ -374,7 +374,7 @@ Die Genossenschaft übernimmt das Datenmanagement: Datenextraktion und -bereinig
 | DataOps | überträgt DevOps auf die Analytics-Welt: Zusammenarbeit zwischen den Einheiten, die Infrastruktur, Modelle und Berichte bereitstellen, und den Nutzern                                                                                                                                                                                                                                    |
 | MLOps   | DevOps für das Deployment von Machine-Learning-Modellen                                                                                                                                                                                                                                                                                                                                   |
 
-![[pictures/ai4iot/04/Lecture04_Pg040_Dataops_Komponenten.png]]
+![[pictures/ai4iot/04/Lecture04_Pg040_Dataops_Komponenten.webp]]
 
 <p class="image-caption">Was zu DataOps gehört: Ziele und Prinzipien aus einer Interviewreihe mit acht Experten (Ereth 2018).</p>
 

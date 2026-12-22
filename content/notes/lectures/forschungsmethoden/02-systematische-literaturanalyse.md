@@ -20,11 +20,11 @@ date: 2026-10-27
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg005_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg005_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -32,7 +32,7 @@ Die Einheit behandelt, was eine Literaturanalyse ist und warum man sie durchfüh
 
 ## 2. Was ist eine Literaturanalyse?
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg008_Was_Ist_Eine_Literaturanalyse.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg008_Was_Ist_Eine_Literaturanalyse.webp]]
 
 <p class="image-caption">Literaturanalyse nach Kitchenham (2004) und Webster und Watson (2002).</p>
 
@@ -40,7 +40,7 @@ Eine Literaturanalyse identifiziert, analysiert und synthetisiert die verfügbar
 
 ### Ziele einer Literaturanalyse
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg009_Ziele_Einer_Literaturanalyse.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg009_Ziele_Einer_Literaturanalyse.webp]]
 
 <p class="image-caption">Die Ziele einer Literaturanalyse.</p>
 
@@ -55,11 +55,11 @@ Nicht jede Literaturmenge braucht eine systematische Analyse, aber oft ist sie d
 
 ### Was macht eine gute Literaturanalyse aus?
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg010_Was_Macht_Eine_Gute_Literaturanalyse_Aus.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg010_Was_Macht_Eine_Gute_Literaturanalyse_Aus.webp]]
 
 <p class="image-caption">Vier Sichten auf gute Reviews vom AOM-Panel 2019.</p>
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg011_Was_Macht_Eine_Gute_Literaturanalyse_Aus.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg011_Was_Macht_Eine_Gute_Literaturanalyse_Aus.webp]]
 
 <p class="image-caption">Literaturanalysen erscheinen auch in Top-Journals.</p>
 
@@ -69,7 +69,7 @@ Literaturanalysen werden auch in Top-Journals publiziert.
 
 ### Eigenständige oder unterstützende Methode?
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg012_Eigenst_Ndige_Oder_Unterst_Tzende_Methode.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg012_Eigenst_Ndige_Oder_Unterst_Tzende_Methode.webp]]
 
 <p class="image-caption">Die Literaturanalyse als eigenständige oder unterstützende Methode, je nach Arbeitstyp.</p>
 
@@ -77,7 +77,7 @@ Als eigenständige Forschungsmethode dient die Literaturanalyse etwa in Bachelor
 
 ## 3. Der Prozess einer Literaturanalyse
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg014_Der_Prozess_Einer_Literaturanalyse.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg014_Der_Prozess_Einer_Literaturanalyse.webp]]
 
 <p class="image-caption">Der generische Literaturanalyseprozess mit Zwischenergebnissen.</p>
 
@@ -91,7 +91,7 @@ Als eigenständige Forschungsmethode dient die Literaturanalyse etwa in Bachelor
 
 ## 4. Planung
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg015_Planung.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg015_Planung.webp]]
 
 <p class="image-caption">Die vier Schritte der Planung.</p>
 
@@ -99,7 +99,7 @@ Die Planung umfasst vier Schritte: den Bedarf formulieren (warum braucht es die 
 
 ### Das Framework nach vom Brocke u. a. (2009)
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg016_Das_Framework_Nach_Vom_Brocke_U.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg016_Das_Framework_Nach_Vom_Brocke_U.webp]]
 
 <p class="image-caption">Das Standard-Framework für Literaturanalysen in der WI.</p>
 
@@ -115,7 +115,7 @@ Das Framework stammt aus einer Zeit mit wenig Anleitung für Literaturanalysen i
 
 ### Cooper-Taxonomie
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg017_Cooper_Taxonomie.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg017_Cooper_Taxonomie.webp]]
 
 <p class="image-caption">Coopers Taxonomie für Literaturanalysen.</p>
 
@@ -132,11 +132,11 @@ Cooper (1988) hilft bei der Planung mit sechs Merkmalen:
 
 ### Suchverfahren
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg018_Suchverfahren.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg018_Suchverfahren.webp]]
 
 <p class="image-caption">Bibliometrie, systematische Suche, Schneeballverfahren und graue Literatur.</p>
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg020_Suchverfahren.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg020_Suchverfahren.webp]]
 
 <p class="image-caption">Die Bibliometrie wird in Abschlussarbeiten selten angewandt.</p>
 
@@ -151,7 +151,7 @@ Die Bibliometrie wird in Abschlussarbeiten äußerst selten angewandt.
 
 ### Suchverfahren passend zum Ziel wählen
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg019_Suchverfahren_Passend_Zum_Ziel_W_Hlen.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg019_Suchverfahren_Passend_Zum_Ziel_W_Hlen.webp]]
 
 <p class="image-caption">Die Suchverfahren nach Offenheitsgrad, mit Beispielfragen.</p>
 
@@ -165,13 +165,13 @@ Die Verfahren unterscheiden sich im Offenheitsgrad, von breit bis fokussiert:
 
 ## 5. Recherche
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg021_Recherche.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg021_Recherche.webp]]
 
 <p class="image-caption">Recherche: Wie soll der Suchstring sein?</p>
 
 ### Wo sucht man?
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg022_Wo_Sucht_Man.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg022_Wo_Sucht_Man.webp]]
 
 <p class="image-caption">Verlagsübergreifende, verlagseigene und disziplineigene Datenbanken.</p>
 
@@ -183,7 +183,7 @@ Der typische Ablauf: zuerst verlagsübergreifend (etwa EBSCOhost), dann in verla
 
 ### Was und wie sucht man?
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg023_Was_Und_Wie_Sucht_Man.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg023_Was_Und_Wie_Sucht_Man.webp]]
 
 <p class="image-caption">Suchoperatoren, Trunkierung, Suchfelder und Suchbegriffe.</p>
 
@@ -196,7 +196,7 @@ Wegen unterschiedlicher Syntax je Datenbank und zu vieler oder zu weniger Treffe
 
 ## 6. Selektion
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg025_Selektion.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg025_Selektion.webp]]
 
 <p class="image-caption">Kriterienbasierte Selektion mit Inklusions- und Exklusionskriterien.</p>
 
@@ -214,7 +214,7 @@ Der typische Ablauf: Vorselektion nach Titel und Abstract, dann Lesen der Vollte
 
 ### Dokumentation der Suche
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg026_Dokumentation_Der_Suche.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg026_Dokumentation_Der_Suche.webp]]
 
 <p class="image-caption">Dokumentation einer Literaturanalyse: von 1.176 Treffern zu 76 Papern (Turhan 2022).</p>
 
@@ -222,7 +222,7 @@ Turhan (2022) dokumentiert eine Analyse zu skalierten agilen Frameworks kurz und
 
 ### Canvas für die Literatursuche
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg027_Canvas_F_R_Die_Literatursuche.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg027_Canvas_F_R_Die_Literatursuche.webp]]
 
 <p class="image-caption">Die Canvas für die Literatursuche nach Schoormann u. a. (2021).</p>
 
@@ -230,7 +230,7 @@ Schoormann u. a. (2021) strukturieren die Dokumentation als Canvas mit den Felde
 
 ### PRISMA
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg028_Prisma.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg028_Prisma.webp]]
 
 <p class="image-caption">Das PRISMA-Flussdiagramm.</p>
 
@@ -238,7 +238,7 @@ Schoormann u. a. (2021) strukturieren die Dokumentation als Canvas mit den Felde
 
 ## 7. Synthese
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg030_Synthese.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg030_Synthese.webp]]
 
 <p class="image-caption">W-Fragen für die Literatursynthese.</p>
 
@@ -246,7 +246,7 @@ Typische Fragen für die Synthese sind Was, Warum, Wann, Wie und Wer.
 
 ### Kodieren
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg031_Kodieren.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg031_Kodieren.webp]]
 
 <p class="image-caption">Kodieren relevanter Textstellen, hier zur Ecosystem Complexity.</p>
 
@@ -254,7 +254,7 @@ Kodieren heißt, die für die Aufgabe relevanten Textstellen zu verstehen und fa
 
 ### Konzeptmatrix
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg032_Konzeptmatrix.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg032_Konzeptmatrix.webp]]
 
 <p class="image-caption">Konzeptmatrix nach Webster und Watson (2002), auch mit Unteranalyseeinheiten.</p>
 
@@ -262,7 +262,7 @@ Eine Konzeptmatrix (Webster und Watson 2002) listet die Artikel als Zeilen und d
 
 ### Konzeptmatrix zum Nachweis von Forschungslücken
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg033_Konzeptmatrix_Zum_Nachweis_Von_Forschungsl_Cken.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg033_Konzeptmatrix_Zum_Nachweis_Von_Forschungsl_Cken.webp]]
 
 <p class="image-caption">Eine Konzeptmatrix zu Plattformstudien zeigt Forschungslücken (Schüler und Petrik 2021).</p>
 
@@ -270,7 +270,7 @@ Schüler und Petrik (2021) ordnen 33 Plattformstudien den Konzepten Plattformarc
 
 ### Konzeptionelle Modelle
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg034_Konzeptionelle_Modelle.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg034_Konzeptionelle_Modelle.webp]]
 
 <p class="image-caption">Ein konzeptionelles Modell mit Unterkonzepten und Autoren.</p>
 
@@ -278,7 +278,7 @@ Ein konzeptionelles Modell gliedert ein Konzept (etwa Herausforderungen) in Unte
 
 ### Deskriptive Synthesen
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg035_Deskriptive_Synthesen.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg035_Deskriptive_Synthesen.webp]]
 
 <p class="image-caption">Deskriptive Synthesen nach Autor, Papertyp, Forschungstyp, Methode und Beitrag.</p>
 
@@ -286,7 +286,7 @@ Literatur lässt sich zusätzlich deskriptiv auswerten, etwa nach Autorentyp (Fo
 
 ## 8. Schreibprozess
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg037_Schreibprozess.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg037_Schreibprozess.webp]]
 
 <p class="image-caption">Regeln für den Schreibprozess.</p>
 
@@ -299,7 +299,7 @@ Die Ergebnisse der Synthese werden dokumentiert:
 
 ### Tipps nach Fisch und Block (2018)
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg038_Tipps_Nach_Fisch_Und_Block_2018.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg038_Tipps_Nach_Fisch_Und_Block_2018.webp]]
 
 <p class="image-caption">Sechs Tipps für systematische Literaturanalysen (Fisch und Block 2018).</p>
 
@@ -312,11 +312,11 @@ Die Ergebnisse der Synthese werden dokumentiert:
 
 ## 9. Outlets der Wirtschaftsinformatik
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg040_Outlets_Der_Wirtschaftsinformatik.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg040_Outlets_Der_Wirtschaftsinformatik.webp]]
 
 <p class="image-caption">IS-Journals als Startpunkt.</p>
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg041_Outlets_Der_Wirtschaftsinformatik.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg041_Outlets_Der_Wirtschaftsinformatik.webp]]
 
 <p class="image-caption">Journals verwandter Gebiete, Praxisjournals und Konferenzen.</p>
 
@@ -329,7 +329,7 @@ Nach Webster und Watson (2002) ist eine journalbasierte Suche in anerkannten Out
 
 ## 10. Systematische Schneeballverfahren
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg044_Systematische_Schneeballverfahren.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg044_Systematische_Schneeballverfahren.webp]]
 
 <p class="image-caption">Snowballing nach Wohlin (2014).</p>
 
@@ -337,7 +337,7 @@ Snowballing ist ein kontinuierlicher, rekursiver Prozess des Sammelns, Suchens, 
 
 ### Ablauf nach Wohlin
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg045_Ablauf_Nach_Wohlin.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg045_Ablauf_Nach_Wohlin.webp]]
 
 <p class="image-caption">Der Ablauf eines Schneeballverfahrens mit Rückwärts- und Vorwärtssuche.</p>
 
@@ -350,7 +350,7 @@ In jedem Schritt kann ein Paper ausgeschlossen oder vorläufig aufgenommen werde
 
 ## 11. Analyse grauer Literatur
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg048_Analyse_Grauer_Literatur.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg048_Analyse_Grauer_Literatur.webp]]
 
 <p class="image-caption">Vorgehen bei der Dokumentenanalyse nach Bowen (2009).</p>
 
@@ -365,7 +365,7 @@ Das Vorgehen:
 
 ### Vorteile und Grenzen
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg049_Vorteile_Und_Grenzen.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg049_Vorteile_Und_Grenzen.webp]]
 
 <p class="image-caption">Vorteile und Limitationen der Dokumentenanalyse.</p>
 
@@ -373,7 +373,7 @@ Vorteile nach Bowen (2009): effizient, weil weniger zeitaufwendig; gut verfügba
 
 ### Beispiel
 
-![[pictures/forschungsmethoden/02/Lecture02_Pg050_Beispiel.png]]
+![[pictures/forschungsmethoden/02/Lecture02_Pg050_Beispiel.webp]]
 
 <p class="image-caption">Graue Literatur zu Siemens MindSphere (Petrik und Herzwurm 2019).</p>
 

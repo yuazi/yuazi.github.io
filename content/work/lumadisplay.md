@@ -10,7 +10,7 @@ date: 2026-10-21
 github: https://github.com/yuazi/LumaDisplay
 ---
 
-![[pictures/work/lumadisplay/lumadisplay-icon.png|112]]
+![[pictures/work/lumadisplay/lumadisplay-icon.webp|112]]
 
 [View on GitHub](https://github.com/yuazi/LumaDisplay) · [Download the v1.1.1 preview](https://github.com/yuazi/LumaDisplay/releases/tag/v1.1.1)
 

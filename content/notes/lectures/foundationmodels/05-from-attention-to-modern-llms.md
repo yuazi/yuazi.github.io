@@ -44,7 +44,7 @@ The uploaded deck ends after Unit 5. Unit 6 (state-space models, hybrids, diffus
 
 ### Kernel Regression
 
-![[pictures/foundationmodels/05/Lecture05_Pg005_Kernel_Regression.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg005_Kernel_Regression.webp]]
 
 <p class="image-caption">Kernel regression predicts with a similarity-weighted average of the training outcomes.</p>
 
@@ -58,7 +58,7 @@ The weights $w_i(x)$ come from how similar $x$ is to each training input $x_i$, 
 
 ### A Soft Dictionary Lookup
 
-![[pictures/foundationmodels/05/Lecture05_Pg006_A_Soft_Dictionary_Lookup.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg006_A_Soft_Dictionary_Lookup.webp]]
 
 <p class="image-caption">A Python dict returns exactly one value. Attention gives every key a weight and returns a mix of values.</p>
 
@@ -74,7 +74,7 @@ The worked example keeps it simple and sets all $W$ to the identity, so $q = k =
 
 ### Attention by Hand
 
-![[pictures/foundationmodels/05/Lecture05_Pg007_Step_1_Scores.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg007_Step_1_Scores.webp]]
 
 <p class="image-caption">Step 1: scaled dot products between every query and every key, with the 2-dimensional toy vectors from Lecture 1.</p>
 
@@ -89,7 +89,7 @@ The toy vectors from Lecture 1 have $d = 2$: Das $(2.0, 0.4)$, Haus $(0.4, 3.0)$
 
 For example, klein · Haus $= 0.8 \cdot 0.4 + 2.4 \cdot 3.0 = 7.52$, and $7.52 / \sqrt{2} = 5.32$. In the "klein" row the largest score is with "Haus" (5.32), then with itself (4.53).
 
-![[pictures/foundationmodels/05/Lecture05_Pg008_Step_2_Softmax.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg008_Step_2_Softmax.webp]]
 
 <p class="image-caption">Step 2: a row-wise softmax turns scores into weights. Without the √d the weights collapse onto one key as d grows.</p>
 
@@ -108,7 +108,7 @@ $$
 
 The division by $\sqrt{d}$ matters for large $d$. The standard deviation of $q \cdot k$ grows like $\sqrt{d}$: 2.8 for $d = 8$, 32 for $d = 1024$. The plot uses 32 random keys and tracks the mean largest weight. Without scaling it climbs towards 1 as $d$ grows, so softmax becomes nearly one-hot. With scaling it stays near the uniform value $1/32$.
 
-![[pictures/foundationmodels/05/Lecture05_Pg009_Step_3_Weighted_Sum_Of_Values.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg009_Step_3_Weighted_Sum_Of_Values.webp]]
 
 <p class="image-caption">Step 3: the output for "klein" is a weighted sum of the value vectors. Line width shows each weight.</p>
 
@@ -128,7 +128,7 @@ The cost grows with $n^2 \cdot d$, because every token is compared with every ot
 
 ### Least Squares Is Attention, Too
 
-![[pictures/foundationmodels/05/Lecture05_Pg010_Least_Squares_Is_Attention_Too.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg010_Least_Squares_Is_Attention_Too.webp]]
 
 <p class="image-caption">Paper spotlight (Goulet Coulombe, NeurIPS 2026): an OLS prediction has the query-key-value shape of attention.</p>
 
@@ -140,7 +140,7 @@ $$
 
 Read it as attention. The query is the test input, the keys are the training inputs $X$, the values are the training outcomes $y$, the similarity metric is $(X^\top X)^{-1}$, and the softmax becomes the identity. Each prediction is a similarity-weighted sum of training outcomes, so attention can be read as a modified regression computed on the fly.
 
-![[pictures/foundationmodels/05/Lecture05_Pg011_What_Attention_Adds_To_Least_Squares.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg011_What_Attention_Adds_To_Least_Squares.webp]]
 
 <p class="image-caption">Same pattern, three changes from least squares to self-attention.</p>
 
@@ -155,7 +155,7 @@ The outlook: "regression on the context" is one way to look at in-context learni
 
 ### Multi-Head Attention
 
-![[pictures/foundationmodels/05/Lecture05_Pg012_Multi_Head_Attention.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg012_Multi_Head_Attention.webp]]
 
 <p class="image-caption">Several learned similarities run in parallel, each in a smaller space, and their outputs are concatenated.</p>
 
@@ -167,7 +167,7 @@ Unit 1 check: if all keys in a sequence are identical, every query gets the aver
 
 ### The Block
 
-![[pictures/foundationmodels/05/Lecture05_Pg016_The_Transformer_Block.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg016_The_Transformer_Block.webp]]
 
 <p class="image-caption">A decoder-only language model from bottom to top: embedding, L blocks of norm, attention, norm, MLP, then unembedding and softmax.</p>
 
@@ -180,7 +180,7 @@ Each sublayer is wrapped in a norm and a residual "+", which keeps deep stacks t
 
 ### The Residual Stream
 
-![[pictures/foundationmodels/05/Lecture05_Pg017_The_Residual_Stream.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg017_The_Residual_Stream.webp]]
 
 <p class="image-caption">Each sublayer reads from one running vector per token and adds its update back.</p>
 
@@ -192,7 +192,7 @@ Each sublayer writes a small update and nothing gets overwritten. Gradients flow
 
 ### Attention Mixes, the MLP Computes
 
-![[pictures/foundationmodels/05/Lecture05_Pg018_Attention_Mixes_The_MLP_Computes.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg018_Attention_Mixes_The_MLP_Computes.webp]]
 
 <p class="image-caption">Attention works across tokens and the MLP per token. Most block parameters sit in the MLP.</p>
 
@@ -206,7 +206,7 @@ The MLP holds 67% of the block parameters in GPT-2 small and in OLMo 2 7B, and 8
 
 ### Attention Ignores Word Order
 
-![[pictures/foundationmodels/05/Lecture05_Pg019_Attention_Ignores_Word_Order.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg019_Attention_Ignores_Word_Order.webp]]
 
 <p class="image-caption">Shuffle the input and the outputs shuffle the same way.</p>
 
@@ -214,7 +214,7 @@ Attention is a weighted sum over a set, so it has no idea of order. "dog bites m
 
 ### Masks: Who May Look at Whom
 
-![[pictures/foundationmodels/05/Lecture05_Pg020_Masks.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg020_Masks.webp]]
 
 <p class="image-caption">Rows are query positions, columns are key positions, blue is allowed. BERT sees everything, GPT only the past.</p>
 
@@ -222,7 +222,7 @@ The attention is the same in both models and the mask decides which keys a query
 
 ### BERT Versus GPT
 
-![[pictures/foundationmodels/05/Lecture05_Pg021_BERT_Vs_GPT.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg021_BERT_Vs_GPT.webp]]
 
 <p class="image-caption">Same block, different mask and objective.</p>
 
@@ -235,7 +235,7 @@ The attention is the same in both models and the mask decides which keys a query
 
 Decoder-only models won for three reasons given on the slide: one model both reads and writes, every token is a training signal, and generation is cheap with a KV cache (Unit 5). Encoder-decoder models such as T5 (2019) survive in translation and speech, and for applications that only need an embedding and no prediction. The objectives get more detail in Lecture 4 of the Text LM block.
 
-![[pictures/foundationmodels/05/Lecture05_Pg022_BERT_Cloze_Task.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg022_BERT_Cloze_Task.webp]]
 
 <p class="image-caption">BERT hides about 15% of the tokens and predicts them from both sides.</p>
 
@@ -247,7 +247,7 @@ $$
 
 where $\tilde{x}$ is the sentence with [MASK] tokens. A hidden position can look left and right. BERT had a second task, next sentence prediction.
 
-![[pictures/foundationmodels/05/Lecture05_Pg023_GPT_Next_Token.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg023_GPT_Next_Token.webp]]
 
 <p class="image-caption">GPT: every position sees only the past and predicts the next token.</p>
 
@@ -261,7 +261,7 @@ A sentence of $n$ tokens is $n$ exercises, all trained in parallel. "sat" can lo
 
 ### Counting Parameters
 
-![[pictures/foundationmodels/05/Lecture05_Pg024_Counting_Parameters.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg024_Counting_Parameters.webp]]
 
 <p class="image-caption">Rule of thumb: 12 L d² in the blocks, plus the embeddings, worked through for GPT-2 small.</p>
 
@@ -277,7 +277,7 @@ Here $d$ is the length of each token vector (not the context length), $L$ the nu
 
 The same rule works for Llama 3 8B ($d = 4{,}096$, $L = 32$, $V = 128{,}256$): the exact count is 8.03 B, of which 13% are embeddings.
 
-![[pictures/foundationmodels/05/Lecture05_Pg026_Parameters_Vs_Context.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg026_Parameters_Vs_Context.webp]]
 
 <p class="image-caption">Doubling the context adds 0.6% parameters to GPT-2 small and none to a RoPE model.</p>
 
@@ -295,7 +295,7 @@ $d$, $L$ and $V$ fix the parameters. A longer context costs compute and memory.
 
 ### 2017 to 2025 in One Table
 
-![[pictures/foundationmodels/05/Lecture05_Pg028_2017_To_2025_In_One_Table.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg028_2017_To_2025_In_One_Table.webp]]
 
 <p class="image-caption">The skeleton stayed, and almost every part was replaced between 2017 and 2024.</p>
 
@@ -311,7 +311,7 @@ Stability, memory and speed drove these changes.
 
 ### Pre-Norm and RMSNorm
 
-![[pictures/foundationmodels/05/Lecture05_Pg029_Pre_Norm_And_RMSNorm.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg029_Pre_Norm_And_RMSNorm.webp]]
 
 <p class="image-caption">Normalize before each sublayer, and drop the parts of LayerNorm that are not needed.</p>
 
@@ -323,7 +323,7 @@ RMSNorm only divides by the root mean square. After it, every component has a si
 
 ### GELU and SiLU
 
-![[pictures/foundationmodels/05/Lecture05_Pg030_GELU.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg030_GELU.webp]]
 
 <p class="image-caption">ReLU, GELU and SiLU all multiply the input by a gate between 0 and 1.</p>
 
@@ -337,7 +337,7 @@ $\Phi$ is the standard normal CDF, roughly $\sigma(1.7x)$. GELU is smooth with s
 
 ### SwiGLU: A Gated MLP
 
-![[pictures/foundationmodels/05/Lecture05_Pg031_SwiGLU.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg031_SwiGLU.webp]]
 
 <p class="image-caption">SwiGLU multiplies two projections of the input, one of them passed through SiLU.</p>
 
@@ -349,7 +349,7 @@ For positive inputs $\operatorname{MLP}(x) \approx W_2 (W_1 x \odot W_3 x)$: pro
 
 ### RoPE: Position as Rotation
 
-![[pictures/foundationmodels/05/Lecture05_Pg032_RoPE.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg032_RoPE.webp]]
 
 <p class="image-caption">RoPE rotates q and k by their positions, so the score only sees the distance between them.</p>
 
@@ -363,13 +363,13 @@ The score only depends on the offset $n - m$. In the example, positions (2, 1) a
 
 ### Grouped-Query Attention
 
-![[pictures/foundationmodels/05/Lecture05_Pg033_Grouped_Queries.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg033_Grouped_Queries.webp]]
 
 <p class="image-caption">Query heads either keep their own keys and values or share them in groups. Only key/value heads are cached.</p>
 
 During generation the keys and values of every past token are cached (Unit 5), and that cache grows with the number of key/value heads. Multi-query attention (Shazeer, 2019) lets all query heads share one K/V head. Grouped-query attention (Ainslie et al., 2023) sits in between: with 8 query heads and 2 K/V heads, each K/V head serves 4 query heads. GQA stays close to the quality of full multi-head attention.
 
-![[pictures/foundationmodels/05/Lecture05_Pg034_MHA_GQA_MQA_In_Formulas.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg034_MHA_GQA_MQA_In_Formulas.webp]]
 
 <p class="image-caption">MHA, GQA and MQA are the same attention with a different number g of key/value heads.</p>
 
@@ -395,7 +395,7 @@ Llama 3 8B has $h = 32$ and $g = 8$, so each K/V head serves 4 query heads and t
 
 ### Multi-Head Latent Attention
 
-![[pictures/foundationmodels/05/Lecture05_Pg035_Multi_Head_Latent_Attention.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg035_Multi_Head_Latent_Attention.webp]]
 
 <p class="image-caption">MLA caches one low-rank latent per token and rebuilds keys and values from it.</p>
 
@@ -410,13 +410,13 @@ DeepSeek's multi-head latent attention (MLA) keeps all heads and stores fewer by
 
 A 671 B model ends up with a smaller cache per token than an 8 B model.
 
-![[pictures/foundationmodels/05/Lecture05_Pg036_MLA_In_One_Picture.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg036_MLA_In_One_Picture.webp]]
 
 <p class="image-caption">Compress each token into a short latent, cache it with a small RoPE key, and rebuild full keys and values per head.</p>
 
 The picture has three steps. $W_D$ compresses each token $x_s$ into a short latent $c_s$ (512 numbers), and $W_R$ plus RoPE gives a small position key $k_s^R$ (64 numbers). Only these 576 numbers per token and layer are cached. When a head needs keys and values, $W_{UK}^i$ and $W_{UV}^i$ expand $c_s$ back into $k_s^i$ and $v_s^i$. Full MHA in DeepSeek-V3 would cache 40,960 numbers per token and layer.
 
-![[pictures/foundationmodels/05/Lecture05_Pg037_MLA_In_Formulas.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg037_MLA_In_Formulas.webp]]
 
 <p class="image-caption">MLA in formulas: compress, rebuild per head, attend as usual.</p>
 
@@ -439,7 +439,7 @@ Unit 3 check: Llama 3 8B has 32 query heads and 8 KV heads, so its KV cache is 4
 
 ### A Mixture-of-Experts Layer
 
-![[pictures/foundationmodels/05/Lecture05_Pg042_A_Mixture_Of_Experts_Layer.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg042_A_Mixture_Of_Experts_Layer.webp]]
 
 <p class="image-caption">The MLP becomes E experts, and a router sends each token to its top k.</p>
 
@@ -453,7 +453,7 @@ In the picture $E = 8$ and $k = 2$; the token goes to expert 2 with weight 0.62 
 
 ### Total Versus Active Parameters
 
-![[pictures/foundationmodels/05/Lecture05_Pg043_Total_Vs_Active_Parameters.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg043_Total_Vs_Active_Parameters.webp]]
 
 <p class="image-caption">Per token, an MoE model uses only a few percent of its weights (log scale).</p>
 
@@ -468,7 +468,7 @@ In the picture $E = 8$ and $k = 2$; the token goes to expert 2 with weight 0.62 
 
 ### Keeping All Experts Busy
 
-![[pictures/foundationmodels/05/Lecture05_Pg044_Keeping_All_Experts_Busy.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg044_Keeping_All_Experts_Busy.webp]]
 
 <p class="image-caption">Left alone, the router sends almost everything to a few favourites.</p>
 
@@ -476,7 +476,7 @@ Routing can collapse: popular experts get more training, which makes them more p
 
 ### Do Experts Become Topic Specialists?
 
-![[pictures/foundationmodels/05/Lecture05_Pg045_Do_Experts_Specialise.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg045_Do_Experts_Specialise.webp]]
 
 <p class="image-caption">Paper spotlight: Mixtral and OLMoE give two different answers.</p>
 
@@ -484,7 +484,7 @@ Mixtral 8×7B (Jiang et al., 2024, §5): "Surprisingly, we do not observe obviou
 
 ### The Trade-Off
 
-![[pictures/foundationmodels/05/Lecture05_Pg046_The_Trade_Off.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg046_The_Trade_Off.webp]]
 
 <p class="image-caption">Compute per token goes down; memory and plumbing go up.</p>
 
@@ -502,7 +502,7 @@ Unit 4 check: Mixtral "8×7B" has 47 B parameters in total, not $8 \times 7 = 56
 
 ### Attention Cost Grows With Context
 
-![[pictures/foundationmodels/05/Lecture05_Pg050_Attention_Cost_Grows_With_Context.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg050_Attention_Cost_Grows_With_Context.webp]]
 
 <p class="image-caption">Llama 3 8B: KV-cache memory (left, log scale) and the share of compute spent in attention (right).</p>
 
@@ -510,7 +510,7 @@ What does it cost to read a whole book? For Llama 3 8B in bf16, the KV cache gro
 
 ### Lost in the Middle
 
-![[pictures/foundationmodels/05/Lecture05_Pg051_Lost_In_The_Middle.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg051_Lost_In_The_Middle.webp]]
 
 <p class="image-caption">A toy computation with 8 layers: the start and the end of the context get the most weight, the middle the least.</p>
 
@@ -522,7 +522,7 @@ Models use information at the beginning and the end of the context best (Liu et 
 
 ### GPU Memory: SRAM and HBM
 
-![[pictures/foundationmodels/05/Lecture05_Pg052_GPU_Memory_SRAM_And_HBM.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg052_GPU_Memory_SRAM_And_HBM.webp]]
 
 <p class="image-caption">NVIDIA A100: arithmetic happens on the die, the data lives in HBM stacks beside it.</p>
 
@@ -530,7 +530,7 @@ On an NVIDIA A100 the arithmetic happens on the die, which has 108 compute units
 
 ### Why Keys and Values Can Be Cached
 
-![[pictures/foundationmodels/05/Lecture05_Pg053_Why_Keys_And_Values_Can_Be_Cached.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg053_Why_Keys_And_Values_Can_Be_Cached.webp]]
 
 <p class="image-caption">One attention head: keys and values of earlier tokens never change, so they are computed once.</p>
 
@@ -545,7 +545,7 @@ When token $t + 1$ arrives, $k_s$ and $v_s$ for all $s \leq t$ are reused, and o
 
 ### KV-Cache Arithmetic
 
-![[pictures/foundationmodels/05/Lecture05_Pg054_KV_Cache_Arithmetic.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg054_KV_Cache_Arithmetic.webp]]
 
 <p class="image-caption">Every generated token re-reads the keys and values of all previous tokens.</p>
 
@@ -565,13 +565,13 @@ One long conversation can need as much memory as the model, and that is per user
 
 ### FlashAttention
 
-![[pictures/foundationmodels/05/Lecture05_Pg055_FlashAttention.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg055_FlashAttention.webp]]
 
 <p class="image-caption">FlashAttention computes attention tile by tile in fast on-chip memory.</p>
 
 FlashAttention (Dao et al., 2022) does the same math with less memory traffic. It loads tiles of $Q$, $K$ and $V$ into SRAM, computes a partial softmax and output for each tile, and never writes an $n \times n$ matrix to HBM. An online softmax rescales the running sums from tile to tile. The result is exact attention with memory linear in $n$, several times faster. The quadratic FLOPs remain.
 
-![[pictures/foundationmodels/05/Lecture05_Pg056_FlashAttention_Memory_Bottleneck.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg056_FlashAttention_Memory_Bottleneck.webp]]
 
 <p class="image-caption">Standard attention moves two n × n matrices through slow GPU memory.</p>
 
@@ -585,7 +585,7 @@ Standard attention takes three trips through HBM:
 
 At $n = 8{,}192$, $S$ has 67 M entries, 128 MiB per head and layer, far more than the 20 MB of SRAM. The idea of FlashAttention is to never write $S$ or $P$ to HBM and compute attention block by block in SRAM instead.
 
-![[pictures/foundationmodels/05/Lecture05_Pg057_FlashAttention_Tiles.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg057_FlashAttention_Tiles.webp]]
 
 <p class="image-caption">Blocks of K and V pass through SRAM while each output row is updated on the fly.</p>
 
@@ -601,7 +601,7 @@ $$
 
 At the end, $O_i \leftarrow O_i / \ell$ is written to HBM. The rescaling is needed because a larger score in a later block changes the maximum, and the factor $e^{m - m'}$ corrects everything summed so far. The extra memory is two numbers per row, which is linear in $n$ (Dao et al., 2022, Alg. 1; online softmax from Milakov and Gimelshein, 2018).
 
-![[pictures/foundationmodels/05/Lecture05_Pg058_FlashAttention_Exact.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg058_FlashAttention_Exact.webp]]
 
 <p class="image-caption">A worked example: two key blocks give exactly the weights of a single softmax.</p>
 
@@ -621,7 +621,7 @@ These weights are exactly $\operatorname{softmax}(1, 2, 3, 0)$, the result of st
 
 ### Local and Global Attention
 
-![[pictures/foundationmodels/05/Lecture05_Pg059_Local_And_Global_Attention.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg059_Local_And_Global_Attention.webp]]
 
 <p class="image-caption">Most layers look at a window, a few layers look at everything.</p>
 
@@ -629,7 +629,7 @@ With a sliding window, each token only sees the last $w$ tokens; Mistral 7B uses
 
 ### Long Context Is Not Used Context
 
-![[pictures/foundationmodels/05/Lecture05_Pg061_Long_Context_Is_Not_Used_Context.png]]
+![[pictures/foundationmodels/05/Lecture05_Pg061_Long_Context_Is_Not_Used_Context.webp]]
 
 <p class="image-caption">The nominal window says how much fits. How much the model uses has to be measured.</p>
 

@@ -21,7 +21,7 @@ date: 2026-10-27
 
 ## 1. How Many Companies Use AI
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg003_How_Many_Companies_Use_Ai.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg003_How_Many_Companies_Use_Ai.webp]]
 
 <p class="image-caption">26% of German enterprises used AI in 2025, from 23% of small to 57% of large firms (Destatis).</p>
 
@@ -29,7 +29,7 @@ Destatis reports that 26% of German enterprises used AI technologies in referenc
 
 ### Machine Learning in Particular
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg004_Machine_Learning_In_Particular.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg004_Machine_Learning_In_Particular.webp]]
 
 <p class="image-caption">AI technologies by type: machine learning reaches 23% of AI-using enterprises.</p>
 
@@ -37,7 +37,7 @@ Among AI-using enterprises, the most common technologies are text mining (52%), 
 
 ## 2. AI and Innovation
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg005_Ai_And_Innovation.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg005_Ai_And_Innovation.webp]]
 
 <p class="image-caption">The contribution of AI to product and process innovations of AI-using companies, reference year 2018 (BMWi 2020).</p>
 
@@ -45,7 +45,7 @@ Numbers from before LLMs already show the relevance of data science and ML. A BM
 
 ### What ML Is Used For
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg006_What_Ml_Is_Used_For.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg006_What_Ml_Is_Used_For.webp]]
 
 <p class="image-caption">Where companies use AI, Germany against the global sample: IT first, then production, product development and cybersecurity (Deloitte 2020).</p>
 
@@ -53,7 +53,7 @@ Deloitte (2020) found that 79% of companies already consider AI very important o
 
 ## 3. Barriers to AI Adoption
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg007_Barriers_To_Ai_Adoption.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg007_Barriers_To_Ai_Adoption.webp]]
 
 <p class="image-caption">Barriers to AI adoption: lack of expertise, legal uncertainty and data protection lead (Destatis).</p>
 
@@ -70,7 +70,7 @@ So data science needs business, data and information systems expertise in additi
 
 ## 4. Use Cases in Industry Publications
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg008_Use_Cases_In_Industry_Publications.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg008_Use_Cases_In_Industry_Publications.webp]]
 
 <p class="image-caption">AI use case lists from marketing-driven industry publications.</p>
 
@@ -78,7 +78,7 @@ Marketing-driven industry publications (Simplilearn, AIMultiple) list AI applica
 
 ## 5. The Method Zoo
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg010_The_Method_Zoo.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg010_The_Method_Zoo.webp]]
 
 <p class="image-caption">The method zoo: five families of discriminative methods and the questions they raise about the analyst's skills.</p>
 
@@ -101,7 +101,7 @@ The field changes continuously, with a steady stream of new methods and variants
 
 ## 6. Dynamic Development
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg011_Dynamic_Development.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg011_Dynamic_Development.webp]]
 
 <p class="image-caption">34,887 ML papers and 62,249 AI and ML papers on arXiv in a year.</p>
 
@@ -111,7 +111,7 @@ The speed of innovation is high, especially for images, video and audio. On arXi
 
 ### Forecasting Warranty and Goodwill Costs
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg012_Forecasting_Warranty_And_Goodwill_Costs.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg012_Forecasting_Warranty_And_Goodwill_Costs.webp]]
 
 <p class="image-caption">A forecasting tool for warranty and goodwill costs with model quality, influencing factors and forecast against actuals.</p>
 
@@ -119,7 +119,7 @@ A forecasting tool predicts warranty and goodwill costs. The screenshot shows th
 
 ### Analysis of Customer Data
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg013_Analysis_Of_Customer_Data.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg013_Analysis_Of_Customer_Data.webp]]
 
 <p class="image-caption">Forbes on how Amazon created a generation of customer-data-obsessed companies.</p>
 
@@ -127,7 +127,7 @@ Forbes (2018) describes how Amazon set a standard for customer-data-driven compa
 
 ### Analytics-Based Business Model for Ride-Sharing
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg014_Analytics_Based_Business_Model_For_Ride.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg014_Analytics_Based_Business_Model_For_Ride.webp]]
 
 <p class="image-caption">How Uber uses data to match riders and drivers, predict demand and set prices.</p>
 
@@ -135,7 +135,7 @@ Uber's business model rests on analytics (Kissmetrics 2018). It uses data on dri
 
 ### Predictive Maintenance for Railroad Freight Cars
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg015_Predictive_Maintenance_For_Railroad_Freight_Cars.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg015_Predictive_Maintenance_For_Railroad_Freight_Cars.webp]]
 
 <p class="image-caption">Predictive maintenance for Europe's largest private lessor of railroad freight cars.</p>
 
@@ -143,7 +143,7 @@ Together with Europe's largest private lessor of railroad freight cars, a servic
 
 ### Analytics for a Home and Garden Supplier
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg016_Analytics_For_A_Home_And_Garden.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg016_Analytics_For_A_Home_And_Garden.webp]]
 
 <p class="image-caption">A NoCode ML and AutoML tool for sales forecasting and e-mail routing (Kömpf 2022).</p>
 
@@ -151,7 +151,7 @@ Kömpf (2022) used a NoCode ML/AutoML tool at a home and garden supplier for sal
 
 ### Discussion Questions
 
-![[pictures/datasciencebusinessdata/02/Lecture02_Pg017_Discussion_Questions.png]]
+![[pictures/datasciencebusinessdata/02/Lecture02_Pg017_Discussion_Questions.webp]]
 
 <p class="image-caption">Questions for judging a use case: analysis type, sophistication, benefit, pitfalls and organization.</p>
 

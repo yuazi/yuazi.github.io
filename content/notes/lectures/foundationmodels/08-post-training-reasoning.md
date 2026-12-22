@@ -44,7 +44,7 @@ After the lecture you should be able to explain why writing out steps helps a tr
 
 ### Answer Directly or Think First
 
-![[pictures/foundationmodels/08/Lecture08_Pg005_Direct_Vs_Chain_Of_Thought.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg005_Direct_Vs_Chain_Of_Thought.webp]]
 
 <p class="image-caption">Same model, same question: one answer in one step, or the steps written out first.</p>
 
@@ -52,7 +52,7 @@ After the lecture you should be able to explain why writing out steps helps a tr
 
 ### Why Thinking Tokens Help
 
-![[pictures/foundationmodels/08/Lecture08_Pg006_Why_Thinking_Tokens_Help.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg006_Why_Thinking_Tokens_Help.webp]]
 
 <p class="image-caption">Each new token passes through L layers; whatever it writes becomes input for the next token.</p>
 
@@ -60,7 +60,7 @@ A transformer does a fixed amount of computation per token. One token gets at mo
 
 ### Zero-Shot Chain of Thought
 
-![[pictures/foundationmodels/08/Lecture08_Pg007_Zero_Shot_Cot.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg007_Zero_Shot_Cot.webp]]
 
 <p class="image-caption">One added sentence, "Let's think step by step", changes the accuracy (Kojima et al. 2022).</p>
 
@@ -73,7 +73,7 @@ Kojima et al. (2022) only changed how the answer starts. Instead of "A: The answ
 
 ### Self-Consistency: Many Paths, One Vote
 
-![[pictures/foundationmodels/08/Lecture08_Pg008_Self_Consistency.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg008_Self_Consistency.webp]]
 
 <p class="image-caption">Accuracy of the majority vote against the number of sampled answers, for different per-sample accuracies (own simulation of the lecturer).</p>
 
@@ -87,7 +87,7 @@ Why can a transformer not do 20 reasoning steps "in its head" for one output tok
 
 ### Reinforcement Learning With Verifiable Rewards
 
-![[pictures/foundationmodels/08/Lecture08_Pg012_Rlvr.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg012_Rlvr.webp]]
 
 <p class="image-caption">Lecture 7 needed a learned judge; some tasks come with a checker.</p>
 
@@ -104,7 +104,7 @@ The term RLVR comes from Tülu 3 (Lambert et al. 2024): reinforcement learning w
 
 ### What a Verifier Looks Like
 
-![[pictures/foundationmodels/08/Lecture08_Pg013_What_A_Verifier_Looks_Like.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg013_What_A_Verifier_Looks_Like.webp]]
 
 <p class="image-caption">Four kinds of automatic checks, each returning 1 or 0.</p>
 
@@ -119,7 +119,7 @@ DeepSeek-R1-Zero used an accuracy reward plus a reward for putting the reasoning
 
 ### 2026: Proofs Checked by Lean
 
-![[pictures/foundationmodels/08/Lecture08_Pg014_Ai_Proves_Math_2026.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg014_Ai_Proves_Math_2026.webp]]
 
 <p class="image-caption">Results announced between September and December 2026, as listed on the slide.</p>
 
@@ -142,13 +142,13 @@ Two caveats come with the table. Lean checks the formal statement, not that it m
 
 ### Lean: A Language That Checks Proofs
 
-![[pictures/foundationmodels/08/Lecture08_Pg015_Lean.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg015_Lean.webp]]
 
 <p class="image-caption">A proof is a program; if it compiles, the proof is correct (de Moura and Ullrich 2021).</p>
 
 In Lean a theorem is written as a type and its proof as a program. A small kernel checks every single step. Tactics such as `omega` or `simp` search for steps automatically, and Mathlib is a large shared library of formalised mathematics. As an RL reward, Lean gives 1 if the file compiles with no errors and no placeholder (`sorry`), otherwise 0. There is no partial credit and no judge. What Lean cannot check is whether the statement means the intended claim; people still have to do that.
 
-![[pictures/foundationmodels/08/Lecture08_Pg016_Lean_Small_Proof.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg016_Lean_Small_Proof.webp]]
 
 <p class="image-caption">"The sum of two even numbers is even" in Lean 4. Marked "no exam material".</p>
 
@@ -165,7 +165,7 @@ The translation into Lean is itself a choice. "Even" became `a % 2 = 0`; Mathlib
 
 ### Policy Gradient in One Slide
 
-![[pictures/foundationmodels/08/Lecture08_Pg018_Policy_Gradient.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg018_Policy_Gradient.webp]]
 
 <p class="image-caption">Sample an answer, check it, make rewarded answers more likely (REINFORCE, Williams 1992).</p>
 
@@ -175,7 +175,7 @@ $\nabla_\theta \log \pi_\theta(y \mid x)$ is the SFT gradient for the model's ow
 
 ### The Model Learns What You Check
 
-![[pictures/foundationmodels/08/Lecture08_Pg019_Check_Vs_Intent.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg019_Check_Vs_Intent.webp]]
 
 <p class="image-caption">Four gaps between the check and the intent.</p>
 
@@ -196,7 +196,7 @@ For which task is there no cheap verifier: a maths problem with an integer answe
 
 ### The DeepSeek Moment
 
-![[pictures/foundationmodels/08/Lecture08_Pg023_Deepseek_Moment.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg023_Deepseek_Moment.webp]]
 
 <p class="image-caption">December 2024 to February 2025: a reasoning model makes the headlines.</p>
 
@@ -204,7 +204,7 @@ The slide asks whether this was a "Sputnik moment", after the 1957 satellite tha
 
 ### Progress by Subtraction
 
-![[pictures/foundationmodels/08/Lecture08_Pg024_Progress_By_Subtraction.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg024_Progress_By_Subtraction.webp]]
 
 <p class="image-caption">Three landmark papers removed a part that everyone thought was necessary.</p>
 
@@ -218,7 +218,7 @@ The research question the slide leaves you with: for every method you meet, whic
 
 ### R1-Zero: A Template and Two Rules
 
-![[pictures/foundationmodels/08/Lecture08_Pg025_R1_Zero_Template.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg025_R1_Zero_Template.webp]]
 
 <p class="image-caption">The prompt template of R1-Zero and its two rule-based rewards (Guo et al. 2025, Table 1).</p>
 
@@ -234,7 +234,7 @@ Two rules give the reward: accuracy (final answer correct; boxed for maths, test
 
 ### What Emerged
 
-![[pictures/foundationmodels/08/Lecture08_Pg026_R1_Zero_What_Emerged.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg026_R1_Zero_What_Emerged.webp]]
 
 <p class="image-caption">AIME 2024: 15.6 % pass@1 before RL, 71.0 % after RL, 86.7 % with a vote over 64 samples.</p>
 
@@ -242,7 +242,7 @@ During RL the model learned to think longer on harder problems, checked itself (
 
 ### Who Is Who
 
-![[pictures/foundationmodels/08/Lecture08_Pg027_Who_Is_Who.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg027_Who_Is_Who.webp]]
 
 <p class="image-caption">One pretrained network, three names, plus smaller student models.</p>
 
@@ -258,31 +258,31 @@ Product names follow the students: "R1-Distill-Qwen-32B" is the Qwen-32B student
 
 ### The R1 Pipeline in Four Stages
 
-![[pictures/foundationmodels/08/Lecture08_Pg028_R1_Pipeline.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg028_R1_Pipeline.webp]]
 
 <p class="image-caption">Supervised stages make the model readable; RL stages make it capable (Guo et al. 2025, §2.3).</p>
 
 All four stages start from DeepSeek-V3-Base. Stages 1 and 3 are SFT, stages 2 and 4 are RL, and stage 4 adds reward models as in lecture 7.
 
-![[pictures/foundationmodels/08/Lecture08_Pg029_Stage1_Cold_Start.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg029_Stage1_Cold_Start.webp]]
 
 <p class="image-caption">Stage 1 teaches the format before RL with a few thousand readable long chains of thought.</p>
 
 Stage 1, cold start. RL from the raw base model starts unstable and produces unreadable traces. So DeepSeek first runs plain SFT on a few thousand long chains of thought: R1-Zero answers made readable, few-shot long examples, answers to prompts that ask for self-checks, and human post-editing. Each example ends the thinking with a summary and the answer.
 
-![[pictures/foundationmodels/08/Lecture08_Pg030_Stage2_Reasoning_Rl.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg030_Stage2_Reasoning_Rl.webp]]
 
 <p class="image-caption">Stage 2 repeats the R1-Zero recipe and adds a reward for staying in one language.</p>
 
 Stage 2, reasoning RL. GRPO on maths and code prompts. The reward is the sum of accuracy (1 or 0) and language consistency, the share of target-language words in the thinking; the slide's illustrative example gives 1 + 0.9 = 1.9. The language reward costs a little accuracy but makes the thinking readable. RL runs until reasoning scores stop improving.
 
-![[pictures/foundationmodels/08/Lecture08_Pg031_Stage3_Rejection_Sampling.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg031_Stage3_Rejection_Sampling.webp]]
 
 <p class="image-caption">Stage 3 uses the RL model as a data generator and keeps only good answers.</p>
 
 Stage 3, rejection sampling and SFT. The stage-2 model answers many prompts. Rules (maths, code) and DeepSeek-V3 as a judge reject wrong answers and answers with mixed languages; the paper does not give all details. About 600 k correct and readable reasoning samples remain, plus about 200 k other samples (writing, factual QA, translation). Then DeepSeek-V3-Base, not the stage-2 model, is fine-tuned on these 800 k samples for 2 epochs.
 
-![[pictures/foundationmodels/08/Lecture08_Pg032_Stage4_Rl_All_Scenarios.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg032_Stage4_Rl_All_Scenarios.webp]]
 
 <p class="image-caption">Stage 4: rule checks for reasoning, reward models for everything else.</p>
 
@@ -298,7 +298,7 @@ The reward models are trained on human preference pairs, as in RLHF. Stages 1 an
 
 ### Students: Imitate R1 or Run RL Yourself?
 
-![[pictures/foundationmodels/08/Lecture08_Pg033_Students_Distillation.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg033_Students_Distillation.webp]]
 
 <p class="image-caption">Distilling R1 into a 32 B model beats RL on the same model (Guo et al. 2025, Tables 5 and 6).</p>
 
@@ -321,7 +321,7 @@ Which training signal did DeepSeek-R1-Zero get for its reasoning steps? Only "fi
 
 ### The Group Is the Baseline
 
-![[pictures/foundationmodels/08/Lecture08_Pg039_Grpo_Group_Baseline.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg039_Grpo_Group_Baseline.webp]]
 
 <p class="image-caption">Group relative policy optimisation: several answers to the same question, normalised within the group (Shao et al. 2024).</p>
 
@@ -333,7 +333,7 @@ An answer is good if it beats the other answers to the same question.
 
 ### GRPO by Hand
 
-![[pictures/foundationmodels/08/Lecture08_Pg040_Grpo_By_Hand.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg040_Grpo_By_Hand.webp]]
 
 <p class="image-caption">One question, G = 8 sampled answers, two of them correct.</p>
 
@@ -346,7 +346,7 @@ Mean $= 2/8 = 0.25$, std $= \sqrt{0.25 \cdot 0.75} \approx 0.433$. A correct ans
 
 ### The GRPO Objective
 
-![[pictures/foundationmodels/08/Lecture08_Pg041_Grpo_Objective.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg041_Grpo_Objective.webp]]
 
 <p class="image-caption">PPO's clipping, the group advantage, and a leash to the reference model (Shao et al. 2024, Eq. 3).</p>
 
@@ -356,7 +356,7 @@ $\rho_{i,t}$ is the probability ratio of token $t$ in answer $i$ between the new
 
 ### Demo: GRPO on a Toy Problem
 
-![[pictures/foundationmodels/08/Lecture08_Pg042_Grpo_Toy_Demo.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg042_Grpo_Toy_Demo.webp]]
 
 <p class="image-caption">200 questions with 20 possible answers each, a verifier, and no neural network (`L06_demo.ipynb`, section 2).</p>
 
@@ -364,7 +364,7 @@ Accuracy rises from 5 % to 99 %, and larger groups learn faster. Late in trainin
 
 ### What Goes Wrong at Scale
 
-![[pictures/foundationmodels/08/Lecture08_Pg043_What_Goes_Wrong_At_Scale.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg043_What_Goes_Wrong_At_Scale.webp]]
 
 <p class="image-caption">Four problems of plain GRPO and their 2025 fixes.</p>
 
@@ -377,7 +377,7 @@ Accuracy rises from 5 % to 99 %, and larger groups learn faster. Late in trainin
 
 DAPO also filters truncated answers or punishes them mildly. All fixes keep the idea of a group baseline and a verifier reward. The slide marks the table as volatile: it will look different next year.
 
-![[pictures/foundationmodels/08/Lecture08_Pg044_Dapo_Measured.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg044_Dapo_Measured.webp]]
 
 <p class="image-caption">AIME 2024 with Qwen2.5-32B; each bar adds one technique (Yu et al. 2025, Table 1, avg@32).</p>
 
@@ -394,7 +394,7 @@ DeepSeek-R1-Zero-Qwen-32B reaches 47 on the same benchmark. Same model, same dat
 
 ### When the Group Gives No Signal
 
-![[pictures/foundationmodels/08/Lecture08_Pg045_No_Signal_Groups.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg045_No_Signal_Groups.webp]]
 
 <p class="image-caption">The chance that a group mixes right and wrong answers.</p>
 
@@ -412,7 +412,7 @@ Training needs questions at the edge of the model's ability, a curriculum. DAPO'
 
 ### Dr. GRPO: The Length Bias
 
-![[pictures/foundationmodels/08/Lecture08_Pg046_Dr_Grpo.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg046_Dr_Grpo.webp]]
 
 <p class="image-caption">The factor 1/|o_i| makes long wrong answers cheap (Liu et al. 2025).</p>
 
@@ -420,7 +420,7 @@ GRPO divides each answer's loss by its length. A long wrong answer spreads its p
 
 ### GSPO: One Ratio per Answer
 
-![[pictures/foundationmodels/08/Lecture08_Pg047_Gspo.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg047_Gspo.webp]]
 
 <p class="image-caption">Group sequence policy optimisation clips whole answers, not single tokens (Zheng et al. 2025).</p>
 
@@ -436,7 +436,7 @@ A group of four answers gets the rewards 1, 1, 1, 1. What does GRPO learn from t
 
 ### Two Ways to Spend Compute at Test Time
 
-![[pictures/foundationmodels/08/Lecture08_Pg051_Two_Ways_Test_Time_Compute.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg051_Two_Ways_Test_Time_Compute.webp]]
 
 <p class="image-caption">Think longer, or try more often (Snell et al. 2024; Wang et al. 2023).</p>
 
@@ -451,7 +451,7 @@ Training compute is paid once; test-time compute is paid for every question. Tha
 
 ### Our Work: Thinking and Long Tasks
 
-![[pictures/foundationmodels/08/Lecture08_Pg052_Illusion_Of_Diminishing_Returns.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg052_Illusion_Of_Diminishing_Returns.webp]]
 
 <p class="image-caption">Paper spotlight: Sinha, Arun, Goel, Staab and Geiping, "The illusion of diminishing returns", ICLR 2026.</p>
 
@@ -459,7 +459,7 @@ The paper already came up in [[/notes/lectures/foundationmodels/06-pretraining-a
 
 ### The Cost of Thinking
 
-![[pictures/foundationmodels/08/Lecture08_Pg053_Cost_Of_Thinking.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg053_Cost_Of_Thinking.webp]]
 
 <p class="image-caption">Thinking tokens are output tokens: slow and expensive. Token count and speed are illustrative assumptions.</p>
 
@@ -473,7 +473,7 @@ Thinking also fills the context window and the KV cache ([[/notes/lectures/found
 
 ### Limits of Thinking
 
-![[pictures/foundationmodels/08/Lecture08_Pg054_Limits_Of_Thinking.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg054_Limits_Of_Thinking.webp]]
 
 <p class="image-caption">What reasoning training does not solve.</p>
 
@@ -492,7 +492,7 @@ Which of these is parallel test-time compute: a larger thinking-token budget, a 
 
 ### pass@k
 
-![[pictures/foundationmodels/08/Lecture08_Pg058_Pass_At_K.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg058_Pass_At_K.webp]]
 
 <p class="image-caption">At least one of k sampled solutions passes the tests (Chen et al. 2021, Codex / HumanEval).</p>
 
@@ -500,7 +500,7 @@ $$\text{pass@}k = \mathbb{E}_{\text{problems}}\left[1 - \binom{n-c}{k} \Big/ \bi
 
 Sample $n$ solutions per problem, of which $c$ pass. The fraction is the chance that $k$ random picks all fail. For $n = 10$, $c = 3$: pass@1 $= 1 - 7/10 = 0.30$, pass@5 $= 1 - 21/252 \approx 0.92$. pass@k assumes a checker picks the right sample; a user gets one answer.
 
-![[pictures/foundationmodels/08/Lecture08_Pg059_Pass1_Cons_Pass.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg059_Pass1_Cons_Pass.webp]]
 
 <p class="image-caption">Three numbers for the same model (simulation with per-sample accuracy 0.3).</p>
 
@@ -514,7 +514,7 @@ Know which one a paper reports. For R1-Zero on AIME 2024, pass@1 is 71.0 % and c
 
 ### Small Benchmarks, Noisy Numbers
 
-![[pictures/foundationmodels/08/Lecture08_Pg060_Small_Benchmarks.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg060_Small_Benchmarks.webp]]
 
 <p class="image-caption">AIME 2024 has 30 problems.</p>
 
@@ -522,7 +522,7 @@ One problem more or less is $100/30 \approx 3.3$ points. At 50 % accuracy the st
 
 ### Contamination: Reasoned or Remembered?
 
-![[pictures/foundationmodels/08/Lecture08_Pg061_Contamination.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg061_Contamination.webp]]
 
 <p class="image-caption">Three tests of whether a benchmark score generalises.</p>
 
@@ -536,7 +536,7 @@ Published benchmarks leak into training data ([[/notes/lectures/foundationmodels
 
 ### Faithfulness: Are the Thoughts the Reasons?
 
-![[pictures/foundationmodels/08/Lecture08_Pg062_Faithfulness.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg062_Faithfulness.webp]]
 
 <p class="image-caption">Paper spotlight: "Reasoning models don't always say what they think" (Chen, Benton, Radhakrishnan et al., Anthropic, 2025).</p>
 
@@ -548,7 +548,7 @@ On AIME 2024 model A scores 50 % and model B 47 %. How many more problems did A 
 
 ## 8. Recap
 
-![[pictures/foundationmodels/08/Lecture08_Pg065_Recap.png]]
+![[pictures/foundationmodels/08/Lecture08_Pg065_Recap.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 

@@ -21,7 +21,7 @@ date: 2025-07-20
 
 ## Bounded Model Checking (BMC)
 
-![[pictures/programverification/16/Lecture16_Pg371_Bounded_Model_Checking_Bmc.png]]
+![[pictures/programverification/16/Lecture16_Pg371_Bounded_Model_Checking_Bmc.webp]]
 
 BMC is an **Incomplete** verification technique. It is highly effective at finding bugs but cannot generally prove that a program is safe for all possible inputs if it contains loops with unknown bounds.
 
@@ -52,7 +52,7 @@ To turn a sequence of statements (a path) into a single SMT formula, we use **SS
 
 ## Constraint-Based Invariant Synthesis
 
-![[pictures/programverification/16/Lecture16_Pg466_Constraint_Based_Invariant_Synthesis.png]]
+![[pictures/programverification/16/Lecture16_Pg466_Constraint_Based_Invariant_Synthesis.webp]]
 
 Finding loop invariants is the hardest part of verification. Synthesis tries to automate it.
 

@@ -22,7 +22,7 @@ date: 2025-07-09
 
 ## Programs as Automata
 
-![[pictures/programverification/15/Lecture15_Pg448_Programs_As_Automata.png]]
+![[pictures/programverification/15/Lecture15_Pg448_Programs_As_Automata.webp]]
 
 - **Alphabet ($\Sigma$)**: The set of all primitive statements (assignments, assume, assert) in the program. Each edge in the CFG is labeled with an element from $\Sigma$.
 - **Automaton ($A_P$)**: The Control-Flow Graph itself is a finite automaton where locations are states and transitions are edges.
@@ -34,13 +34,13 @@ date: 2025-07-09
 
 <!-- Review Needed: close slide match for 'Floyd-Hoare Automata' (p445: 0.483, p447: 0.455) -->
 
-![[pictures/programverification/15/Lecture15_Pg445_Floyd_Hoare_Automata.png]]
+![[pictures/programverification/15/Lecture15_Pg445_Floyd_Hoare_Automata.webp]]
 
 A **Floyd-Hoare Automaton** (FHA) is a way to prove that many traces are infeasible at once.
 
 ### Definition
 
-![[pictures/programverification/15/Lecture15_Pg444_Definition.png]]
+![[pictures/programverification/15/Lecture15_Pg444_Definition.webp]]
 
 An automaton $A$ is a Floyd-Hoare automaton if there exists a **Floyd-Hoare Annotation** $\beta$ mapping each state $q \in Q$ to a formula $\phi$ such that:
 
@@ -50,7 +50,7 @@ An automaton $A$ is a Floyd-Hoare automaton if there exists a **Floyd-Hoare Anno
 
 ### The Core Theorem
 
-![[pictures/programverification/15/Lecture15_Pg447_The_Core_Theorem.png]]
+![[pictures/programverification/15/Lecture15_Pg447_The_Core_Theorem.webp]]
 
 - **If a trace is accepted by a Floyd-Hoare automaton, it is infeasible**.
 - This is because the annotation $\beta$ along the accepting path forms an **Infeasibility Proof**.
@@ -61,8 +61,8 @@ An automaton $A$ is a Floyd-Hoare automaton if there exists a **Floyd-Hoare Anno
 
 <!-- Review Needed: close slide match for 'The Trace Abstraction Algorithm' (p455: 0.596, p456: 0.596) -->
 
-![[pictures/programverification/15/Lecture15_Pg455_The_Trace_Abstraction_Algorithm.png]]
-![[pictures/programverification/15/Lecture15_Pg456_The_Trace_Abstraction_Algorithm.png]]
+![[pictures/programverification/15/Lecture15_Pg455_The_Trace_Abstraction_Algorithm.webp]]
+![[pictures/programverification/15/Lecture15_Pg456_The_Trace_Abstraction_Algorithm.webp]]
 
 1.  **Step 1: Pick an Error Trace**. Find a path $\pi$ in the program's CFG that leads to an error.
 2.  **Step 2: Prove Infeasibility**. Show that $\pi$ is infeasible.
@@ -78,7 +78,7 @@ An automaton $A$ is a Floyd-Hoare automaton if there exists a **Floyd-Hoare Anno
 
 ## 💡 Intuition: The Blanket Analogy
 
-![[pictures/programverification/15/Lecture15_Pg449_Intuition_Covering_The_Error_Space.png]]
+![[pictures/programverification/15/Lecture15_Pg449_Intuition_Covering_The_Error_Space.webp]]
 
 Imagine a field (the set of all possible error traces $L(A_P)$).
 

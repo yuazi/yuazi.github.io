@@ -23,7 +23,7 @@ date: 2026-10-29
 
 ## 1. Organizational Challenges
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg003_Organizational_Challenges.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg003_Organizational_Challenges.webp]]
 
 <p class="image-caption">Survey findings on data management trends, limitations and satisfaction with analytics managers.</p>
 
@@ -36,7 +36,7 @@ Several surveys describe the organizational side of data and AI:
 
 Best-in-class companies answer with organizational measures such as role concepts and dedicated departments.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg004_Organizational_Challenges.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg004_Organizational_Challenges.webp]]
 
 <p class="image-caption">Top AI initiatives for competitive advantage (Deloitte, State of AI in the Enterprise, 3rd edition, N = 2,737).</p>
 
@@ -44,7 +44,7 @@ In Deloitte's third State of AI in the Enterprise survey (N = 2,737), the most c
 
 ## 2. Data Quality
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg005_Data_Quality.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg005_Data_Quality.webp]]
 
 <p class="image-caption">Data quality as fitness for use, with a guiding question for each criterion.</p>
 
@@ -63,7 +63,7 @@ Wang and Strong (1996) define data quality as data that are fit for use by data 
 
 ### Data Quality Dimensions
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg006_Data_Quality_Dimensions.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg006_Data_Quality_Dimensions.webp]]
 
 <p class="image-caption">The four data quality dimensions of Wang and Strong (1996).</p>
 
@@ -80,7 +80,7 @@ Contextual quality depends on the task, so the same dataset can be good enough f
 
 ### Data Governance, Data Policy and Data Owner
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg007_Data_Governance_Policy_Owner.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg007_Data_Governance_Policy_Owner.webp]]
 
 <p class="image-caption">Definitions of data governance, data policy and data owner.</p>
 
@@ -90,7 +90,7 @@ Contextual quality depends on the task, so the same dataset can be good enough f
 
 ### Data Steward
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg008_Data_Steward.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg008_Data_Steward.webp]]
 
 <p class="image-caption">The data steward's responsibilities according to DAMA (2008).</p>
 
@@ -105,13 +105,13 @@ DAMA (2008) defines the data steward as a business leader or subject matter expe
 
 ### The BI Competency Center
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg009_The_BICC.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg009_The_BICC.webp]]
 
 <p class="image-caption">Definition and tasks of a BI Competency Center (Gansor and Totok 2015).</p>
 
 "A Business Intelligence Competency Center is an organizational unit that assumes responsibilities and fulfills tasks and processes with an interdisciplinary team for the promotion of an effective use of business intelligence [and analytics] in companies" (Gansor and Totok 2015). It does this through standardization and coordination, support for the BI strategy, portfolio management, training and consulting, and project support. Today the same unit is often called an Analytics Competence Center or AI Competence Center.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg010_Functions_Of_A_BICC.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg010_Functions_Of_A_BICC.webp]]
 
 <p class="image-caption">Functions of a BICC in four groups (Gansor and Totok 2015).</p>
 
@@ -124,7 +124,7 @@ The functions fall into four groups:
 | BI architecture   | Domain architecture, technical architecture |
 | BI implementation | BI development, BI operation                |
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg011_Roles_In_The_BICC.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg011_Roles_In_The_BICC.webp]]
 
 <p class="image-caption">BI roles in the BICC, with the data scientist as one of the additional roles.</p>
 
@@ -138,13 +138,13 @@ The data scientist is circled on the slide: in this 2015 model it is only an add
 
 ## 4. Embedding Data Science Roles Into the Organization
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg012_Embedding_Data_Science_Roles.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg012_Embedding_Data_Science_Roles.webp]]
 
 <p class="image-caption">Reality in many corporations: analytics units scattered across the org chart.</p>
 
 In many corporations, analytics units sit wherever they happened to be founded. Finance and controlling has a BI and reporting unit (the BICC) and a separate data science team for finance. Production has a task force for analytics on one component line, sales and marketing runs its own analytical CRM, and IT hosts the data lake with a predictive analytics team plus a central data science team that business units can book. The groups sit in separate branches of the org chart with no link between them.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg013_Embedding_Data_Science_Roles.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg013_Embedding_Data_Science_Roles.webp]]
 
 <p class="image-caption">The alternative: a matrix around a Competence Center BI and Data Science.</p>
 
@@ -152,13 +152,13 @@ The lecture proposes a matrix that fits the decentralized nature of data science
 
 ## 5. Data Scientists and Data Analysts
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg014_Required_Competencies.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg014_Required_Competencies.webp]]
 
 <p class="image-caption">Required competencies: statistics, IT and domain knowledge feed the data science roles.</p>
 
 Data scientists and data analysts need statistical-mathematical knowledge for model development, IT knowledge for model operationalization, and domain knowledge for problem analysis and for processing and communicating results. Arrows on the slide run between all three, so each area feeds the others.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg015_Required_Competencies.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg015_Required_Competencies.webp]]
 
 <p class="image-caption">Two opposing practitioner quotes on what matters more.</p>
 
@@ -166,7 +166,7 @@ Practitioners disagree on the weighting. One quote says the days of looking for 
 
 ### Two Worlds, Two Roles
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg016_Two_Worlds_Two_Roles.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg016_Two_Worlds_Two_Roles.webp]]
 
 <p class="image-caption">Top ten task types in job postings for data scientists and data analysts (Schmid and Baars 2016).</p>
 
@@ -191,7 +191,7 @@ The data scientist is the methodologist: data mining, ML, big data and algorithm
 
 ### Knowledge Discovery in Databases
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg017_Knowledge_Discovery_In_Databases.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg017_Knowledge_Discovery_In_Databases.webp]]
 
 <p class="image-caption">The KDD process of Fayyad et al. (1996), with feedback loops back to every step.</p>
 
@@ -199,7 +199,7 @@ The KDD process (Fayyad et al. 1996) turns raw data into knowledge in five steps
 
 ### SEMMA
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg018_SEMMA.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg018_SEMMA.webp]]
 
 <p class="image-caption">The five SEMMA stages (Azevedo and Santos 2008).</p>
 
@@ -213,13 +213,13 @@ SEMMA, from SAS, names its five stages after the letters (Azevedo and Santos 200
 
 ### CRISP-DM
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg019_CRISP_DM.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg019_CRISP_DM.webp]]
 
 <p class="image-caption">The CRISP-DM cycle around the data (Chapman et al. 2000).</p>
 
 CRISP-DM (Cross-Industry Standard Process for Data Mining, Chapman et al. 2000) arranges six phases in a cycle around the data: business understanding, data understanding, data preparation, modeling, evaluation and deployment. Business and data understanding go back and forth, as do data preparation and modeling, and evaluation can send the project back to business understanding. Unlike KDD and SEMMA, it starts with the business problem and ends with deployment.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg020_CRISP_DM.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg020_CRISP_DM.webp]]
 
 <p class="image-caption">CRISP-DM tasks and outputs for each phase.</p>
 
@@ -236,7 +236,7 @@ Each phase has generic tasks and outputs:
 
 ### SSBI and DataOps
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg021_SSBI_And_DataOps.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg021_SSBI_And_DataOps.webp]]
 
 <p class="image-caption">DataOps for self-service analytics (Sun and Baars 2023).</p>
 
@@ -253,7 +253,7 @@ In self-service BI, business units build their own analyses. Sun and Baars (2023
 
 ### Data as Points and Vectors
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg022_Data_As_Points_And_Vectors.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg022_Data_As_Points_And_Vectors.webp]]
 
 <p class="image-caption">A customer relation read as a matrix, its rows as points and vectors.</p>
 
@@ -261,13 +261,13 @@ Most methods see a table as a matrix. The relation "Customer" with the attribute
 
 ### Data Exploration
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg023_Data_Exploration.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg023_Data_Exploration.webp]]
 
 <p class="image-caption">Descriptive statistics and simple charts: line, scatter, histogram, bar and pie.</p>
 
 Exploration starts with descriptive statistics (central tendency and dispersion) and simple visualizations: line, scatter, histogram, box, bar or column and pie charts. The slide shows examples such as monthly revenue for two locations, a 3D scatter plot, a histogram of a production quality measure, average ice cream ratings by customer segment as stacked bars and sales by product category as a pie chart.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg024_Data_Exploration.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg024_Data_Exploration.webp]]
 
 <p class="image-caption">Transactions per day from 2015 to 2017, with one extreme spike.</p>
 
@@ -275,7 +275,7 @@ Simple diagrams and pivot charts often reveal the first relevant results. A char
 
 ### Central Tendency
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg025_Central_Tendency.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg025_Central_Tendency.webp]]
 
 <p class="image-caption">Descriptive statistics per attribute in RapidMiner, with a histogram for each.</p>
 
@@ -283,7 +283,7 @@ Descriptive statistics include maximum, minimum and frequencies, and the measure
 
 ### Dispersion and Box Plots
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg027_Dispersion_And_Box_Plots.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg027_Dispersion_And_Box_Plots.webp]]
 
 <p class="image-caption">A box plot of age by gender with median, quartiles, whiskers and outliers.</p>
 
@@ -291,19 +291,19 @@ Dispersion parameters are the range, the empirical variance, the empirical stand
 
 ### Distributions
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg028_Normal_Distribution.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg028_Normal_Distribution.webp]]
 
 <p class="image-caption">The density of the standard normal distribution N(0,1).</p>
 
 The normal distribution is parametric: mean and variance define it completely. Distributions in general are described by their moments: mean, skewness and kurtosis.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg029_Right_Skewed_Distribution.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg029_Right_Skewed_Distribution.webp]]
 
 <p class="image-caption">Number of customers by age, a right-skewed distribution.</p>
 
 Customer age is right-skewed: most customers are young and a long tail reaches into the sixties. As usual for right-skewed data, the median (28) lies below the mean (29), because the few old customers pull the mean up.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg030_Other_Distributions.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg030_Other_Distributions.webp]]
 
 <p class="image-caption">Uniform, log-normal, Poisson and exponential or gamma distributions in business data.</p>
 
@@ -320,7 +320,7 @@ If variables are not normally distributed, check carefully whether a method stil
 
 ### Correlation
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg031_Correlation.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg031_Correlation.webp]]
 
 <p class="image-caption">Four scatter plots with their Bravais-Pearson correlation coefficients.</p>
 
@@ -328,7 +328,7 @@ The Bravais-Pearson correlation coefficient measures linear dependency. The four
 
 ### Data Wrangling
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg032_Data_Wrangling.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg032_Data_Wrangling.webp]]
 
 <p class="image-caption">The four main tasks of data wrangling.</p>
 
@@ -339,7 +339,7 @@ Data wrangling covers:
 - Method-specific aggregation.
 - Enrichment with calculated metrics.
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg033_Data_Wrangling_Operations.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg033_Data_Wrangling_Operations.webp]]
 
 <p class="image-caption">Frequent data wrangling operations.</p>
 
@@ -359,7 +359,7 @@ Frequent operations:
 
 ### Transposing
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg034_Transposing.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg034_Transposing.webp]]
 
 <p class="image-caption">Transposing so that each row describes one data object.</p>
 
@@ -367,7 +367,7 @@ Each row should describe one data object. In the source table, product categorie
 
 ### Avoiding Attribute Values in Column Headers
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg035_Attribute_Values_In_Headers.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg035_Attribute_Values_In_Headers.webp]]
 
 <p class="image-caption">Revenue bands as column headers, reshaped into a long table of date, agent and result.</p>
 
@@ -375,7 +375,7 @@ A table with revenue bands as column headers (under 100 TEUR, 100 to 200 TEUR an
 
 ### Dummy Attributes
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg036_Dummy_Attributes.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg036_Dummy_Attributes.webp]]
 
 <p class="image-caption">Shopping basket items turned into Boolean dummy attributes.</p>
 
@@ -383,7 +383,7 @@ Categorical values have to be made mathematically accessible for most methods. A
 
 ### Standardization
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg037_Standardization.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg037_Standardization.webp]]
 
 <p class="image-caption">Z-transformation of age and sales for four customers.</p>
 
@@ -397,7 +397,7 @@ For sales, the mean is 160 and the standard deviation 138.42, so customer 110112
 
 ### Automatic Preprocessing
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg038_Automatic_Preprocessing.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg038_Automatic_Preprocessing.webp]]
 
 <p class="image-caption">Automatic Data Preparation in IBM SPSS Modeler.</p>
 
@@ -405,7 +405,7 @@ AutoML tools can do part of this automatically, for example the Automatic Data P
 
 ## 8. Modeling and Overfitting
 
-![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg039_Modeling_And_Overfitting.png]]
+![[pictures/datasciencebusinessdata/05a/Lecture05a_Pg039_Modeling_And_Overfitting.webp]]
 
 <p class="image-caption">Overfitting, the bias-variance tradeoff and a 70/15/15 data split.</p>
 

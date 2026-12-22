@@ -24,7 +24,7 @@ date: 2026-06-16
 
 ## 1. What Is an Adverse Health Effect
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg004_Adverse_Health_Effect_Definition.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg004_Adverse_Health_Effect_Definition.webp]]
 
 <p class="image-caption">Jerald (2016) defines an adverse health effect as any problem caused by a VR system that degrades the user's health. This lecture covers VR sickness (especially motion sickness), eye strain, and other health challenges.</p>
 
@@ -38,7 +38,7 @@ The three buckets the rest of the lecture works through:
 
 ## 2. VR Sickness, Motion Sickness, Simulator Sickness, Cybersickness
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg005_Vr_Sickness_Categories.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg005_Vr_Sickness_Categories.webp]]
 
 <p class="image-caption">VR sickness as a Venn-style umbrella. Motion sickness from real or apparent motion. Simulator sickness from shortcomings of the simulation. Cybersickness as visually induced motion sickness from VR immersion.</p>
 
@@ -50,7 +50,7 @@ The terminology is overlapping rather than disjoint, which matters because resea
 
 ### 2.1 Motion Sickness
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg007_Motion_Sickness_Types.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg007_Motion_Sickness_Types.webp]]
 
 <p class="image-caption">Motion sickness can be visually induced or physically induced. Travel sickness comes from moving vehicles; simulator sickness causes less vomiting than travel sickness.</p>
 
@@ -61,7 +61,7 @@ Two practical sub-types matter for VR design:
 
 ### 2.2 Scene Motion and Vection
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg008_Scene_Motion_And_Vection.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg008_Scene_Motion_And_Vection.webp]]
 
 <p class="image-caption">Scene motion is any motion in the VR environment, intentional (navigation) or unintentional (head movement, latency, calibration drift). Vection is the illusion of self-movement. Constant vection is mostly tolerable; acceleration and artificial head rotation are not.</p>
 
@@ -72,7 +72,7 @@ Two distinctions that drive a lot of design choices:
 
 ## 3. Theories of Motion Sickness
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg010_Theories_Overview.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg010_Theories_Overview.webp]]
 
 <p class="image-caption">Five theories of motion sickness, none complete: sensory conflict, evolutionary, postural instability, rest frame, and the unified model that wraps the others in a control loop.</p>
 
@@ -80,7 +80,7 @@ No single theory explains all observed motion sickness. The lecture goes through
 
 ### 3.1 Sensory-Conflict Theory
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg011_Sensory_Conflict_Theory.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg011_Sensory_Conflict_Theory.webp]]
 
 <p class="image-caption">The eyes report visually perceived motion; the vestibular organ reports sensed motion. When the two disagree, conflicting sensory information is the proximate cause of sickness.</p>
 
@@ -88,7 +88,7 @@ The most-cited explanation: motion sickness arises when the eyes report one moti
 
 ### 3.2 Evolutionary Theory
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg012_Evolutionary_Theory.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg012_Evolutionary_Theory.webp]]
 
 <p class="image-caption">Evolutionary theory: conflicting sensory information looks to the brain like intoxication, so the body responds with sickness as a protective expulsion mechanism.</p>
 
@@ -96,7 +96,7 @@ A complementary why: the conflict pattern resembles being poisoned (an intoxicat
 
 ### 3.3 Postural Instability Theory
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg013_Postural_Instability_Theory.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg013_Postural_Instability_Theory.webp]]
 
 <p class="image-caption">Riccio and Stoffregen (1991): the body has not yet learned to maintain stability in a novel movement situation. The longer the instability, the worse the sickness. "Getting one's sea legs" is the adaptive endpoint; the same story applies to VR.</p>
 
@@ -104,7 +104,7 @@ Riccio and Stoffregen's ecological account: the body has not yet learned how to 
 
 ### 3.4 Rest Frame Hypothesis
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg014_Rest_Frame_Hypothesis.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg014_Rest_Frame_Hypothesis.webp]]
 
 <p class="image-caption">Rest frame hypothesis: motion sickness comes not from the cues themselves but from conflicting stationary frames of reference implied by those cues. If the conflicting cues do not bear on the chosen rest frame, no sickness.</p>
 
@@ -112,7 +112,7 @@ A refinement of sensory conflict: the brain does not compare raw cues, it compar
 
 ### 3.5 Unified Model
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg016_Unified_Model_Central_Processing.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg016_Unified_Model_Central_Processing.webp]]
 
 <p class="image-caption">Jerald, Prothero, Parker unified model: sensory streams (auditory, visual, vestibular, proprioceptive, tactile) feed central processing, which uses a mental model and an efference copy/prediction loop to produce a state estimate and drive actions; mismatches in the loop produce sickness.</p>
 
@@ -132,7 +132,7 @@ This wraps sensory conflict (mismatch at input), evolutionary protection (action
 
 ### 4.1 Accommodation-Vergence Conflict
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg021_Eye_Strain_Accommodation_Vergence.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg021_Eye_Strain_Accommodation_Vergence.webp]]
 
 <p class="image-caption">In the real world, vergence distance equals focal distance. In a 3D HMD, the eyes converge on the virtual object's depth but focus on the fixed display plane, so the two distances diverge. Sustained mismatch causes eye strain.</p>
 
@@ -140,7 +140,7 @@ In the real world, when you look at a near object both eyes converge and the len
 
 ### 4.2 Readaptation and Aftereffects
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg022_Readaptation_Aftereffects.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg022_Readaptation_Aftereffects.webp]]
 
 <p class="image-caption">After VR exposure, users adapt back to normal perception. Disorientation and perceptual instability can persist. Users with the worst in-session sickness tend to have the worst aftereffects. Don't VR and drive.</p>
 
@@ -148,7 +148,7 @@ After taking the headset off, the brain takes time to re-adapt to the real world
 
 ### 4.3 Physical Fatigue
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg023_Physical_Fatigue_Hmd_Weight.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg023_Physical_Fatigue_Hmd_Weight.webp]]
 
 <p class="image-caption">90s HMDs weighed 2 kg; modern HMDs are lighter but still off-axis from the head's centre of mass, causing neck strain. Gestural interfaces produce gorilla-arm syndrome.</p>
 
@@ -159,7 +159,7 @@ Two physical-fatigue patterns:
 
 ### 4.4 Headset Fit and Hygiene
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg024_Headset_Fit_And_Hygiene.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg024_Headset_Fit_And_Hygiene.webp]]
 
 <p class="image-caption">Pressure and tightness produce discomfort; physically adjustable equipment helps. Multi-user headsets raise hygiene concerns (sweat, skin contact, COVID-era infection), but disinfectants can damage the optics and foam.</p>
 
@@ -167,7 +167,7 @@ The fit problem is mechanical (pressure on the bridge of the nose, on the forehe
 
 ### 4.5 Injury
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg025_Injury_Trauma_Strain_Hearing.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg025_Injury_Trauma_Strain_Hearing.webp]]
 
 <p class="image-caption">Three injury categories: physical trauma (collisions with real-world obstacles), repetitive strain injuries, and noise-induced hearing loss.</p>
 
@@ -179,7 +179,7 @@ Latency deserves its own section because it is both a major cause of sickness an
 
 ### 5.1 Why Latency Is Bad
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg027_Latency_Negative_Effects.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg027_Latency_Negative_Effects.webp]]
 
 <p class="image-caption">Latency causes visual cues to lag behind other perceptual cues. Combined with head motion it produces "scene swimming": the world appears to slosh as the head moves. Other effects are motion blur, task performance degradation, and breaks in presence.</p>
 
@@ -195,7 +195,7 @@ How low is low enough is a research question. The rule of thumb: lower latency i
 
 ### 5.2 Sources of Latency
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg029_Sources_Of_Latency.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg029_Sources_Of_Latency.webp]]
 
 <p class="image-caption">Total delay = tracking + application + rendering + display + synchronisation. Each stage adds a measurable contribution; the user feels the sum.</p>
 
@@ -211,7 +211,7 @@ The pipeline:
 
 ## 6. Summary of Factors Contributing to Adverse Effects
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg031_Factors_System_Application_Individual.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg031_Factors_System_Application_Individual.webp]]
 
 <p class="image-caption">Three factor groups: system factors (hardware and platform), application design factors (the experience), and individual factors (the user).</p>
 
@@ -231,7 +231,7 @@ The user. How easily different people get sick depends on sensitivity to provoca
 
 ### 7.1 Measuring Discomfort
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg038_Measuring_Discomfort_Ssq_Romberg.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg038_Measuring_Discomfort_Ssq_Romberg.webp]]
 
 <p class="image-caption">The Kennedy Simulator Sickness Questionnaire is the standard self-report instrument. Postural stability tests use Sharpened Romberg stances (feet together, semi-tandem, tandem) with eyes open then closed. Physiological measures: heart rate, blink rate, EEG, skin colour, sweating.</p>
 
@@ -244,7 +244,7 @@ The standard toolkit:
 
 ### 7.2 Adaptation
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg039_Optimize_Adaptation_To_Vr.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg039_Optimize_Adaptation_To_Vr.webp]]
 
 <p class="image-caption">Optimise adaptation: incremental exposure, progressive intensity, relaxing environments, constant latency. Inconsistent latency is worse than high but stable latency.</p>
 
@@ -252,7 +252,7 @@ Adaptation can be designed for. Use incremental exposure: short sessions that gr
 
 ### 7.3 Real-World Stabilised Cues
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg040_Real_World_Stabilized_Cues_Cockpit.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg040_Real_World_Stabilized_Cues_Cockpit.webp]]
 
 <p class="image-caption">A cockpit in a VR space game provides a stable visual frame. The cockpit moves with the user, so it serves as a rest frame in which the rendered world's motion is interpreted.</p>
 
@@ -260,7 +260,7 @@ Provide stable cues that the brain can use as a rest frame. A cockpit, a vehicle
 
 ### 7.4 World as Object
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg042_Manipulate_World_As_Object.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg042_Manipulate_World_As_Object.webp]]
 
 <p class="image-caption">Self-motion versus world-motion: pushing the world as an object from a stationary vantage point stimulates the vestibular system less than self-motion through the world.</p>
 
@@ -268,7 +268,7 @@ A subtle viewpoint design choice: in _self-motion_ the user moves through a stat
 
 ### 7.5 Delay Compensation
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg043_Delay_Compensation.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg043_Delay_Compensation.webp]]
 
 <p class="image-caption">Delay compensation: predict head movement and render ahead, or render more than needed beforehand (oversize the frame, then select the right subregion at display time, like asynchronous timewarp).</p>
 
@@ -287,7 +287,7 @@ The remaining slides collect the guidelines into thematic clusters.
 
 **General design**: minimise stimuli close to the eyes, consider darker scenes to reduce flicker, design sitting experiences to reduce injury risk, design for short experiences, show a warning grid when the user nears a real obstacle, fade out if latency increases too much.
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg048_Motion_Design_Guidelines.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg048_Motion_Design_Guidelines.webp]]
 
 <p class="image-caption">Motion design: if minimising sickness is the top goal, keep viewpoint changes in line with head movement. If latency is high, do not require fast head movements. Sitting tasks reduce postural instability. Never add virtual head bobbing. User-controlled visual acceleration is less provocative than passive.</p>
 
@@ -297,7 +297,7 @@ The remaining slides collect the guidelines into thematic clusters.
 
 **Usage precautions**: keep users in physically safe areas, have a human spotter for walking users.
 
-![[pictures/virtualaugmentedreality/10/Lecture10_Pg054_Adaptation_Readaptation_Guidelines.png]]
+![[pictures/virtualaugmentedreality/10/Lecture10_Pg054_Adaptation_Readaptation_Guidelines.webp]]
 
 <p class="image-caption">Adaptation and readaptation guidelines: use VR in 2-5 day intervals to maximise adaptation, sit down and close eyes to recover, do not drive immediately after VR.</p>
 

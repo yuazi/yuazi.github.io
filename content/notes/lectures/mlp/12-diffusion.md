@@ -28,7 +28,7 @@ date: 2026-03-09
 
 ## This Lecture - Generative Models III
 
-![[pictures/mpl/12/Lecture12_Pg010_This_Lecture_Generative_Models_Iii.png]]
+![[pictures/mpl/12/Lecture12_Pg010_This_Lecture_Generative_Models_Iii.webp]]
 
 <p class="image-caption">Here's the plan for today: we'll cover everything from discrete diffusion to GLIDE.</p>
 
@@ -46,7 +46,7 @@ We start with the diffusion mechanism itself and return to VAEs and GANs later o
 
 ### Basic Idea
 
-![[pictures/mpl/12/Lecture12_Pg018_Basic_Idea.png]]
+![[pictures/mpl/12/Lecture12_Pg018_Basic_Idea.webp]]
 
 <p class="image-caption">Think of it as two halves: first we add noise, then we learn how to take it back out.</p>
 
@@ -68,7 +68,7 @@ Reverse:  x_T (noise) ──denoise──► x_{T-1} ──► ... ──denoise
 
 ### Forward Diffusion Process
 
-![[pictures/mpl/12/Lecture12_Pg019_Forward_Diffusion_Process.png]]
+![[pictures/mpl/12/Lecture12_Pg019_Forward_Diffusion_Process.webp]]
 
 <p class="image-caption">In the forward pass, we're just watching the image gradually dissolve into pure noise.</p>
 
@@ -86,7 +86,7 @@ $$q(x_{1:T}|x_0) = \prod_{t=1}^{T} q(x_t|x_{t-1})$$
 
 #### Noise Schedule Intuition
 
-![[pictures/mpl/12/Lecture12_Pg040_Noise_Schedule_Intuition.png]]
+![[pictures/mpl/12/Lecture12_Pg040_Noise_Schedule_Intuition.webp]]
 
 <p class="image-caption">The noise schedule hits different frequencies at different stages of the process.</p>
 
@@ -101,7 +101,7 @@ $$q(x_{1:T}|x_0) = \prod_{t=1}^{T} q(x_t|x_{t-1})$$
 
 ### Sampling from the Forward Distribution - Closed Form
 
-![[pictures/mpl/12/Lecture12_Pg025_Sampling_From_The_Forward_Distribution_Closed.png]]
+![[pictures/mpl/12/Lecture12_Pg025_Sampling_From_The_Forward_Distribution_Closed.webp]]
 
 <p class="image-caption">The cool thing is this closed-form trick - we can jump straight to any noisy step we want.</p>
 
@@ -149,7 +149,7 @@ That is why denoising is possible at intermediate timesteps: the original signal
 
 ### How Does the Distribution Change?
 
-![[pictures/mpl/12/Lecture12_Pg028_How_Does_The_Distribution_Change.png]]
+![[pictures/mpl/12/Lecture12_Pg028_How_Does_The_Distribution_Change.webp]]
 
 <p class="image-caption">Watch how that complex data distribution eventually smooths out into a simple Gaussian.</p>
 
@@ -162,7 +162,7 @@ During forward diffusion, the **marginal distribution** $q(x_t)$ is smoothed gra
 
 ### Generative Learning by Reversing the Diffusion Process
 
-![[pictures/mpl/12/Lecture12_Pg033_Generative_Learning_By_Reversing_The_Diffusion.png]]
+![[pictures/mpl/12/Lecture12_Pg033_Generative_Learning_By_Reversing_The_Diffusion.webp]]
 
 <p class="image-caption">Now for the magic: learning to undo all that noise, one tiny step at a time.</p>
 
@@ -216,7 +216,7 @@ $$p_\theta(x_{0:T}) = p(x_T) \prod_{t=1}^{T} p_\theta(x_{t-1}|x_t)$$
 
 ### Reverse Conditional Gaussian and Training Objective
 
-![[pictures/mpl/12/Lecture12_Pg037_Reverse_Conditional_Gaussian_And_Training_Objective.png]]
+![[pictures/mpl/12/Lecture12_Pg037_Reverse_Conditional_Gaussian_And_Training_Objective.webp]]
 
 <p class="image-caption">The goal for DDPM is simple - just make the predicted noise match the actual noise we added.</p>
 
@@ -268,13 +268,13 @@ So "predict the noise" is not just a coding convenience. It is the parameterizat
 
 ### Training and Sampling Algorithms
 
-![[pictures/mpl/12/Lecture12_Pg038_Training_And_Sampling_Algorithms.png]]
+![[pictures/mpl/12/Lecture12_Pg038_Training_And_Sampling_Algorithms.webp]]
 
 <p class="image-caption">The core training and sampling algorithms for Denoising Diffusion Probabilistic Models (DDPM).</p>
 
 ### Training Procedure - U-Net Architecture
 
-![[pictures/mpl/12/Lecture12_Pg039_Training_Procedure_U_Net_Architecture.png]]
+![[pictures/mpl/12/Lecture12_Pg039_Training_Procedure_U_Net_Architecture.webp]]
 
 <p class="image-caption">We're using a U-Net here, complete with skip connections and time-step embeddings to handle the denoising.</p>
 
@@ -309,7 +309,7 @@ Output: predicted noise (H × W × C)
 
 ### Diffusion Hyperparameters - The Noise Schedule
 
-![[pictures/mpl/12/Lecture12_Pg040_Diffusion_Hyperparameters_The_Noise_Schedule.png]]
+![[pictures/mpl/12/Lecture12_Pg040_Diffusion_Hyperparameters_The_Noise_Schedule.webp]]
 
 <p class="image-caption">Adjusting these hyperparameters really changes how the noise builds up over time.</p>
 
@@ -333,7 +333,7 @@ alpha_bar = torch.cumprod(alpha, dim=0)        # ᾱ_t
 
 ### Connection to VAEs
 
-![[pictures/mpl/12/Lecture12_Pg043_Connection_To_Vaes.png]]
+![[pictures/mpl/12/Lecture12_Pg043_Connection_To_Vaes.webp]]
 
 <p class="image-caption">If you look closely, diffusion models and hierarchical VAEs actually share a lot of the same DNA.</p>
 
@@ -363,7 +363,7 @@ So diffusion spreads the generative problem across **many easy denoising steps**
 
 ### SDE Formulation (Song et al., 2021)
 
-![[pictures/mpl/12/Lecture12_Pg045_Sde_Formulation.png]]
+![[pictures/mpl/12/Lecture12_Pg045_Sde_Formulation.webp]]
 
 <p class="image-caption">Let's look at this from a continuous perspective using Stochastic Differential Equations.</p>
 
@@ -376,7 +376,7 @@ $$dx = f(x, t)\,dt + g(t)\,dw$$
 
 ### Time Reversal
 
-![[pictures/mpl/12/Lecture12_Pg046_Time_Reversal.png]]
+![[pictures/mpl/12/Lecture12_Pg046_Time_Reversal.webp]]
 
 <p class="image-caption">Reversing the time in these SDEs really comes down to mastering the score function.</p>
 
@@ -487,13 +487,13 @@ The essential trick is simple: define a shorter timestep schedule and denoise on
 
 ## Latent Diffusion Models (Rombach et al., 2022)
 
-![[pictures/mpl/12/Lecture12_Pg058_Latent_Diffusion_Models_Overview_Rombach_Et_Al_2022.png]]
+![[pictures/mpl/12/Lecture12_Pg058_Latent_Diffusion_Models_Overview_Rombach_Et_Al_2022.webp]]
 
 <p class="image-caption">The latent diffusion overview: encode to a compact latent, denoise there, then decode back to pixels.</p>
 
 ### Motivation - The Scaling Problem
 
-![[pictures/mpl/12/Lecture12_Pg055_Motivation_The_Scaling_Problem.png]]
+![[pictures/mpl/12/Lecture12_Pg055_Motivation_The_Scaling_Problem.webp]]
 
 <p class="image-caption">Working directly in high-res pixel space is a massive computational headache.</p>
 
@@ -551,7 +551,7 @@ x_0 →[VAE Enc]→ z_0 →[Noise]→ z_T →[U-Net]→ ẑ_0 →[VAE Dec]→ x�
 
 ### Two-Stage Training
 
-![[pictures/mpl/12/Lecture12_Pg060_Two_Stage_Training.png]]
+![[pictures/mpl/12/Lecture12_Pg060_Two_Stage_Training.webp]]
 
 <p class="image-caption">The trick with Latent Diffusion is to compress the image first, then do all the heavy lifting in that smaller space.</p>
 
@@ -576,13 +576,13 @@ This is a big part of why latent diffusion became the foundation for systems lik
 
 In the lecture slides, the first stage is not just plain reconstruction: a **patch-based adversarial discriminator** is added on top of the reconstruction / perceptual objective so the latent space keeps visually important details while staying compressed.
 
-![[pictures/mpl/12/Lecture12_Pg060_Adversarial_Patch_Based_Discriminator.png]]
+![[pictures/mpl/12/Lecture12_Pg060_Adversarial_Patch_Based_Discriminator.webp]]
 
 <p class="image-caption">Stage 1 of latent diffusion couples the autoencoder with a patch discriminator so compression keeps perceptually important detail.</p>
 
 ### Advantages of Latent Diffusion
 
-![[pictures/mpl/12/Lecture12_Pg056_Advantages_Of_Latent_Diffusion.png]]
+![[pictures/mpl/12/Lecture12_Pg056_Advantages_Of_Latent_Diffusion.webp]]
 
 <p class="image-caption">Latent Diffusion gives us the best of both worlds: it's efficient and handles semantics way better.</p>
 
@@ -600,7 +600,7 @@ In the lecture slides, the first stage is not just plain reconstruction: a **pat
 
 ### Overview
 
-![[pictures/mpl/12/Lecture12_Pg067_Overview.png]]
+![[pictures/mpl/12/Lecture12_Pg067_Overview.webp]]
 
 <p class="image-caption">GLIDE lets us both generate new images and edit existing ones just by typing a prompt.</p>
 
@@ -611,7 +611,7 @@ In the lecture slides, the first stage is not just plain reconstruction: a **pat
 
 ### CLIP Guidance (Radford et al., 2021)
 
-![[pictures/mpl/12/Lecture12_Pg064_Clip_Guidance_Radford_Et_Al_2021.png]]
+![[pictures/mpl/12/Lecture12_Pg064_Clip_Guidance_Radford_Et_Al_2021.webp]]
 
 <p class="image-caption">We can use CLIP to steer the diffusion process by checking how well the image matches our text.</p>
 
@@ -657,7 +657,7 @@ $$\tilde\varepsilon = \varepsilon_{\text{uncond}} + s \cdot (\varepsilon_{\text{
 
 ### GLIDE Training
 
-![[pictures/mpl/12/Lecture12_Pg066_Glide_Training.png]]
+![[pictures/mpl/12/Lecture12_Pg066_Glide_Training.webp]]
 
 <p class="image-caption">Training GLIDE involves teaching it to denoise both with and without the text prompt.</p>
 
@@ -670,7 +670,7 @@ The difference between these two predictions becomes the direction that is later
 
 ### Classifier-Free Guidance (Ho & Salimans, 2022)
 
-![[pictures/mpl/12/Lecture12_Pg065_Classifier_Free_Guidance_Ho_Salimans_2022.png]]
+![[pictures/mpl/12/Lecture12_Pg065_Classifier_Free_Guidance_Ho_Salimans_2022.webp]]
 
 <p class="image-caption">Classifier-free guidance is basically just sliding between the conditional and unconditional predictions.</p>
 
@@ -701,7 +701,7 @@ eps_guided = eps_uncond + w * (eps_cond - eps_uncond)  # guided prediction
 
 ### GLIDE Editing Results
 
-![[pictures/mpl/12/Lecture12_Pg070_Glide_Editing_Results.png]]
+![[pictures/mpl/12/Lecture12_Pg070_Glide_Editing_Results.webp]]
 
 <p class="image-caption">Here are some cool examples of GLIDE doing its thing with text-guided edits and inpainting.</p>
 
@@ -722,7 +722,7 @@ Now that the diffusion pipeline is in place, the comparison to earlier generativ
 
 ### Variational Autoencoders (VAEs)
 
-![[pictures/mpl/12/Lecture12_Pg004_Variational_Autoencoders_Vaes.png]]
+![[pictures/mpl/12/Lecture12_Pg004_Variational_Autoencoders_Vaes.webp]]
 
 <p class="image-caption">The VAE setup: it's all about mapping data to that latent space and back.</p>
 
@@ -735,7 +735,7 @@ Now that the diffusion pipeline is in place, the comparison to earlier generativ
 
 ### Generative Adversarial Networks (GANs)
 
-![[pictures/mpl/12/Lecture12_Pg006_Generative_Adversarial_Networks_Gans.png]]
+![[pictures/mpl/12/Lecture12_Pg006_Generative_Adversarial_Networks_Gans.webp]]
 
 <p class="image-caption">Here's how GANs work - the Generator and Discriminator constantly trying to outsmart each other.</p>
 
@@ -776,7 +776,7 @@ Now that the diffusion pipeline is in place, the comparison to earlier generativ
 
 ### The Generative Trilemma
 
-![[pictures/mpl/12/Lecture12_Pg048_The_Generative_Trilemma.png]]
+![[pictures/mpl/12/Lecture12_Pg048_The_Generative_Trilemma.webp]]
 
 <p class="image-caption">The classic generative trilemma: you're always balancing quality, sampling speed, and diversity.</p>
 
@@ -803,7 +803,7 @@ Diffusion often offers strong quality and coverage, but usually sacrifices speed
 
 ## Are We Done? - Open Challenges
 
-![[pictures/mpl/12/Lecture12_Pg049_Are_We_Done_Open_Challenges.png]]
+![[pictures/mpl/12/Lecture12_Pg049_Are_We_Done_Open_Challenges.webp]]
 
 <p class="image-caption">A quick wrap-up of where we're still struggling with diffusion research.</p>
 
@@ -813,7 +813,7 @@ Diffusion often offers strong quality and coverage, but usually sacrifices speed
 
 ---
 
-![[pictures/mpl/12/Lecture12_Pg063_Text_Guided_Diffusion_Models.png]]
+![[pictures/mpl/12/Lecture12_Pg063_Text_Guided_Diffusion_Models.webp]]
 
 <p class="image-caption">This recap slide ties together text conditioning, latent diffusion, and guided generation for modern image models.</p>
 ## Summary

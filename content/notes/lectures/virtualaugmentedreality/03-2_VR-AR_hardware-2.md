@@ -17,7 +17,7 @@ AR display hardware decides how the real world and virtual content meet. Optical
 
 ## 1. Optical vs. Video See-Through
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg004_Optical_See_Through.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg004_Optical_See_Through.webp]]
 
 <p class="image-caption">Optical see-through displays combine virtual light with direct vision of the real world.</p>
 
@@ -28,7 +28,7 @@ AR display hardware decides how the real world and virtual content meet. Optical
 - virtual imagery can be delayed relative to the real world,
 - the display can mostly add light, so true black and hard occlusion are difficult.
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg006_Video_See_Through.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg006_Video_See_Through.webp]]
 
 <p class="image-caption">Video see-through captures the real world with cameras, combines it digitally, then displays the result.</p>
 
@@ -52,7 +52,7 @@ The lecture compares both types on four criteria:
 
 ## 2. Display Space Taxonomy
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg019_Display_Space_Taxonomy.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg019_Display_Space_Taxonomy.webp]]
 
 <p class="image-caption">Display spaces include head-mounted, hand-held, stationary, and spatial/projection-based displays.</p>
 
@@ -65,7 +65,7 @@ Display categories:
 
 ## 3. The Ideal Near-Eye AR Display
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg025_Perfect_Near_Eye_Display.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg025_Perfect_Near_Eye_Display.webp]]
 
 <p class="image-caption">The ideal near-eye AR display would be imperceptible, comfortable, high dynamic range, eye-limited, full-FOV, binocular, true-occlusion, and robustly tracked.</p>
 
@@ -83,7 +83,7 @@ Current systems satisfy only subsets of this list.
 
 ## 4. Spatial Augmented Reality
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg032_Spatial_AR.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg032_Spatial_AR.webp]]
 
 <p class="image-caption">Spatial AR projects virtual imagery onto physical surfaces instead of using a worn or hand-held display.</p>
 
@@ -93,11 +93,11 @@ Examples of stationary and spatial AR: desktop AR follows the eyeball-in-hand me
 
 ## 5. Multimodal Input Hardware
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg038_Multimodal_Devices.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg038_Multimodal_Devices.webp]]
 
 <p class="image-caption">VR/AR input hardware extends beyond vision and includes hands, haptics, locomotion devices, and other senses.</p>
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg040_Haptic_Gloves.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg040_Haptic_Gloves.webp]]
 
 <p class="image-caption">Haptic gloves and force-feedback devices try to close the gap between virtual contact and physical sensation.</p>
 
@@ -109,7 +109,7 @@ Input devices include:
 - treadmills and locomotion interfaces,
 - audio, wind, smell, and other sensory channels.
 
-![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg046_Other_Senses.png]]
+![[pictures/virtualaugmentedreality/03-2/Lecture03-2_Pg046_Other_Senses.webp]]
 
 <p class="image-caption">Other senses matter because presence is multisensory, not only visual.</p>
 

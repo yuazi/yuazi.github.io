@@ -25,7 +25,7 @@ date: 2026-10-31
 
 ## 1. Lernziele und Ablauf
 
-![[pictures/mitun/03b/Lecture03b_Pg008_Lernziele_Und_Ablauf.png]]
+![[pictures/mitun/03b/Lecture03b_Pg008_Lernziele_Und_Ablauf.webp]]
 
 <p class="image-caption">Lernziele des Workshops.</p>
 
@@ -33,7 +33,7 @@ Nach dem Workshop sollen Studierende Ziele und Prinzipien von DevOps erläutern,
 
 ### Begriffe rund um DevOps
 
-![[pictures/mitun/03b/Lecture03b_Pg009_Begriffe_Rund_Um_Devops.png]]
+![[pictures/mitun/03b/Lecture03b_Pg009_Begriffe_Rund_Um_Devops.webp]]
 
 <p class="image-caption">Tools, Methoden und Konzepte, die mit DevOps verbunden werden.</p>
 
@@ -41,13 +41,13 @@ Mit DevOps werden viele Begriffe verbunden: Continuous Integration (CI), Continu
 
 ## 2. Hands-on Teil 1: Wir bauen einen Uni-Campus
 
-![[pictures/mitun/03b/Lecture03b_Pg012_Hands_On_Teil_1_Wir_Bauen.png]]
+![[pictures/mitun/03b/Lecture03b_Pg012_Hands_On_Teil_1_Wir_Bauen.webp]]
 
 <p class="image-caption">Arbeitsanweisung für das Bauspiel.</p>
 
 OMM tritt als Auftraggeber auf, jedes Team ist Auftragnehmer und soll einen neuen Uni-Campus bauen. Ein Team besteht aus zwei Gruppen mit höchstens vier Personen: Abteilung 1 entwirft und konstruiert die Gebäude, Abteilung 2 stellt sie auf und verbindet sie. Das Konzept ist modular, Gebäude lassen sich getrennt bauen und einzeln ausliefern. Die Teams holen Material und Anforderungen ab, Ziel ist, die Anforderungen zu erfüllen. Abteilung 1 entspricht der Entwicklung, Abteilung 2 dem Betrieb.
 
-![[pictures/mitun/03b/Lecture03b_Pg014_Hands_On_Teil_1_Wir_Bauen.png]]
+![[pictures/mitun/03b/Lecture03b_Pg014_Hands_On_Teil_1_Wir_Bauen.webp]]
 
 <p class="image-caption">Reflexionsfragen nach dem ersten Durchlauf.</p>
 
@@ -57,7 +57,7 @@ In der ersten Reflexion bewerten die Teams ihre Zielerreichung und sammeln, was 
 
 ### Organisatorischer Wandel
 
-![[pictures/mitun/03b/Lecture03b_Pg016_Organisatorischer_Wandel.png]]
+![[pictures/mitun/03b/Lecture03b_Pg016_Organisatorischer_Wandel.webp]]
 
 <p class="image-caption">DevOps als organisatorischer Wandel (Alt u. a. 2017, Ebert u. a. 2016).</p>
 
@@ -65,7 +65,7 @@ Ebert u. a. (2016) definieren DevOps als Integration von Entwicklung und Betrieb
 
 ### DevOps über die gesamte Wertschöpfung
 
-![[pictures/mitun/03b/Lecture03b_Pg017_Devops_Ber_Die_Gesamte_Wertsch_Pfung.png]]
+![[pictures/mitun/03b/Lecture03b_Pg017_Devops_Ber_Die_Gesamte_Wertsch_Pfung.webp]]
 
 <p class="image-caption">Reichweite von agiler Entwicklung, CI, Continuous Delivery, Continuous Deployment und DevOps (Halstenberg u. a. 2020).</p>
 
@@ -73,7 +73,7 @@ Die Ansätze decken unterschiedlich viel der Kette ab. Agile Entwicklung reicht 
 
 ### Ziele
 
-![[pictures/mitun/03b/Lecture03b_Pg018_Vier_Ziele.png]]
+![[pictures/mitun/03b/Lecture03b_Pg018_Vier_Ziele.webp]]
 
 <p class="image-caption">Ziele von DevOps.</p>
 
@@ -88,7 +88,7 @@ Die Folie nennt das eine didaktische Zusammenfassung, keine abschließende Ziels
 
 ### Prinzipien
 
-![[pictures/mitun/03b/Lecture03b_Pg019_Prinzipien_Eisberg.png]]
+![[pictures/mitun/03b/Lecture03b_Pg019_Prinzipien_Eisberg.webp]]
 
 <p class="image-caption">Prinzipien von DevOps und die Eisberg-Metapher.</p>
 
@@ -96,7 +96,7 @@ Die Prinzipien sind Kollaboration und Integration, Automatisierung, Feedback-Sch
 
 ### Was DevOps nicht ist
 
-![[pictures/mitun/03b/Lecture03b_Pg020_Was_Devops_Ist_Und_Nicht_Ist.png]]
+![[pictures/mitun/03b/Lecture03b_Pg020_Was_Devops_Ist_Und_Nicht_Ist.webp]]
 
 <p class="image-caption">Abgrenzung von DevOps (Halstenberg u. a. 2020, Kim u. a. 2016).</p>
 
@@ -110,7 +110,7 @@ Nach Halstenberg u. a. (2020) und Kim u. a. (2016) räumt die Folie mit verbreit
 
 ### Drei Dimensionen des Kundenwerts
 
-![[pictures/mitun/03b/Lecture03b_Pg021_Drei_Dimensionen_Des_Kundenwerts.png]]
+![[pictures/mitun/03b/Lecture03b_Pg021_Drei_Dimensionen_Des_Kundenwerts.webp]]
 
 <p class="image-caption">Alle drei Dimensionen müssen erfüllt sein, damit für den Kunden zuverlässig Wert entsteht.</p>
 
@@ -118,7 +118,7 @@ Auf das Dreieck von Alt u. a. (2017) bezogen heißt das: Die agile Entwicklung s
 
 ## 4. Hands-on Teil 2
 
-![[pictures/mitun/03b/Lecture03b_Pg023_Hands_On_Teil_2.png]]
+![[pictures/mitun/03b/Lecture03b_Pg023_Hands_On_Teil_2.webp]]
 
 <p class="image-caption">Leitfragen für den zweiten Durchlauf.</p>
 
@@ -128,7 +128,7 @@ Vor dem zweiten Durchlauf diskutieren die Teams zehn Minuten die Prinzipien und 
 
 ### Die vier DORA-Metriken
 
-![[pictures/mitun/03b/Lecture03b_Pg027_Dora_Metriken.png]]
+![[pictures/mitun/03b/Lecture03b_Pg027_Dora_Metriken.webp]]
 
 <p class="image-caption">Die vier DORA-Metriken, übertragen auf das Campus-Bauspiel.</p>
 
@@ -148,7 +148,7 @@ Geschwindigkeit und Stabilität sind kein Widerspruch: Elite-Teams liefern häuf
 
 ### Herausforderungen bei OMM
 
-![[pictures/mitun/03b/Lecture03b_Pg028_Herausforderungen_Bei_Omm.png]]
+![[pictures/mitun/03b/Lecture03b_Pg028_Herausforderungen_Bei_Omm.webp]]
 
 <p class="image-caption">Herausforderungen aus dem Alltag von OMM.</p>
 
@@ -158,13 +158,13 @@ Die Folie ordnet jedem Problemfeld eine Antwort zu: Übergaben zwischen Dev und 
 
 ### Bezug zu den Wertschöpfungsketten
 
-![[pictures/mitun/03b/Lecture03b_Pg029_Bezug_Zu_Den_Wertsch_Pfungsketten.png]]
+![[pictures/mitun/03b/Lecture03b_Pg029_Bezug_Zu_Den_Wertsch_Pfungsketten.webp]]
 
 <p class="image-caption">Das Bauspiel entspricht der Wertschöpfungskette der IT-Projektdurchführung.</p>
 
 Von den Wertschöpfungsketten aus [[/notes/lectures/mitun/03-geschaeftsmodell|Kapitel 3]] (IT-Standardprodukte, IT-Produkt plus Service, IT-Projektbegründung, IT-Projektdurchführung, IT-Systemservices) entsprach das Bauspiel der IT-Projektdurchführung, mit Projektinitiierung, Projektsteuerung, Qualitätssicherung, Projektabschluss und Erfahrungssicherung als primären Aktivitäten.
 
-![[pictures/mitun/03b/Lecture03b_Pg030_Bezug_Zu_Den_Wertsch_Pfungsketten.png]]
+![[pictures/mitun/03b/Lecture03b_Pg030_Bezug_Zu_Den_Wertsch_Pfungsketten.webp]]
 
 <p class="image-caption">DevOps je nach Geschäftsmodell.</p>
 
@@ -172,25 +172,25 @@ Je nach Geschäftsmodell sieht DevOps anders aus, die Prinzipien bleiben dieselb
 
 ### DevOps-Tools entlang der Wertschöpfung
 
-![[pictures/mitun/03b/Lecture03b_Pg031_Devops_Toolkette.png]]
+![[pictures/mitun/03b/Lecture03b_Pg031_Devops_Toolkette.webp]]
 
 <p class="image-caption">Die DevOps-Toolkette von OMM entlang der Wertschöpfung (Überblick).</p>
 
 Für jede Phase der Kette zeigt OMM die eigene Toolkette. In der Planung nutzt OMM Jira, Gemini und einen selbst entwickelten Sales Co-Pilot, der Projektanfragen strukturiert und Angebote vorbereitet (ohne Folienbild, weil es interne Werkzeuge zeigt).
 
-![[pictures/mitun/03b/Lecture03b_Pg036_Devops_Tools_Entlang_Der_Wertsch_Pfung.png]]
+![[pictures/mitun/03b/Lecture03b_Pg036_Devops_Tools_Entlang_Der_Wertsch_Pfung.webp]]
 
 <p class="image-caption">Code: KI-Assistenz in der Entwicklungsumgebung (GitHub Copilot).</p>
 
 Beim Programmieren unterstützt ein KI-Assistent wie GitHub Copilot direkt in der Entwicklungsumgebung und erzeugt Komponenten nach Anweisung.
 
-![[pictures/mitun/03b/Lecture03b_Pg037_Devops_Tools_Entlang_Der_Wertsch_Pfung.png]]
+![[pictures/mitun/03b/Lecture03b_Pg037_Devops_Tools_Entlang_Der_Wertsch_Pfung.webp]]
 
 <p class="image-caption">Build bis Deploy: CI/CD-Pipeline in GitLab.</p>
 
 Von build bis deploy läuft alles über GitLab-Pipelines mit Stufen für Module, Repository-Checks, Tests, Schwachstellen- und Lizenzscans, Build und Deployment. Im Schritt integrate und test kommt ein KI-Review hinzu: Gemini kommentiert Merge Requests in GitLab, bewertet Architektur und Abhängigkeiten, lobt gelungene Teile, markiert kritische Sicherheitsprobleme und vergibt eine Qualitätsnote (ohne Folienbild, weil es einen internen Merge Request zeigt).
 
-![[pictures/mitun/03b/Lecture03b_Pg039_Devops_Tools_Entlang_Der_Wertsch_Pfung.png]]
+![[pictures/mitun/03b/Lecture03b_Pg039_Devops_Tools_Entlang_Der_Wertsch_Pfung.webp]]
 
 <p class="image-caption">Release bis Operate: die Infrastruktur-Toolkette.</p>
 
@@ -207,7 +207,7 @@ Für release, deploy und operate kombiniert OMM mehrere Werkzeuge:
 
 ### Tests, Container und Infrastructure as Code
 
-![[pictures/mitun/03b/Lecture03b_Pg032_Tests_Container_Iac.png]]
+![[pictures/mitun/03b/Lecture03b_Pg032_Tests_Container_Iac.webp]]
 
 <p class="image-caption">Was die Pipeline verlässlich macht.</p>
 
@@ -219,7 +219,7 @@ Für release, deploy und operate kombiniert OMM mehrere Werkzeuge:
 
 ## 6. KI im Software-Engineering
 
-![[pictures/mitun/03b/Lecture03b_Pg034_Ki_Als_Verstaerker.png]]
+![[pictures/mitun/03b/Lecture03b_Pg034_Ki_Als_Verstaerker.webp]]
 
 <p class="image-caption">Kernbefunde des DORA Reports 2025 und des State of DevOps Reports 2026.</p>
 
@@ -234,19 +234,19 @@ Der State of DevOps Report 2026 von Perforce kommt zu einem ähnlichen Schluss: 
 > [!note] Ergänzung aus dem DORA Report (außerhalb der Folien)
 > Laut Googles Zusammenfassung des Reports stieg die KI-Nutzung unter Softwareentwicklern auf 90 %, 14 Prozentpunkte mehr als im Vorjahr. Über 80 % sehen eine höhere Produktivität, 30 % vertrauen KI-generiertem Code wenig oder gar nicht. KI-Nutzung hängt inzwischen mit höherem Durchsatz zusammen, die Stabilität der Auslieferung verbessert sich aber nicht im gleichen Maß (Quelle: [Google, Inside our 2025 DORA report](https://blog.google/technology/developers/dora-report-2025/)).
 
-![[pictures/mitun/03b/Lecture03b_Pg035_Ki_Verschiebt_Engpaesse.png]]
+![[pictures/mitun/03b/Lecture03b_Pg035_Ki_Verschiebt_Engpaesse.webp]]
 
 <p class="image-caption">KI vervielfacht den Output in der Mitte des Prozesses.</p>
 
 KI kann Engpässe verschieben. Sie vervielfacht den Output bei der Implementierung, während die Kapazität für Test und Review gleich bleibt. Zwei Folgen: Die Spezifikation muss deutlich präziser sein, denn eine vage Spezifikation erzeugt falschen Code, nur schneller. Und ohne automatisierte Tests wird die Qualitätssicherung zum nachgelagerten Engpass. Aus DevOps-Sicht muss deshalb der ganze Fluss schneller werden, nicht nur ein Schritt.
 
-![[pictures/mitun/03b/Lecture03b_Pg036_Ki_Entlang_Des_Entwicklungszyklus.png]]
+![[pictures/mitun/03b/Lecture03b_Pg036_Ki_Entlang_Des_Entwicklungszyklus.webp]]
 
 <p class="image-caption">KI-Hebel in jeder Phase des Entwicklungszyklus bei OMM.</p>
 
 Jede Phase hat ihren KI-Hebel: Konzepte und frühe Prototypen in der Ideenphase, Konsistenz, Priorisierung und ein erster Implementierungsentwurf in der Planung, Codegenerierung und Datenabruf im Sprint, automatisierte Tests und Verifikation im Review, Bugs und TODOs aus Nutzerfeedback im Betrieb. Best Practices werden als Artefakt abgelegt, damit der KI-Agent sie in jeder Phase nutzen kann. Den größten Effekt hat das Zusammenspiel der Phasen.
 
-![[pictures/mitun/03b/Lecture03b_Pg037_Ki_Pipeline_Bei_Omm.png]]
+![[pictures/mitun/03b/Lecture03b_Pg037_Ki_Pipeline_Bei_Omm.webp]]
 
 <p class="image-caption">Die KI-Pipeline bei OMM mit menschlichen Gates.</p>
 
@@ -260,7 +260,7 @@ OMMs KI-Pipeline arbeitet mit kleinen Arbeitspaketen, automatisierten Prüfungen
 6. KI-Review-Loop, bis das definierte Qualitätsziel erreicht ist.
 7. Risiko-Routing: Bei niedrigem Risiko wird automatisch gemergt, sonst entscheidet ein Mensch.
 
-![[pictures/mitun/03b/Lecture03b_Pg038_Testcode_Waechst.png]]
+![[pictures/mitun/03b/Lecture03b_Pg038_Testcode_Waechst.webp]]
 
 <p class="image-caption">Zeilen Testcode je 100 Zeilen Produktivcode bei OMM, Ende 2025 und November 2026.</p>
 

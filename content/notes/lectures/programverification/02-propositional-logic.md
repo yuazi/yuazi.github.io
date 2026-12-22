@@ -19,7 +19,7 @@ date: 2026-04-09
 
 ## Introduction to Propositional Logic
 
-![[pictures/programverification/02/Lecture02_Pg030_Outline_Of_Propositional_Logic.png]]
+![[pictures/programverification/02/Lecture02_Pg030_Outline_Of_Propositional_Logic.webp]]
 
 Propositional logic (PL) is the foundation of program verification. We use it to describe the state of a program and the conditions that must hold at each point in the code.
 
@@ -27,7 +27,7 @@ Propositional logic (PL) is the foundation of program verification. We use it to
 
 ## Syntax of Propositional Logic
 
-![[pictures/programverification/02/Lecture02_Pg031_Syntax_Of_Propositional_Logic.png]]
+![[pictures/programverification/02/Lecture02_Pg031_Syntax_Of_Propositional_Logic.webp]]
 
 A PL formula is built from:
 
@@ -51,7 +51,7 @@ Example: $A \wedge B \vee C$ is $(A \wedge B) \vee C$.
 
 ## Semantics: What do formulas mean?
 
-![[pictures/programverification/02/Lecture02_Pg033_Semantics.png]]
+![[pictures/programverification/02/Lecture02_Pg033_Semantics.webp]]
 
 A **variable assignment** ($\rho$) maps every variable to a truth value (`true` or `false`).
 
@@ -65,13 +65,13 @@ A **variable assignment** ($\rho$) maps every variable to a truth value (`true` 
 
 ## Truth Tables
 
-![[pictures/programverification/02/Lecture02_Pg035_Truth_Tables.png]]
+![[pictures/programverification/02/Lecture02_Pg035_Truth_Tables.webp]]
 
 Truth tables are the "brute force" way to check logic. You list every possible combination of inputs and calculate the output.
 
 ### Example: Truth Table for $F_5$
 
-![[pictures/programverification/02/Lecture02_Pg036_Truth_Table_Example.png]]
+![[pictures/programverification/02/Lecture02_Pg036_Truth_Table_Example.webp]]
 
 Let $F_5: (P \to Q) \wedge (P \vee Q) \wedge \neg Q$.
 
@@ -90,7 +90,7 @@ Let $F_5: (P \to Q) \wedge (P \vee Q) \wedge \neg Q$.
 
 ## Using SMT Solvers (Z3) for SAT
 
-![[pictures/programverification/02/Lecture02_Pg038_Smt_Solvers_For_Sat.png]]
+![[pictures/programverification/02/Lecture02_Pg038_Smt_Solvers_For_Sat.webp]]
 
 Instead of truth tables, we use **SMT Solvers**. They use clever algorithms (like CDCL) to solve formulas with thousands of variables in milliseconds.
 
@@ -110,7 +110,7 @@ Example for $(P \to Q) \wedge (P \vee Q)$:
 
 ## Proof Systems: NPL
 
-![[pictures/programverification/02/Lecture02_Pg045_Proof_Rules_Of_Npl.png]]
+![[pictures/programverification/02/Lecture02_Pg045_Proof_Rules_Of_Npl.webp]]
 
 A **Proof System** is a set of rules for deriving implications $\Gamma \models F$ (meaning "if all formulas in $\Gamma$ are true, then $F$ must be true").
 
@@ -148,7 +148,7 @@ A formal proof is like a game of LEGO. You start with your base blocks (axioms) 
 
 ### Guide for Finding a Derivation
 
-![[pictures/programverification/02/Lecture02_Pg051_Guide_For_Proving_Implications.png]]
+![[pictures/programverification/02/Lecture02_Pg051_Guide_For_Proving_Implications.webp]]
 
 1.  **Start at the bottom**: Write the goal implication as the root of your tree.
 2.  **Look at the Top-Level Operator**: If the RHS is $F_1 \wedge F_2$, use ($I\wedge$) to split the problem.

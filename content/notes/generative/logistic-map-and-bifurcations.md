@@ -9,7 +9,7 @@ date: 2026-11-05
 
 The logistic map is one line, $x_{n+1}=rx_n(1-x_n)$, and it contains most of what is known about how order turns into chaos. As the parameter $r$ increases, a steady value splits into a 2-cycle, then 4, 8, 16 and so on, faster each time, until the behaviour stops repeating. The same sequence shows up in fluids, circuits and populations, and the ratio between successive splits is a universal constant.
 
-![[pictures/topics/generative/logistic-map-and-bifurcations.png]]
+![[pictures/topics/generative/logistic-map-and-bifurcations.webp]]
 
 <p class="image-caption">Turn up one knob and a single answer splits into two, then four, then chaos. Rendered for this page.</p>
 

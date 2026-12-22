@@ -25,13 +25,13 @@ date: 2026-12-16
 
 ## 1. Today's Lecture
 
-![[pictures/foundationmodels/09/Lecture09_Pg002_Learning_Objectives.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg002_Learning_Objectives.webp]]
 
 <p class="image-caption">Six learning objectives and the key idea: a deployed LLM is a model inside a program.</p>
 
 The deck calls this Text LMs Lecture 7 (Steffen Staab), the last text lecture; in these notes it is lecture 9, and references to other lectures below use the note numbers. The title slide says that these slides are no exam material, that their content was generated and not yet proofread, and that they should be read with moderated confidence in their accuracy. The numbers below were re-checked where the note says so.
 
-![[pictures/foundationmodels/09/Lecture09_Pg003_Six_Units.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg003_Six_Units.webp]]
 
 <p class="image-caption">Six units in about 90 minutes; Unit 3 on agents is the long one.</p>
 
@@ -52,7 +52,7 @@ Training happens once; inference happens billions of times.
 
 ### Prefill vs. Decode
 
-![[pictures/foundationmodels/09/Lecture09_Pg005_Prefill_Vs_Decode.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg005_Prefill_Vs_Decode.webp]]
 
 <p class="image-caption">Answering a prompt has two phases with different bottlenecks.</p>
 
@@ -65,7 +65,7 @@ The slide assumes one conversation at a time (batch size 1).
 
 ### Why Decode Waits for Memory
 
-![[pictures/foundationmodels/09/Lecture09_Pg006_Why_Decode_Waits_For_Memory.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg006_Why_Decode_Waits_For_Memory.webp]]
 
 <p class="image-caption">Llama 3 8B in bf16 on an H100: 16 GB to read per token, 4.8 ms, at most about 209 tokens per second.</p>
 
@@ -85,7 +85,7 @@ The 16 GFLOP take the H100 well under a millisecond, but the 16 GB take 4.8 ms t
 
 ### Batching: One Weight Read, Many Conversations
 
-![[pictures/foundationmodels/09/Lecture09_Pg007_Batching.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg007_Batching.webp]]
 
 <p class="image-caption">Throughput grows with the batch size: 205 tokens/s for one conversation, 6,450 for 64, 9,973 for 238, when the memory is full.</p>
 
@@ -93,7 +93,7 @@ If the weights have to be read anyway, the same read can serve many conversation
 
 ### Quantisation: Fewer Bytes per Weight
 
-![[pictures/foundationmodels/09/Lecture09_Pg008_Quantisation.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg008_Quantisation.webp]]
 
 <p class="image-caption">Decode speed is limited by bytes, so smaller numbers help directly.</p>
 
@@ -107,7 +107,7 @@ The slide's 4-bit format stores one scale per group of 128 weights, which is why
 
 ### Speculative Decoding: Guess, Then Check
 
-![[pictures/foundationmodels/09/Lecture09_Pg009_Speculative_Decoding.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg009_Speculative_Decoding.webp]]
 
 <p class="image-caption">A cheap draft model proposes four tokens; the large model checks all four in one pass.</p>
 
@@ -121,7 +121,7 @@ This round produced four tokens for one pass of the large model instead of one. 
 
 ### The Accept/Reject Rule, Worked Out
 
-![[pictures/foundationmodels/09/Lecture09_Pg010_Accept_Reject_Rule.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg010_Accept_Reject_Rule.webp]]
 
 <p class="image-caption">One position, three possible tokens: the final distribution equals the large model's.</p>
 
@@ -140,7 +140,7 @@ Check "cat": it is proposed and accepted with probability $0.4 \times 1$, and it
 
 ### How Much Faster?
 
-![[pictures/foundationmodels/09/Lecture09_Pg011_How_Much_Faster.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg011_How_Much_Faster.webp]]
 
 <p class="image-caption">With acceptance rate 0.8, four draft tokens and a draft cost of 0.05, the speed-up is about 2.8.</p>
 
@@ -160,7 +160,7 @@ The model's knowledge stops at its cutoff. Your documents don't.
 
 ### Why Retrieve?
 
-![[pictures/foundationmodels/09/Lecture09_Pg015_Why_Retrieve.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg015_Why_Retrieve.webp]]
 
 <p class="image-caption">Facts change faster than models are retrained.</p>
 
@@ -174,7 +174,7 @@ The model's knowledge stops at its cutoff. Your documents don't.
 
 ### The RAG Pipeline
 
-![[pictures/foundationmodels/09/Lecture09_Pg016_Rag_Pipeline.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg016_Rag_Pipeline.webp]]
 
 <p class="image-caption">Offline once per collection, online for every question.</p>
 
@@ -185,7 +185,7 @@ The LLM's weights stay fixed; only its prompt changes. Retriever and LLM are sep
 
 ### Retrieval by Similarity
 
-![[pictures/foundationmodels/09/Lecture09_Pg017_Retrieval_By_Similarity.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg017_Retrieval_By_Similarity.webp]]
 
 <p class="image-caption">Toy 3-d embeddings: the cafeteria chunk ranks second.</p>
 
@@ -206,7 +206,7 @@ The cafeteria chunk ranks second because it matches "opening hours", although it
 
 ### Words or Meaning? Sparse, Dense, Hybrid
 
-![[pictures/foundationmodels/09/Lecture09_Pg018_Sparse_Dense_Hybrid.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg018_Sparse_Dense_Hybrid.webp]]
 
 <p class="image-caption">Sparse retrieval finds exact strings, dense retrieval finds paraphrases.</p>
 
@@ -220,7 +220,7 @@ In practice one combines both: take candidates from sparse and dense search, the
 
 ### Where RAG Fails
 
-![[pictures/foundationmodels/09/Lecture09_Pg019_Where_Rag_Fails.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg019_Where_Rag_Fails.webp]]
 
 <p class="image-caption">Most errors happen before the model writes a word.</p>
 
@@ -235,7 +235,7 @@ Why not skip retrieval and put everything into a long context? A 1 M-token windo
 
 ### Our Work: RAG over a Knowledge Graph
 
-![[pictures/foundationmodels/09/Lecture09_Pg020_Rag_Over_A_Knowledge_Graph.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg020_Rag_Over_A_Knowledge_Graph.webp]]
 
 <p class="image-caption">A factory's configuration database as a graph: lines, machines, components, similar components.</p>
 
@@ -248,7 +248,7 @@ The question "Which working components can replace broken components on machines
 
 ### SCAIR: Schema First, Then Hop by Hop
 
-![[pictures/foundationmodels/09/Lecture09_Pg021_Scair_Schema_First.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg021_Scair_Schema_First.webp]]
 
 <p class="image-caption">Plan once with the graph schema, then search hop by hop, at most four hops.</p>
 
@@ -261,7 +261,7 @@ SCAIR is training-free: GPT-4.1-mini is only prompted. The start entity (line W5
 
 ### SCAIR: Results on the Factory Graph
 
-![[pictures/foundationmodels/09/Lecture09_Pg022_Scair_Results.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg022_Scair_Results.webp]]
 
 <p class="image-caption">Schema knowledge beats both generic agents and trained methods, at about three times ToG's LLM calls.</p>
 
@@ -279,7 +279,7 @@ SCAIR gains 19 accuracy points over ToG and 10 over the best trained method. Onl
 
 ### From One Search to Many
 
-![[pictures/foundationmodels/09/Lecture09_Pg023_From_One_Search_To_Many.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg023_From_One_Search_To_Many.webp]]
 
 <p class="image-caption">When the model decides what to search next, retrieval becomes an agent.</p>
 
@@ -295,7 +295,7 @@ An agent is a language model in a loop.
 
 ### Chat Model vs. Agent
 
-![[pictures/foundationmodels/09/Lecture09_Pg028_Chat_Model_Vs_Agent.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg028_Chat_Model_Vs_Agent.webp]]
 
 <p class="image-caption">Same model; the difference is the program around it.</p>
 
@@ -310,7 +310,7 @@ An agent is a language model in a loop.
 
 ### A Tool Call Is Text That a Program Runs
 
-![[pictures/foundationmodels/09/Lecture09_Pg029_Tool_Call.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg029_Tool_Call.webp]]
 
 <p class="image-caption">The model writes the call; a program runs it and appends the result as a "tool" turn.</p>
 
@@ -326,7 +326,7 @@ The model only writes text. A program, the harness, recognises the call, runs `g
 
 ### The Agent Loop
 
-![[pictures/foundationmodels/09/Lecture09_Pg030_Agent_Loop.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg030_Agent_Loop.webp]]
 
 <p class="image-caption">Think, act, observe, until the model writes a final answer.</p>
 
@@ -334,7 +334,7 @@ The loop after ReAct (Yao et al. 2023) has three steps: the model thinks (writes
 
 ### The Context Grows With Every Step
 
-![[pictures/foundationmodels/09/Lecture09_Pg031_Context_Grows.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg031_Context_Grows.webp]]
 
 <p class="image-caption">30 steps of 1,500 tokens on top of a 5,000-token prompt: the model reads 847,500 tokens in total.</p>
 
@@ -347,7 +347,7 @@ That is 17 times more tokens read than the final context holds, because every st
 
 ### Context Management and Memory
 
-![[pictures/foundationmodels/09/Lecture09_Pg032_Context_Management_And_Memory.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg032_Context_Management_And_Memory.webp]]
 
 <p class="image-caption">Four ways to decide what the agent keeps, and where.</p>
 
@@ -362,7 +362,7 @@ None of these changes the model's weights. All memory lives in text that is put 
 
 ### The Harness
 
-![[pictures/foundationmodels/09/Lecture09_Pg033_Harness.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg033_Harness.webp]]
 
 <p class="image-caption">Everything around the model that turns it into an agent.</p>
 
@@ -370,7 +370,7 @@ The harness is everything around the language model with its fixed weights: syst
 
 ### MCP: One Plug for Many Tools
 
-![[pictures/foundationmodels/09/Lecture09_Pg034_Mcp.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg034_Mcp.webp]]
 
 <p class="image-caption">An AI application with an MCP client talks to MCP servers for files, e-mail, databases and web search.</p>
 
@@ -378,7 +378,7 @@ The Model Context Protocol (MCP) is an open standard for connecting AI applicati
 
 ### Coding and Computer-Use Agents
 
-![[pictures/foundationmodels/09/Lecture09_Pg035_Coding_And_Computer_Use_Agents.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg035_Coding_And_Computer_Use_Agents.webp]]
 
 <p class="image-caption">Coding agents edit and test; computer-use agents look at screenshots and click.</p>
 
@@ -392,7 +392,7 @@ Coding agents work so well because tests give a checkable end state after every 
 
 ### Multi-Agent Systems
 
-![[pictures/foundationmodels/09/Lecture09_Pg036_Multi_Agent_Systems.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg036_Multi_Agent_Systems.webp]]
 
 <p class="image-caption">Several contexts instead of one long one.</p>
 
@@ -400,7 +400,7 @@ An orchestrator splits the task and starts sub-agents, each working in its own f
 
 ### Agentic RL: Training on Whole Tasks
 
-![[pictures/foundationmodels/09/Lecture09_Pg037_Agentic_Rl.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg037_Agentic_Rl.webp]]
 
 <p class="image-caption">Reinforcement learning over whole trajectories, with one reward at the end.</p>
 
@@ -419,7 +419,7 @@ In an agent loop, the harness executes the tool call and appends the result to t
 
 ### Our Work: FutureSim
 
-![[pictures/foundationmodels/09/Lecture09_Pg040_Futuresim.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg040_Futuresim.webp]]
 
 <p class="image-caption">FutureSim replays world events day by day to evaluate adaptive agents (Goel et al. 2026, NeurIPS).</p>
 
@@ -433,7 +433,7 @@ Forecasting suits this purpose because the answers are unknown to every model wh
 
 ### FutureSim: One Simulated Day
 
-![[pictures/foundationmodels/09/Lecture09_Pg041_Futuresim_One_Day.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg041_Futuresim_One_Day.webp]]
 
 <p class="image-caption">New articles arrive, the agent searches and updates its forecasts, questions resolve, the next day starts.</p>
 
@@ -441,7 +441,7 @@ Each simulated day runs the same cycle: the articles of day $t$ arrive, the agen
 
 ### Scoring a Forecast: The Brier Skill Score
 
-![[pictures/foundationmodels/09/Lecture09_Pg042_Brier_Skill_Score.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg042_Brier_Skill_Score.webp]]
 
 <p class="image-caption">The Brier skill score rewards confident correct forecasts and punishes confident wrong ones.</p>
 
@@ -460,7 +460,7 @@ Not answering scores 0, so a wrong confident forecast is worse than none.
 
 ### FutureSim: How Much Does Search Help?
 
-![[pictures/foundationmodels/09/Lecture09_Pg043_Futuresim_Search.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg043_Futuresim_Search.webp]]
 
 <p class="image-caption">GPT 5.5 in Codex at maximum reasoning effort, accuracy on the last simulated day.</p>
 
@@ -474,7 +474,7 @@ Updating step by step over months therefore loses accuracy compared with asking 
 
 ### FutureSim: What Frontier Agents Get Wrong
 
-![[pictures/foundationmodels/09/Lecture09_Pg044_Futuresim_Failures.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg044_Futuresim_Failures.webp]]
 
 <p class="image-caption">Failure modes of frontier agents in FutureSim (Goel et al. 2026, §4.2–4.3).</p>
 
@@ -503,7 +503,7 @@ Everything in the context can give orders.
 
 ### Direct vs. Indirect Prompt Injection
 
-![[pictures/foundationmodels/09/Lecture09_Pg049_Direct_Vs_Indirect_Injection.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg049_Direct_Vs_Indirect_Injection.webp]]
 
 <p class="image-caption">In a direct injection the user attacks; in an indirect one the content does.</p>
 
@@ -517,7 +517,7 @@ It works because the model sees one token sequence. The chat template marks who 
 
 ### An Injection, Step by Step
 
-![[pictures/foundationmodels/09/Lecture09_Pg050_Injection_Step_By_Step.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg050_Injection_Step_By_Step.webp]]
 
 <p class="image-caption">The agent fetches the attack itself, with the user's permissions.</p>
 
@@ -533,7 +533,7 @@ On the slide, blue marks the user, purple text written by an outsider and delive
 
 ### The Lethal Trifecta
 
-![[pictures/foundationmodels/09/Lecture09_Pg051_Lethal_Trifecta.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg051_Lethal_Trifecta.webp]]
 
 <p class="image-caption">Private data, untrusted content and a way to send data out (Willison 2025).</p>
 
@@ -547,7 +547,7 @@ An agent with all three can leak your data through an injection. Remove one leg,
 
 ### Defences: Inside and Outside the Model
 
-![[pictures/foundationmodels/09/Lecture09_Pg052_Defences.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg052_Defences.webp]]
 
 <p class="image-caption">Security moves from the weights into the harness.</p>
 
@@ -573,7 +573,7 @@ An agent benchmark checks the end state, not the words.
 
 ### How Agent Benchmarks Work
 
-![[pictures/foundationmodels/09/Lecture09_Pg056_Agent_Benchmarks.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg056_Agent_Benchmarks.webp]]
 
 <p class="image-caption">Goal in plain language, an environment, many steps, a grader that checks the final state.</p>
 
@@ -589,7 +589,7 @@ Many paths are allowed and only the result counts, like a verifiable reward in [
 
 ### Benchmarks Age Fast
 
-![[pictures/foundationmodels/09/Lecture09_Pg057_Benchmarks_Age_Fast.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg057_Benchmarks_Age_Fast.webp]]
 
 <p class="image-caption">Saturation, contamination and broken graders.</p>
 
@@ -605,7 +605,7 @@ The slide's example: OpenAI stopped reporting SWE-bench Verified in February 202
 
 ### A Score Is Model + Harness + Budget
 
-![[pictures/foundationmodels/09/Lecture09_Pg058_Score_Model_Harness_Budget.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg058_Score_Model_Harness_Budget.webp]]
 
 <p class="image-caption">Two agents can only be compared at the same budget, or with the cost shown next to the score.</p>
 
@@ -616,7 +616,7 @@ The slide's example: OpenAI stopped reporting SWE-bench Verified in February 202
 
 ### Reliability: At Least Once, or Every Time?
 
-![[pictures/foundationmodels/09/Lecture09_Pg059_Pass_At_K_Vs_Pass_Hat_K.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg059_Pass_At_K_Vs_Pass_Hat_K.webp]]
 
 <p class="image-caption">With p = 0.7 and k = 8 tries, pass@k is 0.9999 and pass^k is 0.058.</p>
 
@@ -639,7 +639,7 @@ From counting words to agents that act.
 
 ### The Life Cycle of an LLM
 
-![[pictures/foundationmodels/09/Lecture09_Pg063_Life_Cycle.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg063_Life_Cycle.webp]]
 
 <p class="image-caption">Seven text lectures, each with its own evaluation.</p>
 
@@ -657,7 +657,7 @@ One idea runs through all seven: predict the next token. Everything else decides
 
 ### Open Problems
 
-![[pictures/foundationmodels/09/Lecture09_Pg064_Open_Problems.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg064_Open_Problems.webp]]
 
 <p class="image-caption">Open problems and where the course met them.</p>
 
@@ -672,7 +672,7 @@ One idea runs through all seven: predict the next token. Everything else decides
 
 ### Beyond Text
 
-![[pictures/foundationmodels/09/Lecture09_Pg065_Beyond_Text.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg065_Beyond_Text.webp]]
 
 <p class="image-caption">The same recipe applied to other kinds of data.</p>
 
@@ -680,7 +680,7 @@ The following lectures apply the same recipe to other kinds of data: images (vis
 
 ## 8. Recap
 
-![[pictures/foundationmodels/09/Lecture09_Pg067_Recap.png]]
+![[pictures/foundationmodels/09/Lecture09_Pg067_Recap.webp]]
 
 <p class="image-caption">Six ideas to keep.</p>
 

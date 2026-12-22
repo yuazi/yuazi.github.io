@@ -21,7 +21,7 @@ date: 2026-12-17
 
 ## 1. Ein Skalenwert setzt Itemzuordnung, Polung und Fehlwertregel voraus
 
-![[pictures/appliedmarketresearch/05/Lecture05_Pg042_Skalenwert.png]]
+![[pictures/appliedmarketresearch/05/Lecture05_Pg042_Skalenwert.webp]]
 
 <p class="image-caption">Vier Schritte vom Konstrukt zum Skalenwert.</p>
 
@@ -34,7 +34,7 @@ Die Zahl der erforderlichen Items ist Teil der Definition des Scores. Eine ander
 
 ## 2. Ein negativ formuliertes Item wird vor dem Mitteln umgepolt
 
-![[pictures/appliedmarketresearch/05/Lecture05_Pg043_Umpolen.png]]
+![[pictures/appliedmarketresearch/05/Lecture05_Pg043_Umpolen.webp]]
 
 <p class="image-caption">Zwei positiv und ein negativ formuliertes Item; der Score nach dem Umpolen.</p>
 
@@ -48,7 +48,7 @@ Score $= (4 + 4 + 3) / 3 = 3{,}67$. Ohne Umpolen ergäbe sich $(4 + 4 + 5) / 3 =
 
 ## 3. Cronbachs Alpha beschreibt die interne Konsistenz
 
-![[pictures/appliedmarketresearch/05/Lecture05_Pg044_Cronbachs_Alpha.png]]
+![[pictures/appliedmarketresearch/05/Lecture05_Pg044_Cronbachs_Alpha.webp]]
 
 <p class="image-caption">Formel für Cronbachs Alpha und ein Lehrwert aus simulierten Daten.</p>
 
@@ -61,7 +61,7 @@ Dabei ist $k$ die Anzahl der Items, $\sum s_i^2$ die Summe der Itemvarianzen und
 
 ## 4. Die korrigierte Item-Gesamtwert-Korrelation prüft ein Item gegen die übrigen
 
-![[pictures/appliedmarketresearch/05/Lecture05_Pg045_Item_Gesamtwert_Korrelation.png]]
+![[pictures/appliedmarketresearch/05/Lecture05_Pg045_Item_Gesamtwert_Korrelation.webp]]
 
 <p class="image-caption">Item A wird mit dem Gesamtwert aus B und C korreliert.</p>
 
@@ -71,7 +71,7 @@ Ein auffälliger Wert gibt Anlass, vier Dinge zu prüfen: die Polung, die Formul
 
 ## 5. Validität begründet, was ein Score aussagen darf
 
-![[pictures/appliedmarketresearch/05/Lecture05_Pg046_Validitaet.png]]
+![[pictures/appliedmarketresearch/05/Lecture05_Pg046_Validitaet.webp]]
 
 <p class="image-caption">Vier Arten von Validität mit Leitfrage und Beispiel.</p>
 

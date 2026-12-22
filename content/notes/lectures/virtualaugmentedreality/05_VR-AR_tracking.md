@@ -19,7 +19,7 @@ date: 2026-05-12
 
 ## 1. Tracking, Calibration, and Registration
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg004_Tracking_Calibration_Registration.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg004_Tracking_Calibration_Registration.webp]]
 
 <p class="image-caption">Registration aligns spatial properties, calibration adjusts measurements offline, and tracking estimates pose in real time.</p>
 
@@ -35,13 +35,13 @@ Tracking examples from the lecture include head tracking, controller tracking, a
 
 ## 2. Coordinate Systems and Frames of Reference
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg005_Coordinate_Systems.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg005_Coordinate_Systems.webp]]
 
 <p class="image-caption">Coordinate systems distinguish local object coordinates, world coordinates, display coordinates, and sensor-related coordinate frames.</p>
 
 Coordinate systems are the bookkeeping layer of tracking. A tracked object may have local coordinates, but the application needs to know its pose relative to the world, the user's head, the display, or another object. Tracking therefore produces transformations between coordinate systems.
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg010_Degrees_Of_Freedom.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg010_Degrees_Of_Freedom.webp]]
 
 <p class="image-caption">Full tracking requires six degrees of freedom: three positional dimensions and three rotational dimensions.</p>
 
@@ -59,7 +59,7 @@ Frames of reference determine what an augmentation is stable relative to:
 
 ## 3. Measurement Coordinates, Phenomena, and Principles
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg007_Measurement_Coordinates.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg007_Measurement_Coordinates.webp]]
 
 <p class="image-caption">Measurement coordinates distinguish global and local measurements, with different workspace and precision implications.</p>
 
@@ -77,7 +77,7 @@ Geometric measurement examples:
 
 ## 4. Outside-In vs. Inside-Out Tracking
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg013_Outside_In_Inside_Out.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg013_Outside_In_Inside_Out.webp]]
 
 <p class="image-caption">Outside-in tracking uses stationary sensors observing mobile objects; inside-out tracking puts sensors on the mobile device observing the world.</p>
 
@@ -93,7 +93,7 @@ Signal sources can be passive or active:
 
 ## 5. Measurement Error and Temporal Behavior
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg015_Measurement_Error.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg015_Measurement_Error.webp]]
 
 <p class="image-caption">Measurement quality is described by accuracy, precision, noise, jitter, drift, latency, and update rate.</p>
 
@@ -110,7 +110,7 @@ These are independent. A sensor can be precise but inaccurate, low-latency but n
 
 ## 6. Stationary and Mobile Tracking Systems
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg017_Stationary_Tracking_Systems.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg017_Stationary_Tracking_Systems.webp]]
 
 <p class="image-caption">Stationary tracking systems in the lecture include mechanical, electromagnetic, and ultrasonic tracking.</p>
 
@@ -132,7 +132,7 @@ Mobile sensors:
 
 ## 7. Optical Tracking
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg029_Optical_Tracking.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg029_Optical_Tracking.webp]]
 
 <p class="image-caption">Optical tracking uses cameras, model-based or model-free tracking, and passive or active illumination.</p>
 
@@ -143,7 +143,7 @@ Optical tracking matters because cameras are cheap and powerful. The lecture dis
 - **Passive illumination**: uses natural or existing light.
 - **Active illumination**: adds controlled light, such as infrared.
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg035_Markers_Natural_Features.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg035_Markers_Natural_Features.webp]]
 
 <p class="image-caption">Fiducial markers are artificial tracking targets; natural features use salient points in the environment.</p>
 
@@ -159,7 +159,7 @@ Natural feature tracking detects salient interest points that are easy to find a
 
 ## 8. Sensor Fusion
 
-![[pictures/virtualaugmentedreality/05/Lecture05_Pg041_Sensor_Fusion.png]]
+![[pictures/virtualaugmentedreality/05/Lecture05_Pg041_Sensor_Fusion.webp]]
 
 <p class="image-caption">Sensor fusion combines multiple sensors, such as cameras, inertial sensors, GPS, magnetometers, and wireless signals.</p>
 

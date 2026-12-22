@@ -25,7 +25,7 @@ date: 2026-12-17
 
 ## 1. Befragungen erfassen standardisierte Selbstauskünfte
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg022_Befragungen.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg022_Befragungen.webp]]
 
 <p class="image-caption">Eine erlebte Hürde als Selbstauskunft und ein beobachteter Abbruch im Buchungslog ergeben einen gemeinsamen Befund.</p>
 
@@ -38,7 +38,7 @@ Erst zusammen ergeben beide einen Befund: Die Abholzeit ist eine Hürde, die Per
 
 ## 2. Wer soll beschrieben werden und wer antwortet tatsächlich?
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg023_Population_Bis_Gueltige_Faelle.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg023_Population_Bis_Gueltige_Faelle.webp]]
 
 <p class="image-caption">Von der Zielpopulation über Auswahlrahmen, Auswahl und Einladung und die erreichte Stichprobe zu den gültigen Fällen.</p>
 
@@ -54,7 +54,7 @@ Jeder dieser Verluste bestimmt mit, welche Personen am Ende in den Daten stehen.
 
 ## 3. Zufallsauswahl und freiwillige Teilnahme
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg024_Auswahlverfahren.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg024_Auswahlverfahren.webp]]
 
 <p class="image-caption">Vier Formen der Zufallsauswahl und andere Auswahlwege.</p>
 
@@ -69,7 +69,7 @@ Andere Auswahlwege beruhen auf Gelegenheit, Freiwilligkeit oder Quoten, etwa ein
 
 ## 4. Die kleine Teilgruppe kann die Präzision bestimmen
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg025_Kleine_Teilgruppe.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg025_Kleine_Teilgruppe.webp]]
 
 <p class="image-caption">200 Einladungen, 80 Antworten, 72 gültige Fragebögen: 60 regelmäßige und 12 gelegentliche Nutzende am Campus.</p>
 
@@ -77,7 +77,7 @@ Von 200 Eingeladenen antworten 80, ein Rücklauf von 40 %. Gültig sind 72 Frage
 
 ## 5. Der Fragebogen führt Menschen durch eine Messung
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg026_Fragebogenaufbau.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg026_Fragebogenaufbau.webp]]
 
 <p class="image-caption">Aufbau eines Fragebogens und ein Reihenfolgeeffekt im Hauptteil.</p>
 
@@ -87,7 +87,7 @@ Die Reihenfolge der Fragen beeinflusst die Antworten. Fragt man zuerst "Wie wich
 
 ## 6. Gute Items erfassen jeweils einen klaren Inhalt
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg027_Gute_Items.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg027_Gute_Items.webp]]
 
 <p class="image-caption">Zwei typische Itemfehler und ihre Überarbeitung.</p>
 
@@ -100,7 +100,7 @@ Beim ersten Fehler weiß man nicht, worauf sich eine Antwort bezieht: auf den Pr
 
 ## 7. Das Skalenniveau bestimmt, was Zahlen bedeuten
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg028_Skalenniveau.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg028_Skalenniveau.webp]]
 
 <p class="image-caption">Nominal, ordinal, intervall und verhältnis mit Beispiel und zulässiger Aussage.</p>
 
@@ -115,7 +115,7 @@ Bei 0 °C ist keine Temperatur "nicht vorhanden", deshalb ist 20 °C nicht doppe
 
 ## 8. Ein Messmodell legt fest, was Items gemeinsam erfassen
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg029_Reflektiv_Und_Formativ.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg029_Reflektiv_Und_Formativ.webp]]
 
 <p class="image-caption">Reflektive Messung der Einstellung und formativer Index der Zugangshürden.</p>
 
@@ -126,7 +126,7 @@ Die Richtung der Beziehung entscheidet, wie man Items interpretiert und prüft. 
 
 ## 9. Übersetzen heißt, die Bedeutung eines Items zu erhalten
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg030_Uebersetzung.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg030_Uebersetzung.webp]]
 
 <p class="image-caption">Eine Übersetzung, die das Konstrukt wechselt, und der Prüfpfad vom Original zur Erhebung.</p>
 
@@ -134,7 +134,7 @@ Eine Übersetzung kann unbemerkt das Konstrukt wechseln. Fragt das Original nach
 
 ## 10. Pretest und Pilot prüfen verschiedene Ebenen
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg031_Pretest_Und_Pilot.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg031_Pretest_Und_Pilot.webp]]
 
 <p class="image-caption">Der Pretest prüft einzelne Fragen, der Pilot den ganzen Weg bis zum Datenexport.</p>
 
@@ -145,7 +145,7 @@ Das Beispiel auf der Folie zeigt, warum beides nötig ist: Im Pilot erscheint ei
 
 ## 11. Historischer Sharing-Fall
 
-![[pictures/appliedmarketresearch/03/Lecture03_Pg032_Sharing_Fall.png]]
+![[pictures/appliedmarketresearch/03/Lecture03_Pg032_Sharing_Fall.webp]]
 
 <p class="image-caption">Nutzung und Motive getrennt messen (Vorjahresmaterial 2025/26, Folien 120–122).</p>
 

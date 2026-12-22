@@ -19,7 +19,7 @@ date: 2026-10-27
 
 ## 1. Course Contents
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg002_Course_Contents.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg002_Course_Contents.webp]]
 
 <p class="image-caption">The sixteen parts of the course, from aim and structure to model distribution with DataOps and MLOps.</p>
 
@@ -44,7 +44,7 @@ The course has sixteen parts:
 
 ## 2. The Course in the WI1 Curriculum
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg004_The_Course_In_The_Wi1_Curriculum.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg004_The_Course_In_The_Wi1_Curriculum.webp]]
 
 <p class="image-caption">Data Science for Business Data next to Applied AI and Strategisches Daten- und Informationsmanagement, with AI4IoT and the seminar.</p>
 
@@ -60,7 +60,7 @@ AI4IoT runs in the winter term with a poster on data and AI solutions for IoT ap
 
 ### Discriminative and Generative AI
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg005_Discriminative_And_Generative_Ai.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg005_Discriminative_And_Generative_Ai.webp]]
 
 <p class="image-caption">Discriminative AI here, generative AI in Applied AI, following Weisz, Muller, He and Houde.</p>
 
@@ -68,7 +68,7 @@ The split between this course and Applied AI follows the distinction by Weisz, M
 
 ## 3. Aim of the Course
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg006_Aim_Of_The_Course.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg006_Aim_Of_The_Course.webp]]
 
 <p class="image-caption">The course objective: discuss for a given process context whether and how data science and ML can be applied.</p>
 
@@ -85,7 +85,7 @@ The focus is discriminative AI, the prediction of values and classes. Generative
 
 ## 4. Teaching Approach
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg007_Teaching_Approach.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg007_Teaching_Approach.webp]]
 
 <p class="image-caption">Practical exercises in Python on realistic data, this term from a water management case.</p>
 
@@ -95,7 +95,7 @@ As a special feature in the winter term 2026/27, the exercise data comes from a 
 
 ## 5. Key Questions
 
-![[pictures/datasciencebusinessdata/01/Lecture01_Pg008_Key_Questions.png]]
+![[pictures/datasciencebusinessdata/01/Lecture01_Pg008_Key_Questions.webp]]
 
 <p class="image-caption">The guiding questions of the course, ending with ML in the age of generative AI and LLMs.</p>
 

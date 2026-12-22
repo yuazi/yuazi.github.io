@@ -9,7 +9,7 @@ date: 2026-11-05
 
 Random numbers per pixel give static. Noise functions give randomness that is smooth: nearby inputs give nearby outputs, but the pattern never repeats in an obvious way. They drive clouds, terrain, flow fields, wobble on a camera, and most of what looks organic in a TouchDesigner or GLSL patch. The ideas are few: a lattice of random values, a smooth interpolation curve, and layering at several scales.
 
-![[pictures/topics/generative/noise-functions.png]]
+![[pictures/topics/generative/noise-functions.webp]]
 
 <p class="image-caption">Smooth randomness: like hills and clouds, never a jumble of pixels. Image: Lord Belbury, CC0, via <a href="https://commons.wikimedia.org/wiki/File:Perlin_noise_example.png">Wikimedia Commons</a>.</p>
 
@@ -22,7 +22,7 @@ Random numbers per pixel give static. Noise functions give randomness that is sm
 
 ## 1. Value Noise vs Gradient Noise
 
-![[pictures/topics/generative/noise-value-vs-perlin.png]]
+![[pictures/topics/generative/noise-value-vs-perlin.webp]]
 
 <p class="image-caption">Left: random heights blended together look blocky. Right: random slopes blended together look like smooth hills. Rendered from the equations on this page.</p>
 
@@ -60,7 +60,7 @@ The input is skewed onto the simplex grid with factors $F_2=(\sqrt3-1)/2\approx0
 
 ## 4. Fractal Brownian Motion (fBm)
 
-![[pictures/topics/generative/noise-fbm-octaves.png]]
+![[pictures/topics/generative/noise-fbm-octaves.webp]]
 
 <p class="image-caption">Stack smaller and smaller bumps on top of big ones and flat hills turn into mountains with rocky detail. Rendered from the equations on this page.</p>
 
@@ -93,7 +93,7 @@ The sine hash is the usual quick choice, but its precision differs between GPUs,
 
 ## 5. Domain Warping
 
-![[pictures/topics/generative/noise-domain-warp.png]]
+![[pictures/topics/generative/noise-domain-warp.webp]]
 
 <p class="image-caption">Push the noise around with more noise and it starts to look like marble or smoke. Rendered from the equations on this page.</p>
 

@@ -23,7 +23,7 @@ date: 2026-12-17
 
 ## 1. Eine Zeile kann eine Person oder eine Messung sein
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg034_Breite_Und_Lange_Daten.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg034_Breite_Und_Lange_Daten.webp]]
 
 <p class="image-caption">Dieselben Werte im breiten und im langen Format.</p>
 
@@ -49,7 +49,7 @@ Die Leihabsicht wird auf einer Skala von 1 bis 7 gemessen. Im langen Format erh�
 
 ## 2. Der Kodierplan übersetzt Spalten in fachliche Variablen
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg035_Kodierplan.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg035_Kodierplan.webp]]
 
 <p class="image-caption">Kodierplan mit Name, Bedeutung, Typ, zulässigen Werten und Fehlcode, dazu die Import-Kontrolle.</p>
 
@@ -63,7 +63,7 @@ Beim Import prüft man fünf Dinge: Trennzeichen, Dezimalzeichen, Kopfzeile, Dim
 
 ## 3. Ein Fehlcode kann eine Kennzahl verfälschen
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg036_Fehlcode.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg036_Fehlcode.webp]]
 
 <p class="image-caption">Derselbe Mittelwert einmal mit −99 als Zahl, einmal mit −99 als fehlendem Wert.</p>
 
@@ -76,7 +76,7 @@ Der Fehlcode liegt außerhalb jeder gültigen Antwort. −30,33 ist auf einer Sk
 
 ## 4. Der Fallfluss gehört zur Auswertung
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg037_Fallfluss.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg037_Fallfluss.webp]]
 
 <p class="image-caption">Von 18 Rohzeilen zu 16 gültigen Fällen für die Leihabsicht und 15 für die Einstellung.</p>
 
@@ -91,7 +91,7 @@ Das fehlende Einzelitem betrifft nur den Einstellungswert. Deshalb hat die Leiha
 
 ## 5. Ein Anteil braucht den passenden Nenner
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg038_Anteile_Und_Nenner.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg038_Anteile_Und_Nenner.webp]]
 
 <p class="image-caption">Zwei Anteile mit verschiedenen Nennern.</p>
 
@@ -102,7 +102,7 @@ Der Nenner ist jeweils die Zahl der Personen mit gültiger Antwort auf genau die
 
 ## 6. Gleiche Mittelwerte können verschiedene Verteilungen verdecken
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg039_Mittelwert_Und_Streuung.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg039_Mittelwert_Und_Streuung.webp]]
 
 <p class="image-caption">Zwei Gruppen mit Mittelwert 4, aber sehr unterschiedlicher Streuung.</p>
 
@@ -115,7 +115,7 @@ In Gruppe A sind alle unentschieden. In Gruppe B reicht die Spanne von klarer Ab
 
 ## 7. Ein Korrelationswert braucht das Muster der Daten
 
-![[pictures/appliedmarketresearch/04/Lecture04_Pg040_Korrelation.png]]
+![[pictures/appliedmarketresearch/04/Lecture04_Pg040_Korrelation.webp]]
 
 <p class="image-caption">Ein positiver linearer Verlauf und eine symmetrische U-Form, schematisch ohne Koeffizienten.</p>
 

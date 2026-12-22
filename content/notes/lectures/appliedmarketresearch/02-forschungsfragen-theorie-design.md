@@ -24,7 +24,7 @@ date: 2026-12-17
 
 ## 1. Eine Forschungsfrage begrenzt, welche Evidenz gebraucht wird
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg012_Forschungsfrage_Und_Evidenz.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg012_Forschungsfrage_Und_Evidenz.webp]]
 
 <p class="image-caption">Vom Marktproblem zur Schlussfolgerung, mit einem Instrumententest, der zur Messung zurückführt.</p>
 
@@ -34,7 +34,7 @@ Eine präzise Frage nennt den **Gegenstand**, die **Population** und gegebenenfa
 
 ## 2. Der Campus-Verleih braucht zwei Arten von Evidenz
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg013_Campus_Verleih_Zwei_Evidenzarten.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg013_Campus_Verleih_Zwei_Evidenzarten.webp]]
 
 <p class="image-caption">Fiktives Marktbeispiel: eine Befragung zu Motiven und Barrieren und ein Experiment zur Leihabsicht.</p>
 
@@ -45,7 +45,7 @@ Im fiktiven Beispiel bietet der Campus-Verleih Geräte für drei Tage kostenfrei
 
 ## 3. Das Erkenntnisziel bestimmt die passende Frage
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg014_Erkenntnisziele.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg014_Erkenntnisziele.webp]]
 
 <p class="image-caption">Fünf Erkenntnisziele mit Beispielfrage und passender Evidenz.</p>
 
@@ -61,7 +61,7 @@ Die Ziele bauen oft aufeinander auf: Erst findet man Hürden, dann zählt man si
 
 ## 4. Literatur nach Frage, Methode und Befund lesen
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg015_Literatur_Lesen.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg015_Literatur_Lesen.webp]]
 
 <p class="image-caption">Leitfragen je Abschnitt einer Studie und was man für den eigenen Fall übernimmt.</p>
 
@@ -74,7 +74,7 @@ Die Ziele bauen oft aufeinander auf: Erst findet man Hürden, dann zählt man si
 
 ## 5. Theorie erklärt, die Hypothese sagt einen Vergleich voraus
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg016_Theorie_Und_Hypothese.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg016_Theorie_Und_Hypothese.webp]]
 
 <p class="image-caption">Annahme, Bezugsrahmen mit Konstrukten und gerichtete Hypothese.</p>
 
@@ -90,7 +90,7 @@ Die Hypothese ist gerichtet. Gleich große Unterschiede in beiden Situationen w�
 
 ## 6. Datenquellen und Forschungsstrategien ergänzen sich
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg017_Datenquellen.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg017_Datenquellen.webp]]
 
 <p class="image-caption">Fünf Fragen, fünf Datenquellen, primär und sekundär.</p>
 
@@ -106,7 +106,7 @@ Die Hypothese ist gerichtet. Gleich große Unterschiede in beiden Situationen w�
 
 ## 7. Der Nenner hängt von Einheit und Zeitraum ab
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg018_Untersuchungseinheit_Und_Zeit.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg018_Untersuchungseinheit_Und_Zeit.webp]]
 
 <p class="image-caption">Untersuchungseinheiten, zwei Ebenen in denselben Daten, Querschnitt und Längsschnitt.</p>
 
@@ -116,7 +116,7 @@ Auch die Zeit gehört zur Einheit. Ein **Querschnitt** vergleicht zu einem Zeitp
 
 ## 8. Variablenrollen folgen aus der Forschungsfrage
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg019_Variablenrollen.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg019_Variablenrollen.webp]]
 
 <p class="image-caption">Zielgröße, Einflussgröße, Moderator, möglicher Mediator und mögliche Kovariate im Campus-Beispiel.</p>
 
@@ -132,7 +132,7 @@ Auch die Zeit gehört zur Einheit. Ein **Querschnitt** vergleicht zu einem Zeitp
 
 ## 9. Ethik betrifft Erhebung, Zugriff und Berichterstattung
 
-![[pictures/appliedmarketresearch/02/Lecture02_Pg020_Ethik.png]]
+![[pictures/appliedmarketresearch/02/Lecture02_Pg020_Ethik.webp]]
 
 <p class="image-caption">Ethische Pflichten vor der Erhebung, bei der Erhebung und im Bericht, jeweils mit einer konkreten Entscheidung.</p>
 

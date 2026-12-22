@@ -25,7 +25,7 @@ date: 2026-11-02
 
 ## 1. Classification
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg003_Classification.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg003_Classification.webp]]
 
 <p class="image-caption">Han and Kamber's definition of classification and typical business applications.</p>
 
@@ -35,7 +35,7 @@ Business applications include customer classification in marketing, product clas
 
 ### Methods
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg004_Classification_Methods.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg004_Classification_Methods.webp]]
 
 <p class="image-caption">The classification methods of the chapter. Several are usually trained in parallel.</p>
 
@@ -47,7 +47,7 @@ The common approach is to apply several methods and method variants in parallel,
 
 ### The Confusion Matrix
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg005_Performance_Metrics_Confusion_Matrix.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg005_Performance_Metrics_Confusion_Matrix.webp]]
 
 <p class="image-caption">The confusion matrix of a binary classifier. False positives are type I (alpha) errors, false negatives type II (beta) errors.</p>
 
@@ -60,7 +60,7 @@ For a binary classifier (an object is in the class or not), the confusion matrix
 
 $P = TP + FN$ is the number of actual positives and $N = FP + TN$ the number of actual negatives. All metrics below are built from these four cells.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg006_Performance_Metrics_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg006_Performance_Metrics_Example.webp]]
 
 <p class="image-caption">Example: a classifier for high-risk customers with TP = 6, FN = 1, FP = 2 and TN = 4.</p>
 
@@ -68,11 +68,11 @@ The running example is a classifier that identifies high-risk customers. Of 7 ac
 
 ### Metrics from the Confusion Matrix
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg007_Performance_Metrics_Accuracy_Recall_Precision.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg007_Performance_Metrics_Accuracy_Recall_Precision.webp]]
 
 <p class="image-caption">Accuracy, recall, precision, specificity and inverse precision, computed for the high-risk example.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg008_Performance_Metrics_Fallout_F_Score_Mcc.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg008_Performance_Metrics_Fallout_F_Score_Mcc.webp]]
 
 <p class="image-caption">Fallout, miss rate, F-score and the Matthews correlation coefficient for the same example.</p>
 
@@ -102,7 +102,7 @@ It ranges from −1 (predictions are the exact opposite of the actual classes) t
 
 ### The ROC Curve
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg009_The_Roc_Curve.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg009_The_Roc_Curve.webp]]
 
 <p class="image-caption">The ROC curve plots TPR against FPR while the decision threshold moves from maximally strict to maximally permissive.</p>
 
@@ -112,7 +112,7 @@ The Receiver Operating Characteristic comes from friend-or-foe detection in Worl
 2. The threshold is adjusted step by step, from maximally strict (no data point is assigned to the class) to maximally permissive (all data points are).
 3. For each threshold, compute TPR and FPR and plot the pair. The points form the ROC curve.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg010_Roc_Curve_Example_Table.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg010_Roc_Curve_Example_Table.webp]]
 
 <p class="image-caption">Thirteen customers sorted by predicted probability of being high risk. At threshold 0.5, TPR = 0.86 and FPR = 0.33.</p>
 
@@ -134,11 +134,11 @@ The Receiver Operating Characteristic comes from friend-or-foe detection in Worl
 
 At threshold 0.5 the table reproduces the confusion matrix from the example: TPR = 6/7 = 0.86 and FPR = 2/6 = 0.33. Lowering the threshold from 1 to 0 moves the cut line down the table one customer at a time.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg011_Roc_Curve_Fraud_Detection.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg011_Roc_Curve_Fraud_Detection.webp]]
 
 <p class="image-caption">The resulting ROC curve, with the point for threshold 0.5 at FPR 0.33 and TPR 0.86.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg012_Area_Under_The_Roc_Curve.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg012_Area_Under_The_Roc_Curve.webp]]
 
 <p class="image-caption">Area under the ROC curve: the ideal curve is a rectangle through (0,1), random prediction is the diagonal.</p>
 
@@ -148,7 +148,7 @@ At threshold 0.5 the table reproduces the confusion matrix from the example: TPR
 
 The larger the area under the curve, the better. The area under the ROC curve (AUC or AROC) is therefore a performance metric between 0.5 (random) and 1 (perfect).
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg013_Auc_3d_Printing_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg013_Auc_3d_Printing_Example.webp]]
 
 <p class="image-caption">Predicting defects in 3D printing (Lutz, Sultanic and Thai 2017): random forest 99.96%, SVM 94.18%, neural network 87.84% AUC.</p>
 
@@ -156,13 +156,13 @@ In a study on predicting defects in 3D printing processes (Lutz, Sultanic and Th
 
 ## 3. k-Nearest Neighbors
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg014_K_Nearest_Neighbors.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg014_K_Nearest_Neighbors.webp]]
 
 <p class="image-caption">k-NN compares a data point with its k nearest neighbors and adopts their most frequent class.</p>
 
 k-NN compares a new data point with its k nearest neighbors in the training data and assigns their most frequent class. The method is very simple and efficient. It builds no model during training, so it is not machine learning in the strict sense and is called a lazy classifier.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg015_Nearest_Neighbor_Premium_Customers.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg015_Nearest_Neighbor_Premium_Customers.webp]]
 
 <p class="image-caption">5-NN on visit frequency and forum posts: which of four new customers are potential premium customers?</p>
 
@@ -179,7 +179,7 @@ The slide counts only four neighbors for (3 / 5). With five neighbors and two cl
 
 ## 4. Classification Trees and Forests
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg016_Classification_Trees.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg016_Classification_Trees.webp]]
 
 <p class="image-caption">Classification trees: chained if-then rules from the root to a leaf, with variants for regression and outlier detection.</p>
 
@@ -191,13 +191,13 @@ A classification tree arranges classification rules in a tree:
 - Isolation trees and isolation forests use trees for outlier detection: isolated data points have short paths from the root (see [[/notes/lectures/datasciencebusinessdata/06-outlier-analysis|L06]]).
 - Humans can define trees by hand, but they are usually learned from data.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg017_Classification_Tree_Motif_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg017_Classification_Tree_Motif_Example.webp]]
 
 <p class="image-caption">A tree predicting which motif customers of an online shop for nerd products choose. The bars show class proportions in each leaf.</p>
 
 The example predicts the motif a customer of an online shop for nerd products will choose (science fiction, games, fantasy, maths, physics or superheroes) from attributes such as age, how urban the customer's area is, sex and preferred fit. The bars in each leaf show the class proportions among the training data in that leaf.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg018_Trees_And_Overfitting.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg018_Trees_And_Overfitting.webp]]
 
 <p class="image-caption">The confusion matrix of the motif tree. Reality can rarely be captured perfectly, and a model that does is often overfitted.</p>
 
@@ -205,7 +205,7 @@ Reality can rarely be captured perfectly in a model, and a model that seems to d
 
 ### Learning a Tree
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg019_Machine_Learning_Construction_Of_Trees.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg019_Machine_Learning_Construction_Of_Trees.webp]]
 
 <p class="image-caption">A tree is grown by repeatedly choosing the split that leaves the most homogeneous parts.</p>
 
@@ -213,17 +213,17 @@ Reality can rarely be captured perfectly in a model, and a model that seems to d
 2. Repeat the split for each subtree.
 3. This tends to overfit (overlearning): the model follows the training data too closely and does not generalize. The remedy is pruning.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg020_Tree_Splits.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg020_Tree_Splits.webp]]
 
 <p class="image-caption">Two splits on the motif data. Split 2 on urbanization leaves one group that is mostly science fiction.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg021_Pruning.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg021_Pruning.webp]]
 
 <p class="image-caption">Pruning the title split: three leaves that fit 9,105 rows become one science fiction leaf.</p>
 
 In the pruning example, a split on academic title below "female" produces three leaves for 9,105 training rows: Dr (science fiction, correct for 14 of 16 rows), Prof (physics, correct for 2 of 2) and no title (science fiction, correct for 8,087 of 9,087). Pruning replaces the subtree with a single science fiction leaf that is correct for 8,101 of 9,105 rows. Pruning costs two correctly classified training rows and removes rules that only covered 18 rows.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg022_Tree_Method_Variants.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg022_Tree_Method_Variants.webp]]
 
 <p class="image-caption">Tree methods differ in scales, prediction type, impurity measure, pruning, backtracking, missing values and tree shape.</p>
 
@@ -239,7 +239,7 @@ Tree methods come in many variants. They differ mainly in:
 
 ### Forests
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg023_Forests_Bagging_Boosting.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg023_Forests_Bagging_Boosting.webp]]
 
 <p class="image-caption">Forests grow many trees and combine their results. Bagging and boosting are general strategies, not limited to trees.</p>
 
@@ -250,15 +250,15 @@ Forests grow a large number of trees and combine their results, which makes them
 
 Bagging and boosting work for other base models as well. The downside of forests: they are more complex and less intuitive than a single decision tree.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg024_Random_Forest_Majority_Vote.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg024_Random_Forest_Majority_Vote.webp]]
 
 <p class="image-caption">Bagging: statistical sampling, one model per sample, and a majority vote over their results (payer or non-payer).</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg025_Random_Forest_Motif_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg025_Random_Forest_Motif_Example.webp]]
 
 <p class="image-caption">A random forest with 8 trees for the motif example. Not quite as intuitive as a single tree.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg026_Trees_And_Forests_Conclusion.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg026_Trees_And_Forests_Conclusion.webp]]
 
 <p class="image-caption">Trees and forests: advantages and disadvantages.</p>
 
@@ -270,7 +270,7 @@ Bagging and boosting work for other base models as well. The downside of forests
 
 ## 5. Support Vector Machines
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg027_Support_Vector_Machines.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg027_Support_Vector_Machines.webp]]
 
 <p class="image-caption">SVMs separate classes with the hyperplane that has the widest margin, allow some errors, and use kernels when no linear separation exists.</p>
 
@@ -281,29 +281,29 @@ Real data is not always cleanly separable:
 - The C value allows some misclassified data points. It adjusts how sensitive the SVM is to points near the decision boundary and how the two margins are weighted.
 - If the data is fundamentally not linearly separable, a kernel function maps it into a higher-dimensional space where a linear separation exists.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg028_Svm_Fake_News_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg028_Svm_Fake_News_Example.webp]]
 
 <p class="image-caption">An SVM for fake news, using machine-detected spelling mistakes and the number of shares within 10 minutes. A soft margin tolerates some errors.</p>
 
 The fake news example separates messages by two criteria: the number of machine-detected spelling mistakes and the number of people the message was shared with within 10 minutes. The SVM tolerates a few modeling errors to keep the margin wide (soft margin).
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg029_Svm_Radial_Kernel.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg029_Svm_Radial_Kernel.webp]]
 
 <p class="image-caption">Without linear separability: a radial kernel separates a compact cluster from the points around it.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg030_Svm_Marathon_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg030_Svm_Marathon_Example.webp]]
 
 <p class="image-caption">The marathon example in scikit-learn with a radial kernel: buyers and non-buyers by age and marathon time.</p>
 
 The marathon example, computed with scikit-learn, uses a radial kernel to separate buyers from non-buyers by age and marathon performance in minutes. The plot marks training data, correctly classified test data and misclassified test points.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg031_Svm_Kernel_Selection.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg031_Svm_Kernel_Selection.webp]]
 
 <p class="image-caption">Kernel selection in RapidMiner: dot, radial, polynomial, neural, anova, Epanechnikov and others.</p>
 
 Which kernel works best is found by trying them out. RapidMiner, for example, offers dot, radial, polynomial, neural, anova, Epanechnikov, Gaussian combination and multiquadric kernels.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg032_Svm_Conclusion.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg032_Svm_Conclusion.webp]]
 
 <p class="image-caption">SVMs: advantages and disadvantages.</p>
 
@@ -315,7 +315,7 @@ Which kernel works best is found by trying them out. RapidMiner, for example, of
 
 ## 6. Logistic Regression
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg033_Logistic_Regression.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg033_Logistic_Regression.webp]]
 
 <p class="image-caption">Logistic regression predicts the probability of class membership with the sigmoid function.</p>
 
@@ -327,7 +327,7 @@ $$
 
 where $x$ is a linear combination of the independent attributes. Depending on the parameters, the function rises from 0 to 1 more or less abruptly. The parameters are estimated with a regression procedure such as maximum likelihood.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg034_Logistic_Regression_Maintenance_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg034_Logistic_Regression_Maintenance_Example.webp]]
 
 <p class="image-caption">Maintenance need against machine hours, with the fitted logistic curve and a threshold at p = 0.5.</p>
 
@@ -339,13 +339,13 @@ $$
 
 A threshold such as $p = 0.5$ turns the probability into a class.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg035_Logistic_Regression_Multiple_Attributes.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg035_Logistic_Regression_Multiple_Attributes.webp]]
 
 <p class="image-caption">Logistic regression with two attributes is a surface. From three attributes on it becomes hard to visualize.</p>
 
 The method works with more than one attribute as well. With two attributes the result is a surface; with three or more it becomes hard to visualize.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg036_Logistic_Regression_Parameter_Interpretation.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg036_Logistic_Regression_Parameter_Interpretation.webp]]
 
 <p class="image-caption">Interpreting the parameters through log-odds: each machine hour multiplies the odds by e^0.003.</p>
 
@@ -355,7 +355,7 @@ The logistic function is the inverse of the logit, the natural logarithm of the 
 - $e^{0.003} \approx 1.003$: the odds grow by a factor of 1.003 for each additional machine hour.
 - For each additional 500 machine hours, the odds grow by a factor of $e^{0.003 \cdot 500} = e^{1.5} \approx 4.48$.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg037_Logistic_Regression_Conclusion.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg037_Logistic_Regression_Conclusion.webp]]
 
 <p class="image-caption">Logistic regression: advantages and disadvantages.</p>
 
@@ -367,7 +367,7 @@ The logistic function is the inverse of the logit, the natural logarithm of the 
 
 ## 7. Bayes Classifiers
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg038_Bayes_Classifiers.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg038_Bayes_Classifiers.webp]]
 
 <p class="image-caption">Bayes classifiers compute the probability of class membership from prior knowledge with Bayes' theorem.</p>
 
@@ -375,7 +375,7 @@ Bayes classifiers also determine the probability of class membership. They use p
 
 Typical applications are classifying help-desk tickets, complaints, damage reports or customer feedback, spam detection, and identifying hate speech or misinformation on social networks.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg039_Bayes_Theorem.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg039_Bayes_Theorem.webp]]
 
 <p class="image-caption">Bayes' theorem: posterior, likelihood, prior and evidence.</p>
 
@@ -390,11 +390,11 @@ $$
 | $P(K)$        | Probability of class $K$                                    | prior                    |
 | $P(F)$        | Probability of feature $F$                                  | evidence                 |
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg040_Bayes_Classifiers_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg040_Bayes_Classifiers_Example.webp]]
 
 <p class="image-caption">Spam example: 8% of all mails are spam, 20% of spam and 0.43% of non-spam mentions weight loss.</p>
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg041_Bayes_Spam_Example.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg041_Bayes_Spam_Example.webp]]
 
 <p class="image-caption">From P(weight loss | spam) to P(spam | weight loss): a new mail with "weight loss" in the subject is spam with probability 80%.</p>
 
@@ -412,7 +412,7 @@ $$
 
 So $P(\text{no spam} \mid \text{wl}) \approx 0.20$, and the new mail is four times more likely to be spam than not.
 
-![[pictures/datasciencebusinessdata/07/Lecture07_Pg042_Bayes_Classifiers_Evaluation.png]]
+![[pictures/datasciencebusinessdata/07/Lecture07_Pg042_Bayes_Classifiers_Evaluation.webp]]
 
 <p class="image-caption">Naive Bayes scales well and often works surprisingly well, but fails with strong dependencies between features.</p>
 

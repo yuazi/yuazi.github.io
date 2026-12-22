@@ -22,7 +22,7 @@ date: 2026-10-27
 
 ## 1. Data Science
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg003_Data_Science.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg003_Data_Science.webp]]
 
 <p class="image-caption">Data science according to the Data Science Association, close to data mining and advanced and predictive analytics.</p>
 
@@ -30,7 +30,7 @@ The Data Science Association defines data science as "the scientific study of th
 
 ### Related Terms
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg004_Related_Terms.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg004_Related_Terms.webp]]
 
 <p class="image-caption">Many overlapping terms for the same field.</p>
 
@@ -38,7 +38,7 @@ There are many more related terms: artificial intelligence, cognitive computing,
 
 ## 2. Business Intelligence and Analytics
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg005_Business_Intelligence_And_Analytics.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg005_Business_Intelligence_And_Analytics.webp]]
 
 <p class="image-caption">The BIA framework with data, logic and access layers (Kemper, Baars and Mehanna 2010).</p>
 
@@ -52,7 +52,7 @@ Metadata and system integration span all layers. The academic understanding of B
 
 ## 3. Analytics and Advanced Analytics
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg006_Analytics_And_Advanced_Analytics.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg006_Analytics_And_Advanced_Analytics.webp]]
 
 <p class="image-caption">Analytics (Davenport and Harris 2007) and advanced analytics (Bose 2009).</p>
 
@@ -62,11 +62,11 @@ Advanced analytics, according to Bose (2009), "simply means applying various adv
 
 ## 4. Model-Driven Decision Support Systems
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg007_Model_Driven_Decision_Support_Systems.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg007_Model_Driven_Decision_Support_Systems.webp]]
 
 <p class="image-caption">Data-driven and model-driven decision support systems.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg008_Model_Driven_Decision_Support_Systems.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg008_Model_Driven_Decision_Support_Systems.webp]]
 
 <p class="image-caption">Model-driven DSS for inventory optimization (anyLogistix) and investment portfolios.</p>
 
@@ -79,7 +79,7 @@ Examples are anyLogistix for inventory optimization and planning and a visual op
 
 ## 5. Reporting and OLAP
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg009_Reporting_And_Olap.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg009_Reporting_And_Olap.webp]]
 
 <p class="image-caption">Interactive reporting at Bayer MaterialScience: analytics, but not advanced analytics.</p>
 
@@ -87,11 +87,11 @@ Interactive reporting is analytics, but not advanced analytics, and it is not as
 
 ### Ad-hoc Analyses and OLAP
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg010_Ad_Hoc_Analyses_And_Olap.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg010_Ad_Hoc_Analyses_And_Olap.webp]]
 
 <p class="image-caption">OLAP with Jedox Palo as an Excel pivot table.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg011_Ad_Hoc_Analyses_And_Olap.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg011_Ad_Hoc_Analyses_And_Olap.webp]]
 
 <p class="image-caption">Multidimensional analysis along time and location, characterized by FASMI.</p>
 
@@ -99,7 +99,7 @@ OLAP tools such as Jedox Palo (shown as an Excel pivot table on an OLAP server) 
 
 ## 6. The Model at the Heart of Advanced Analytics
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg012_The_Model_At_The_Heart_Of.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg012_The_Model_At_The_Heart_Of.webp]]
 
 <p class="image-caption">The model at the heart of advanced analytics: created with tools, based on a method, used or operationalized and distributed.</p>
 
@@ -115,7 +115,7 @@ Analytics workbenches can coordinate access to the various tools.
 
 ## 7. Descriptive, Predictive and Prescriptive Analytics
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg013_Descriptive_Predictive_And_Prescriptive_Analytics.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg013_Descriptive_Predictive_And_Prescriptive_Analytics.webp]]
 
 <p class="image-caption">Descriptive, predictive and prescriptive analytics with their questions, enablers and outcomes (Delen and Demirkan 2012).</p>
 
@@ -129,7 +129,7 @@ Delen and Demirkan (2012) split business analytics into three kinds:
 
 ### A Revival of Simulation and Optimization?
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg014_A_Revival_Of_Simulation_And_Optimization.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg014_A_Revival_Of_Simulation_And_Optimization.webp]]
 
 <p class="image-caption">Predictive analytics, the limits of models built on past data and the underused fields of optimization and simulation.</p>
 
@@ -139,11 +139,11 @@ Optimization and simulation have been rather underused, and early expectations a
 
 ## 8. Data Mining and Machine Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg015_Data_Mining_And_Machine_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg015_Data_Mining_And_Machine_Learning.webp]]
 
 <p class="image-caption">Data mining as the core of advanced and predictive analytics.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg016_Data_Mining_And_Machine_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg016_Data_Mining_And_Machine_Learning.webp]]
 
 <p class="image-caption">Machine learning as a core pillar of data mining, with its learning paradigms.</p>
 
@@ -155,7 +155,7 @@ Machine learning gives computers "the ability to learn without being explicitly 
 
 ### Cyc
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg017_Cyc.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg017_Cyc.webp]]
 
 <p class="image-caption">Cyc: a rule-based knowledge base of everyday knowledge, discontinued after more than 1,000 person-years.</p>
 
@@ -163,7 +163,7 @@ Cyc (1984 to 2019) tried rule-based AI with a knowledge base covering the everyd
 
 ### Rules Extracted by a Classification Tree
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg018_Rules_Extracted_By_A_Classification_Tree.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg018_Rules_Extracted_By_A_Classification_Tree.webp]]
 
 <p class="image-caption">ML extracts rules automatically, here with a classification tree learned from a sales database.</p>
 
@@ -171,11 +171,11 @@ The ML alternative extracts rules from data automatically. In the example from B
 
 ### Face Recognition Then and Now
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg020_Face_Recognition_Then_And_Now.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg020_Face_Recognition_Then_And_Now.webp]]
 
 <p class="image-caption">Face recognition in the past, with explicitly given features.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg021_Face_Recognition_Then_And_Now.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg021_Face_Recognition_Then_And_Now.webp]]
 
 <p class="image-caption">Face recognition today, with a convolutional network that learns its features.</p>
 
@@ -185,7 +185,7 @@ Today a deep neural network only receives sample images and learns the features 
 
 ### ImageNet Progress
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg022_Imagenet_Progress.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg022_Imagenet_Progress.webp]]
 
 <p class="image-caption">Top-5 accuracy on ImageNet over time, above 99% by the early 2020s.</p>
 
@@ -195,7 +195,7 @@ The Papers with Code leaderboard for image classification on ImageNet shows top-
 
 ### Supervised Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg023_Supervised_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg023_Supervised_Learning.webp]]
 
 <p class="image-caption">Supervised learning with labeled apples and pears.</p>
 
@@ -203,7 +203,7 @@ The training data has given target values (labeled data), for example pictures m
 
 ### Unsupervised Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg024_Unsupervised_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg024_Unsupervised_Learning.webp]]
 
 <p class="image-caption">Unsupervised learning finds groups and outliers in unlabeled data.</p>
 
@@ -211,7 +211,7 @@ The data has no target values. The method finds structure on its own, such as gr
 
 ### Semi-Supervised Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg025_Semi_Supervised_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg025_Semi_Supervised_Learning.webp]]
 
 <p class="image-caption">Semi-supervised learning transfers labels to similar unlabeled examples.</p>
 
@@ -219,7 +219,7 @@ Labels are transferred to unlabeled data based on similarity or clustering. In t
 
 ### Self-Supervised Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg026_Self_Supervised_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg026_Self_Supervised_Learning.webp]]
 
 <p class="image-caption">Self-supervised learning: pretext tasks on unlabeled data, then knowledge transfer to a target task (Noroozi et al. 2018).</p>
 
@@ -227,7 +227,7 @@ A model first learns generic features from unlabeled data with so-called pretext
 
 ### Reinforcement Learning
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg027_Reinforcement_Learning.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg027_Reinforcement_Learning.webp]]
 
 <p class="image-caption">Reinforcement learning: an actor learns from rewards and punishments.</p>
 
@@ -235,11 +235,11 @@ A program (the actor) chooses among actions that lead to rewards or punishments.
 
 ## 11. Artificial Intelligence, the Chameleon Buzzword
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg028_Artificial_Intelligence_The_Chameleon_Buzzword.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg028_Artificial_Intelligence_The_Chameleon_Buzzword.webp]]
 
 <p class="image-caption">The participants of the 1956 Dartmouth workshop, where AI was coined as a deliberately vague umbrella term.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg029_Artificial_Intelligence_The_Chameleon_Buzzword.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg029_Artificial_Intelligence_The_Chameleon_Buzzword.webp]]
 
 <p class="image-caption">AI according to Minsky (1968) and its domains according to Russell and Norvig.</p>
 
@@ -249,15 +249,15 @@ Minsky (1968) defined AI as "the science of making machines do things that would
 
 ### AI Textbooks Over Time
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg030_Ai_Textbooks_Over_Time.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg030_Ai_Textbooks_Over_Time.webp]]
 
 <p class="image-caption">Hunt (1975): theoretical questions dominate.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg032_Ai_Textbooks_Over_Time.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg032_Ai_Textbooks_Over_Time.webp]]
 
 <p class="image-caption">Winston (1992): knowledge processes and inference, with first ML methods.</p>
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg035_Ai_Textbooks_Over_Time.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg035_Ai_Textbooks_Over_Time.webp]]
 
 <p class="image-caption">Aggarwal (2021): machine learning, especially neural networks, dominates.</p>
 
@@ -274,7 +274,7 @@ The tables of contents of AI textbooks show how the meaning shifted:
 
 ## 12. Strong and Weak AI
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg036_Strong_And_Weak_Ai.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg036_Strong_And_Weak_Ai.webp]]
 
 <p class="image-caption">Strong and weak AI, and the question whether LLMs mark the emergence of strong AI.</p>
 
@@ -282,7 +282,7 @@ Strong AI (also full or general AI) means, in Searle's (1980) words, that "compu
 
 ## 13. Big Data
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg037_Big_Data.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg037_Big_Data.webp]]
 
 <p class="image-caption">Big data as a vague concept that is often confounded with analytics.</p>
 
@@ -290,7 +290,7 @@ Big data is a vague and heterogeneous concept, and in practice it is often confo
 
 ### Three Readings of Big Data
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg038_Three_Readings_Of_Big_Data.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg038_Three_Readings_Of_Big_Data.webp]]
 
 <p class="image-caption">Big data as a philosophy, a problem domain or an infrastructure approach.</p>
 
@@ -302,7 +302,7 @@ Big data is a vague and heterogeneous concept, and in practice it is often confo
 
 ### Big Data and Advanced Analytics Components
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg039_Big_Data_And_Advanced_Analytics_Components.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg039_Big_Data_And_Advanced_Analytics_Components.webp]]
 
 <p class="image-caption">Classical BI components and big data and advanced analytics components in one architecture.</p>
 
@@ -310,7 +310,7 @@ The extended architecture adds big data components to the classical BI component
 
 ## 14. Conceptual Map
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg040_Conceptual_Map.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg040_Conceptual_Map.webp]]
 
 <p class="image-caption">How data science, advanced analytics, data mining, ML, DSS and expert systems relate (Baars and Kemper 2021).</p>
 
@@ -318,7 +318,7 @@ Baars and Kemper (2021) connect the terms in one map. Data science is the system
 
 ## 15. Conclusion
 
-![[pictures/datasciencebusinessdata/03/Lecture03_Pg041_Conclusion.png]]
+![[pictures/datasciencebusinessdata/03/Lecture03_Pg041_Conclusion.webp]]
 
 <p class="image-caption">The conclusion: what each term means today.</p>
 

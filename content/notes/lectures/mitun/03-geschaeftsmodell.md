@@ -20,11 +20,11 @@ date: 2026-10-29
 
 ## 1. Lernziele und Inhalt
 
-![[pictures/mitun/03/Lecture03_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/03/Lecture03_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
-![[pictures/mitun/03/Lecture03_Pg005_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/03/Lecture03_Pg005_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
@@ -32,7 +32,7 @@ Die Einheit beginnt mit einem Kahoot-Rückblick auf die Vorgründung. Das Kapite
 
 ## 2. Was ist ein Geschäftsmodell?
 
-![[pictures/mitun/03/Lecture03_Pg007_Was_Ist_Ein_Gesch_Ftsmodell.png]]
+![[pictures/mitun/03/Lecture03_Pg007_Was_Ist_Ein_Gesch_Ftsmodell.webp]]
 
 <p class="image-caption">Geschäftsmodell nach Wirtz mit seinen Partialmodellen.</p>
 
@@ -42,7 +42,7 @@ Um das Geschäftsmodell liegen sechs Partialmodelle: das Marktmodell (mit Wettbe
 
 ### Geschäftsmodell nach Stähler (2001)
 
-![[pictures/mitun/03/Lecture03_Pg008_Gesch_Ftsmodell_Nach_St_Hler_2001.png]]
+![[pictures/mitun/03/Lecture03_Pg008_Gesch_Ftsmodell_Nach_St_Hler_2001.webp]]
 
 <p class="image-caption">Nutzenversprechen, Wertschöpfungsarchitektur und Ertragsmodell.</p>
 
@@ -56,7 +56,7 @@ Ein Geschäftsmodell ist eine "vereinfachte, allgemeine Beschreibung der Art und
 
 ### Strategie, Geschäftsmodell und Prozesse
 
-![[pictures/mitun/03/Lecture03_Pg009_Strategie_Gesch_Ftsmodell_Und_Prozesse.png]]
+![[pictures/mitun/03/Lecture03_Pg009_Strategie_Gesch_Ftsmodell_Und_Prozesse.webp]]
 
 <p class="image-caption">Strategie, Geschäftsmodell und Geschäftsprozesse in der Unternehmensarchitektur (Pelzl 2016).</p>
 
@@ -64,7 +64,7 @@ Pelzl (2016) ordnet drei Ebenen der Unternehmensarchitektur: Auf der strategisch
 
 ### Unterschiede von Strategie und Geschäftsmodell
 
-![[pictures/mitun/03/Lecture03_Pg010_Unterschiede_Strategie_Und_Geschaeftsmodell.png]]
+![[pictures/mitun/03/Lecture03_Pg010_Unterschiede_Strategie_Und_Geschaeftsmodell.webp]]
 
 <p class="image-caption">Strategie und Geschäftsmodell nach Orientierung, Zielsetzung und Inhalt (Schallmo 2013).</p>
 
@@ -78,7 +78,7 @@ Schallmo (2013) grenzt die beiden in drei Punkten ab:
 
 ### Geschäftsmodellebenen
 
-![[pictures/mitun/03/Lecture03_Pg011_Gesch_Ftsmodellebenen.png]]
+![[pictures/mitun/03/Lecture03_Pg011_Gesch_Ftsmodellebenen.webp]]
 
 <p class="image-caption">Geschäftsmodellebenen von der Industrie bis zum Produkt (Pelzl 2016).</p>
 
@@ -86,7 +86,7 @@ Geschäftsmodelle gibt es auf vier Ebenen, von generisch bis spezifisch (Pelzl 2
 
 ## 3. Business Model Canvas
 
-![[pictures/mitun/03/Lecture03_Pg013_Business_Model_Canvas.png]]
+![[pictures/mitun/03/Lecture03_Pg013_Business_Model_Canvas.webp]]
 
 <p class="image-caption">Die neun Bausteine des Business Model Canvas.</p>
 
@@ -94,7 +94,7 @@ Der Business Model Canvas nach Osterwalder und Pigneur (2010) hat neun Bausteine
 
 ### 1. Kundensegmente
 
-![[pictures/mitun/03/Lecture03_Pg014_Kundensegmente.png]]
+![[pictures/mitun/03/Lecture03_Pg014_Kundensegmente.webp]]
 
 <p class="image-caption">Kundensegmente.</p>
 
@@ -102,7 +102,7 @@ Der Business Model Canvas nach Osterwalder und Pigneur (2010) hat neun Bausteine
 
 ### 2. Wertangebot
 
-![[pictures/mitun/03/Lecture03_Pg015_Wertangebot.png]]
+![[pictures/mitun/03/Lecture03_Pg015_Wertangebot.webp]]
 
 <p class="image-caption">Wertangebot.</p>
 
@@ -110,7 +110,7 @@ Der Business Model Canvas nach Osterwalder und Pigneur (2010) hat neun Bausteine
 
 ### 3. Kundenbeziehungen
 
-![[pictures/mitun/03/Lecture03_Pg016_Kundenbeziehungen.png]]
+![[pictures/mitun/03/Lecture03_Pg016_Kundenbeziehungen.webp]]
 
 <p class="image-caption">Kundenbeziehungen.</p>
 
@@ -118,7 +118,7 @@ Der Business Model Canvas nach Osterwalder und Pigneur (2010) hat neun Bausteine
 
 ### 4. Einnahmequellen
 
-![[pictures/mitun/03/Lecture03_Pg017_Einnahmequellen.png]]
+![[pictures/mitun/03/Lecture03_Pg017_Einnahmequellen.webp]]
 
 <p class="image-caption">Einnahmequellen.</p>
 
@@ -126,7 +126,7 @@ Der Business Model Canvas nach Osterwalder und Pigneur (2010) hat neun Bausteine
 
 ### 5. Schlüsselressourcen
 
-![[pictures/mitun/03/Lecture03_Pg018_Schl_Sselressourcen.png]]
+![[pictures/mitun/03/Lecture03_Pg018_Schl_Sselressourcen.webp]]
 
 <p class="image-caption">Schlüsselressourcen.</p>
 
@@ -134,7 +134,7 @@ Die wichtigsten Wirtschaftsgüter, damit das Geschäftsmodell funktioniert: Sie 
 
 ### 6. Schlüsselaktivitäten
 
-![[pictures/mitun/03/Lecture03_Pg019_Schl_Sselaktivit_Ten.png]]
+![[pictures/mitun/03/Lecture03_Pg019_Schl_Sselaktivit_Ten.webp]]
 
 <p class="image-caption">Schlüsselaktivitäten.</p>
 
@@ -142,7 +142,7 @@ Die wichtigsten Dinge, die ein Unternehmen tun muss, damit sein Geschäftsmodell
 
 ### 7. Schlüsselpartner
 
-![[pictures/mitun/03/Lecture03_Pg020_Schl_Sselpartner.png]]
+![[pictures/mitun/03/Lecture03_Pg020_Schl_Sselpartner.webp]]
 
 <p class="image-caption">Schlüsselpartner.</p>
 
@@ -150,7 +150,7 @@ Das Netzwerk von Lieferanten und Partnern, die zum Gelingen beitragen. Partnersc
 
 ### 8. Kostenstruktur
 
-![[pictures/mitun/03/Lecture03_Pg021_Kostenstruktur.png]]
+![[pictures/mitun/03/Lecture03_Pg021_Kostenstruktur.webp]]
 
 <p class="image-caption">Kostenstruktur.</p>
 
@@ -158,7 +158,7 @@ Alle Kosten, die bei der Ausführung des Geschäftsmodells anfallen. Kosten soll
 
 ### 9. Kanäle
 
-![[pictures/mitun/03/Lecture03_Pg022_Kan_Le.png]]
+![[pictures/mitun/03/Lecture03_Pg022_Kan_Le.webp]]
 
 <p class="image-caption">Kanaltypen und Kanalphasen.</p>
 
@@ -166,7 +166,7 @@ Wie ein Unternehmen seine Segmente erreicht und anspricht, um das Wertangebot zu
 
 ### Business Model Canvas im Effectuation-Prozess
 
-![[pictures/mitun/03/Lecture03_Pg023_Business_Model_Canvas_Im_Effectuation_Prozess.png]]
+![[pictures/mitun/03/Lecture03_Pg023_Business_Model_Canvas_Im_Effectuation_Prozess.webp]]
 
 <p class="image-caption">Der Business Model Canvas nach der Effectuation-Logik (Grichnik und Gassmann 2013).</p>
 
@@ -184,7 +184,7 @@ Für die Kostenstruktur gilt der leistbare Verlust: Kosten mit kleinen, leistbar
 
 ### Bewertung des Business Model Canvas
 
-![[pictures/mitun/03/Lecture03_Pg024_Bewertung_Des_Business_Model_Canvas.png]]
+![[pictures/mitun/03/Lecture03_Pg024_Bewertung_Des_Business_Model_Canvas.webp]]
 
 <p class="image-caption">Kritik und Vorteile des Business Model Canvas.</p>
 
@@ -198,7 +198,7 @@ Für die Kostenstruktur gilt der leistbare Verlust: Kosten mit kleinen, leistbar
 
 ### Beispiel: Google 2012
 
-![[pictures/mitun/03/Lecture03_Pg025_Beispiel_Google_2012.png]]
+![[pictures/mitun/03/Lecture03_Pg025_Beispiel_Google_2012.webp]]
 
 <p class="image-caption">Der Business Model Canvas von Google im Jahr 2012.</p>
 
@@ -220,7 +220,7 @@ Der Canvas für Google im Jahr 2012 (nach bmimatters.com 2012):
 
 ## 4. Generische Geschäftsmodelle für IT-Produkte
 
-![[pictures/mitun/03/Lecture03_Pg027_Generische_Gesch_Ftsmodelle_F_R_It.png]]
+![[pictures/mitun/03/Lecture03_Pg027_Generische_Gesch_Ftsmodelle_F_R_It.webp]]
 
 <p class="image-caption">Die generischen Geschäftsmodelle für IT-Produkte (Herzwurm und Pietsch 2009).</p>
 
@@ -235,15 +235,15 @@ Jedes hat eine eigene Wertschöpfungskette aus unterstützenden (sekundären) un
 
 ### IT-Standardprodukte
 
-![[pictures/mitun/03/Lecture03_Pg028_It_Standardprodukte.png]]
+![[pictures/mitun/03/Lecture03_Pg028_It_Standardprodukte.webp]]
 
 <p class="image-caption">IT-Standardprodukte: Microsoft, Symantec, Apple.</p>
 
-![[pictures/mitun/03/Lecture03_Pg029_It_Standardprodukte.png]]
+![[pictures/mitun/03/Lecture03_Pg029_It_Standardprodukte.webp]]
 
 <p class="image-caption">Wertschöpfungskette der Standardproduktvermarktung und -pflege.</p>
 
-![[pictures/mitun/03/Lecture03_Pg030_It_Standardprodukte.png]]
+![[pictures/mitun/03/Lecture03_Pg030_It_Standardprodukte.webp]]
 
 <p class="image-caption">Wertschöpfungskette der Standardproduktentwicklung.</p>
 
@@ -256,11 +256,11 @@ Unternehmen wie Microsoft, Symantec und Apple entwickeln oder vermarkten standar
 
 ### IT-Produkt plus Service
 
-![[pictures/mitun/03/Lecture03_Pg031_It_Produkt_Plus_Service.png]]
+![[pictures/mitun/03/Lecture03_Pg031_It_Produkt_Plus_Service.webp]]
 
 <p class="image-caption">IT-Produkt plus Service: SAP, KUMAvision, DATEV.</p>
 
-![[pictures/mitun/03/Lecture03_Pg032_It_Produkt_Plus_Service.png]]
+![[pictures/mitun/03/Lecture03_Pg032_It_Produkt_Plus_Service.webp]]
 
 <p class="image-caption">Wertschöpfungskette für IT-Produkt plus Service.</p>
 
@@ -268,15 +268,15 @@ Bei SAP, KUMAvision oder DATEV würde das Produkt ohne ergänzende Services wie 
 
 ### IT-Projekte
 
-![[pictures/mitun/03/Lecture03_Pg033_It_Projekte.png]]
+![[pictures/mitun/03/Lecture03_Pg033_It_Projekte.webp]]
 
 <p class="image-caption">IT-Projekte: Accenture, INFORM, adesso.</p>
 
-![[pictures/mitun/03/Lecture03_Pg034_It_Projekte.png]]
+![[pictures/mitun/03/Lecture03_Pg034_It_Projekte.webp]]
 
 <p class="image-caption">Wertschöpfungskette der IT-Projektbegründung.</p>
 
-![[pictures/mitun/03/Lecture03_Pg035_It_Projekte.png]]
+![[pictures/mitun/03/Lecture03_Pg035_It_Projekte.webp]]
 
 <p class="image-caption">Wertschöpfungskette der IT-Projektdurchführung.</p>
 
@@ -289,11 +289,11 @@ Bei Accenture, INFORM oder adesso steht die Dienstleistung im Vordergrund: Das P
 
 ### IT-Systemservices
 
-![[pictures/mitun/03/Lecture03_Pg036_It_Systemservices.png]]
+![[pictures/mitun/03/Lecture03_Pg036_It_Systemservices.webp]]
 
 <p class="image-caption">IT-Systemservices: Salesforce, Office 365, Dropbox, STACKIT und weitere.</p>
 
-![[pictures/mitun/03/Lecture03_Pg037_It_Systemservices.png]]
+![[pictures/mitun/03/Lecture03_Pg037_It_Systemservices.webp]]
 
 <p class="image-caption">Wertschöpfungskette der IT-Systemservices.</p>
 
@@ -301,7 +301,7 @@ Bei myfactory, Salesforce, Office 365, Google Apps for Business, SAP SuccessFact
 
 ### Die Wertschöpfungsketten im Überblick
 
-![[pictures/mitun/03/Lecture03_Pg038_Die_Wertsch_Pfungsketten_Im_Berblick.png]]
+![[pictures/mitun/03/Lecture03_Pg038_Die_Wertsch_Pfungsketten_Im_Berblick.webp]]
 
 <p class="image-caption">Die sechs Wertschöpfungsketten nebeneinander.</p>
 
@@ -309,7 +309,7 @@ Nebeneinander gestellt zeigen die sechs Ketten, wie sich der Schwerpunkt verschi
 
 ### Everything-as-a-Service
 
-![[pictures/mitun/03/Lecture03_Pg039_Everything_As_A_Service.png]]
+![[pictures/mitun/03/Lecture03_Pg039_Everything_As_A_Service.webp]]
 
 <p class="image-caption">Die Evolution zu XaaS: von Einmalerlösen zu wiederkehrenden Erlösen (SAP 2023).</p>
 
@@ -317,7 +317,7 @@ SAP (2023) beschreibt die Evolution zu XaaS in vier Stufen: einzelne Produkte un
 
 ### Wo stehen KI-Unternehmen?
 
-![[pictures/mitun/03/Lecture03_Pg040_Einordnung_Von_Ki_Unternehmen.png]]
+![[pictures/mitun/03/Lecture03_Pg040_Einordnung_Von_Ki_Unternehmen.webp]]
 
 <p class="image-caption">Wo würden Sie Anthropic oder OpenAI einordnen?</p>
 
@@ -325,11 +325,11 @@ Die Folie fragt, in welches der vier generischen Modelle KI-Unternehmen wie Anth
 
 ## 5. Hausaufgabe
 
-![[pictures/mitun/03/Lecture03_Pg041_Bungs_Und_Hausaufgaben.png]]
+![[pictures/mitun/03/Lecture03_Pg041_Bungs_Und_Hausaufgaben.webp]]
 
 <p class="image-caption">Vier Bereiche der AI Business Model Disruption (Osterwalder 2025).</p>
 
-![[pictures/mitun/03/Lecture03_Pg042_Bungs_Und_Hausaufgaben.png]]
+![[pictures/mitun/03/Lecture03_Pg042_Bungs_Und_Hausaufgaben.webp]]
 
 <p class="image-caption">Hausaufgabe: Googles Geschäftsmodell im Zeitalter der GenAI.</p>
 
@@ -339,7 +339,7 @@ Die Hausaufgabe: mit dem Business Model Canvas analysieren, ob und wie sich Goog
 
 ## 6. Ausblick: DevOps
 
-![[pictures/mitun/03/Lecture03_Pg043_Ausblick_Devops.png]]
+![[pictures/mitun/03/Lecture03_Pg043_Ausblick_Devops.webp]]
 
 <p class="image-caption">Ankündigung: Block 4 zu DevOps im Kontext software-intensiver Geschäftsmodelle.</p>
 

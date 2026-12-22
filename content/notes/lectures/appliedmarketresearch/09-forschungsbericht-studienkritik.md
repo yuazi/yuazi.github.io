@@ -22,7 +22,7 @@ date: 2026-12-17
 
 ## 1. Ein Forschungsbericht legt die Belege für seine Antwort offen
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg084_Forschungsbericht.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg084_Forschungsbericht.webp]]
 
 <p class="image-caption">Die fünf Teile eines Forschungsberichts und das Begleitmaterial.</p>
 
@@ -38,7 +38,7 @@ Dazu kommt Begleitmaterial: das Instrument, die Stimuli und der Code. Die Gliede
 
 ## 2. Ein Befundsatz nennt Kontrast, Einheit und Unsicherheit
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg085_Befundsatz.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg085_Befundsatz.webp]]
 
 <p class="image-caption">Ein Befundsatz mit Vergleich, Effekt mit Einheit sowie Unsicherheit und n.</p>
 
@@ -48,7 +48,7 @@ Der Satz enthält drei Bausteine: den **Vergleich** (Ressourcen- gegenüber Kost
 
 ## 3. Eine Ergebnisgrafik braucht einen lesbaren Vergleich
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg086_Ergebnisgrafik.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg086_Ergebnisgrafik.webp]]
 
 <p class="image-caption">Interaktionsgrafik der Zellmittel mit fünf nummerierten Anforderungen.</p>
 
@@ -64,7 +64,7 @@ SD, SE und KI sind verschiedene Größen. Ein Fehlerbalken ohne Angabe, welche d
 
 ## 4. Historischer Co-Branding-Fall: Muster und Unsicherheit gemeinsam berichten
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg087_Co_Branding_Fall.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg087_Co_Branding_Fall.webp]]
 
 <p class="image-caption">Studie 1 im 2 × 2-Design und der berichtete Interaktionstest (Vorjahresmaterial 2025/26, Folie 294).</p>
 
@@ -72,7 +72,7 @@ Studie 1 kreuzt Produktinnovativität (niedrig, hoch) mit Komponentenmarke (ohne
 
 ## 5. Zwei indirekte Pfade brauchen einen direkten Vergleich
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg088_Indirekte_Pfade.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg088_Indirekte_Pfade.webp]]
 
 <p class="image-caption">Berichtete indirekte Pfade über die wahrgenommene Qualität mit 95-%-Konfidenzintervallen (Co-Branding-Studie 2, Vorjahresmaterial 2025/26, Folie 295).</p>
 
@@ -85,7 +85,7 @@ Das eine Intervall schließt null ein, das andere nicht. Daraus folgt noch nicht
 
 ## 6. Studienkritik verbindet eine Einwendung mit einer prüfbaren Änderung
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg089_Studienkritik.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg089_Studienkritik.webp]]
 
 <p class="image-caption">Prüfpunkte einer Studienkritik und ein Beispiel aus Behauptung, Beleg und Überarbeitung.</p>
 
@@ -101,7 +101,7 @@ Man unterscheidet Änderungen am Text von offenen Fragen an Design und Daten. Di
 
 ## 7. Ein Preprint macht eine Manuskriptfassung öffentlich zugänglich
 
-![[pictures/appliedmarketresearch/09/Lecture09_Pg090_Preprint.png]]
+![[pictures/appliedmarketresearch/09/Lecture09_Pg090_Preprint.webp]]
 
 <p class="image-caption">Ein Preprint mit Zitiervorschlag, Version und DOI sowie Angaben zu Daten, Beiträgen und Zugänglichkeit.</p>
 

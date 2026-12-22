@@ -21,7 +21,7 @@ date: 2026-05-12
 
 ## 1. Hoare Triples and Validity
 
-![[pictures/programverification/08/Lecture08_Pg208_Hoare_Triple.png]]
+![[pictures/programverification/08/Lecture08_Pg208_Hoare_Triple.webp]]
 
 A **Hoare triple** has the form:
 
@@ -39,7 +39,7 @@ So validity is still semantic; the proof system is just a structured way to esta
 
 ### Proof Systems Compared
 
-![[pictures/programverification/08/Lecture08_Pg209_Proof_Systems_Compared.png]]
+![[pictures/programverification/08/Lecture08_Pg209_Proof_Systems_Compared.webp]]
 
 The course has already used proof systems for formulas:
 
@@ -53,7 +53,7 @@ The shape is analogous: syntax-driven rules produce objects that are guaranteed 
 
 ## 2. Rules of the Hoare Proof System
 
-![[pictures/programverification/08/Lecture08_Pg211_Rules_Overview.png]]
+![[pictures/programverification/08/Lecture08_Pg211_Rules_Overview.webp]]
 
 The core rules are:
 
@@ -66,7 +66,7 @@ The core rules are:
 
 ### Derivations as Trees
 
-![[pictures/programverification/08/Lecture08_Pg212_Derivation_Trees.png]]
+![[pictures/programverification/08/Lecture08_Pg212_Derivation_Trees.webp]]
 
 A derivation is a tree whose labels are Hoare triples. For a parent node to be legal, its children must match one of the proof rules. This is important because a derivation is checkable: once the formulas and invariants are written down, the proof rules decide whether the tree is valid.
 
@@ -93,7 +93,7 @@ The intermediate assertion $\varphi_2$ is the contract between the two statement
 
 ### Conditional Rule
 
-![[pictures/programverification/08/Lecture08_Pg214_Conditional_Rule.png]]
+![[pictures/programverification/08/Lecture08_Pg214_Conditional_Rule.webp]]
 
 For `if (expr) { st1 } else { st2 }`, prove:
 
@@ -107,7 +107,7 @@ Both branches must establish the same postcondition. The guard only decides whic
 
 ### While Rule and Invariants
 
-![[pictures/programverification/08/Lecture08_Pg215_While_Rule.png]]
+![[pictures/programverification/08/Lecture08_Pg215_While_Rule.webp]]
 
 The while rule is:
 
@@ -124,7 +124,7 @@ The formula $\varphi$ is an **inductive loop invariant**:
 
 ### Hoare Proof System Example
 
-![[pictures/programverification/08/Lecture08_Pg216_Hoare_Proof_System_Example.png]]
+![[pictures/programverification/08/Lecture08_Pg216_Hoare_Proof_System_Example.webp]]
 
 The `Pab` example shows the typical workflow: choose a loop invariant, push obligations backward through assignments and conditionals, and use consequence rules when the exact syntactic preconditions do not line up.
 
@@ -136,23 +136,23 @@ Soundness means every derivable triple is actually valid in the relational seman
 
 ### Assignment Axiom
 
-![[pictures/programverification/08/Lecture08_Pg221_Assignment_Axiom_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg221_Assignment_Axiom_Soundness.webp]]
 
 Assignment is sound because `x := expr` updates only `x`. Substituting `expr` for `x` in the precondition exactly predicts the formula that must hold after the update.
 
 ### Composition Rule
 
-![[pictures/programverification/08/Lecture08_Pg222_Composition_Rule_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg222_Composition_Rule_Soundness.webp]]
 
 Composition is sound because postimages compose. If `st1` reaches only $\varphi_2$ states, and `st2` reaches only $\varphi_3$ states from there, then `st1; st2` reaches only $\varphi_3$ states.
 
 ### Consequence Rules
 
-![[pictures/programverification/08/Lecture08_Pg223_Strengthen_Precondition_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg223_Strengthen_Precondition_Soundness.webp]]
 
 Strengthening the precondition is safe because it reduces the set of starting states.
 
-![[pictures/programverification/08/Lecture08_Pg224_Weakening_Postcondition_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg224_Weakening_Postcondition_Soundness.webp]]
 
 Weakening the postcondition is safe because it enlarges the set of accepted final states.
 
@@ -162,13 +162,13 @@ Weakening the postcondition is safe because it enlarges the set of accepted fina
 
 ### Conditional Rule
 
-![[pictures/programverification/08/Lecture08_Pg226_Conditional_Rule_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg226_Conditional_Rule_Soundness.webp]]
 
 The conditional relation is the union of two guarded branch relations. If the then branch is valid under `expr` and the else branch is valid under `!expr`, the whole conditional is valid.
 
 ### While Rule
 
-![[pictures/programverification/08/Lecture08_Pg227_While_Rule_Soundness.png]]
+![[pictures/programverification/08/Lecture08_Pg227_While_Rule_Soundness.webp]]
 
 The loop semantics uses reflexive transitive closure. The proof shows by induction over the number of iterations that the invariant is preserved after every finite loop execution. At exit, the guard is false, so the postcondition is $\varphi \land \lnot expr$.
 
@@ -176,7 +176,7 @@ The loop semantics uses reflexive transitive closure. The proof shows by inducti
 
 ## 6. Soundness of the Whole System
 
-![[pictures/programverification/08/Lecture08_Pg230_Soundness_Theorem.png]]
+![[pictures/programverification/08/Lecture08_Pg230_Soundness_Theorem.webp]]
 
 The final theorem is:
 

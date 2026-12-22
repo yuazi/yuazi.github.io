@@ -39,7 +39,7 @@ The verifier output is either:
 
 ### Typical Specifications
 
-![[pictures/programverification/01/Lecture01_Pg012_Program_Verifier.png]]
+![[pictures/programverification/01/Lecture01_Pg012_Program_Verifier.webp]]
 
 - No division by zero.
 - Array only accessed within its bounds.
@@ -51,7 +51,7 @@ The verifier output is either:
 
 ## Motivation: Why do we care?
 
-![[pictures/programverification/01/Lecture01_Pg018_Motivation.png]]
+![[pictures/programverification/01/Lecture01_Pg018_Motivation.webp]]
 
 Software is everywhere, from your phone to the brakes in your car.
 
@@ -74,7 +74,7 @@ Verification isn't easy. There are three main "boss fights" we have to deal with
 
 ### Challenge 1: Undecidability in Program Verification
 
-![[pictures/programverification/01/Lecture01_Pg022_Challenge_1_Undecidability.png]]
+![[pictures/programverification/01/Lecture01_Pg022_Challenge_1_Undecidability.webp]]
 
 The **Halting Problem** tells us we can't write a perfect verifier that works for _every_ possible program.
 
@@ -82,7 +82,7 @@ The **Halting Problem** tells us we can't write a perfect verifier that works fo
 
 ### Challenge 2: Semantic Ambiguities in Programming Languages
 
-![[pictures/programverification/01/Lecture01_Pg023_Challenge_2_Ambiguities.png]]
+![[pictures/programverification/01/Lecture01_Pg023_Challenge_2_Ambiguities.webp]]
 
 What does `x := -7 / 5` actually do?
 
@@ -94,7 +94,7 @@ To verify a program, we first need a **precise mathematical semantics** for the 
 
 ### 3. Proofs are Hard to Find
 
-![[pictures/programverification/01/Lecture01_Pg024_Challenge_3_Proofs_Hard_To_Find.png]]
+![[pictures/programverification/01/Lecture01_Pg024_Challenge_3_Proofs_Hard_To_Find.webp]]
 
 Consider a loop that modifies `x` and `y`. Even if we know the program is correct, finding the **reason** (the "invariant") is hard.
 
@@ -104,7 +104,7 @@ Consider a loop that modifies `x` and `y`. Even if we know the program is correc
 
 ## Content of this Course
 
-![[pictures/programverification/01/Lecture01_Pg026_Content_Of_This_Course.png]]
+![[pictures/programverification/01/Lecture01_Pg026_Content_Of_This_Course.webp]]
 
 We will cover:
 

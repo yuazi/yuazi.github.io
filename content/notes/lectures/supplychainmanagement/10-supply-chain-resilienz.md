@@ -26,7 +26,7 @@ date: 2026-12-12
 
 ## 1. Resilienz und Supply Chain Resilienz
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg002_Resilienz_Definition.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg002_Resilienz_Definition.webp]]
 
 <p class="image-caption">Zwei Definitionen von Resilienz und die Risikomatrix, deren Feld "geringe Wahrscheinlichkeit und hohe Konsequenz" hervorgehoben ist.</p>
 
@@ -46,7 +46,7 @@ Die Risikomatrix trägt die Eintrittswahrscheinlichkeit gegen den Schweregrad de
 
 ## 2. Die Phasen der Supply Chain Resilienz
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg003_Resilienz_Dreieck.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg003_Resilienz_Dreieck.webp]]
 
 <p class="image-caption">Performance über der Zeit nach einer Störung: acht Phasen und das Resilienz-Dreieck (Sheffi und Rice 2005, S. 42; Bevilacqua et al. 2017, S. 2047).</p>
 
@@ -63,7 +63,7 @@ Die Fläche zwischen dem normalen Leistungsniveau und der eingebrochenen Kurve i
 
 ## 3. Eigenschaften einer resilienten Supply Chain
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg004_Eigenschaften_Resilienter_Sc.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg004_Eigenschaften_Resilienter_Sc.webp]]
 
 <p class="image-caption">Wie oft die Literatur welche Eigenschaft einer resilienten Supply Chain nennt (Biedermann 2018, S. 94; Hohenstein et al. 2015, S. 105).</p>
 
@@ -76,7 +76,7 @@ Das Balkendiagramm zählt die Nennungen in der Literatur. Am häufigsten wird Fl
 
 ## 4. Resilienz-Strategien
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg005_Resilienz_Strategien_Ivanov.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg005_Resilienz_Strategien_Ivanov.webp]]
 
 <p class="image-caption">Resilienz-Strategien nach Visibilität, Agilität und Robustheit, jeweils auf Netzwerk- und Unternehmensebene (Ivanov 2021, S. 41).</p>
 
@@ -93,7 +93,7 @@ Visibilität zeigt, wo eine Störung eintritt. Agilität verschiebt Mengen und W
 
 ### Flexibilität und Supply Chain Resilienz (Brusset und Teller 2017)
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg006_Flexibilitaet_Und_Resilienz.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg006_Flexibilitaet_Und_Resilienz.webp]]
 
 <p class="image-caption">Strukturmodell: externe, Integrations- und Flexibilitätsfähigkeiten und ihr Einfluss auf die Supply Chain Resilienz (Brusset und Teller 2017, S. 59 ff.).</p>
 
@@ -111,7 +111,7 @@ In dieser Studie erklären also die Kooperationskonzepte ECR und VMI aus [[/note
 
 ### Kollaboration, Flexibilität, Visibilität und Geschwindigkeit (Mandal et al. 2016)
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg007_Kollaboration_Visibilitaet_Resilienz.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg007_Kollaboration_Visibilitaet_Resilienz.webp]]
 
 <p class="image-caption">Integrierte Logistikfähigkeiten wirken über Kollaboration, Visibilität, Flexibilität und Geschwindigkeit auf die Resilienz (Mandal et al. 2016, S. 544 ff.).</p>
 
@@ -136,7 +136,7 @@ Nicht signifikant sind Kollaboration → Geschwindigkeit (0,082), Visibilität �
 > [!note] Nicht klausurrelevant
 > Die beiden COVID-19-Folien tragen den Sticker "Praxisbeispiele".
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg008_Covid_Puffern_Ueberbruecken.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg008_Covid_Puffern_Ueberbruecken.webp]]
 
 <p class="image-caption">Zwei Resilienz-Strategien nach der Resource Dependence Theorie: Puffern und Überbrücken (Spieske et al. 2022).</p>
 
@@ -145,7 +145,7 @@ Spieske et al. untersuchen europäische Gesundheits-Supply-Chains mit der Resour
 - Puffern ("Buffering"): Multiple Sourcing, Sicherheitsbestände, vertikale Integration. Das Unternehmen macht sich von einzelnen Partnern unabhängiger.
 - Überbrücken ("Bridging"): gemeinsame Nutzung von Informationen und Ressourcen, gemeinsame Planung und Entscheidungsfindung, Koopetition. Das Unternehmen bindet sich enger an seine Partner.
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg009_Covid_Propositionen.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg009_Covid_Propositionen.webp]]
 
 <p class="image-caption">Sieben Propositionen zu Herstellern medizinischer Hilfsmittel und Krankenhäusern, verortet in der Gesundheits-Supply-Chain.</p>
 
@@ -161,7 +161,7 @@ Spieske et al. untersuchen europäische Gesundheits-Supply-Chains mit der Resour
 
 ## 6. Supply Chain Antifragilität
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg010_Antifragilitaet.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg010_Antifragilitaet.webp]]
 
 <p class="image-caption">Die Triade nach Taleb (2012): Fragilität, Robustheit/Resilienz und Antifragilität.</p>
 
@@ -177,7 +177,7 @@ Nikookar et al. (2021) definieren:
 
 > Supply Chain Antifragilität: "[...] a living supply chain that can gain from disorder. The antifragile supply chain is dynamic and fluid, not static, and it evolves and improves with unpredictable disorder as the inherent characteristic of today's business world. Instead of accepting negative consequences and thinking about how to "bounce back," antifragile supply chains allow us to turn challenges into opportunities and thrive in the world of randomness."
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg011_Antifragilitaet_Framework.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg011_Antifragilitaet_Framework.webp]]
 
 <p class="image-caption">Antifragilität-Framework: Wachstum nach der Disruption und Aufbau von Resilienz (Nikookar et al. 2024, S. 20).</p>
 
@@ -196,13 +196,13 @@ Nikookar et al. (2024) nennen fünf Fähigkeiten, die zusammen Wachstum nach ein
 
 Die Folien setzen das Ericsson-Beispiel aus [[/notes/lectures/supplychainmanagement/09-supply-chain-risikomanagement|Lerneinheit 09]] fort: Wie hat sich das Risikomanagement nach dem Brand bei Philips weiterentwickelt?
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg012_Ericsson_Entwicklung.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg012_Ericsson_Entwicklung.webp]]
 
 <p class="image-caption">Zeitleiste der Ereignisse und Veränderungen bei Ericsson bis zum Erdbeben in Japan 2011 (Norrman und Wieland 2020, S. 665).</p>
 
 Norrman und Wieland (2020) zeichnen die Entwicklung als Zeitleiste in sechs Bahnen: Vorfälle, wichtige Unternehmensänderungen, technische Fähigkeiten, Supply-Praktiken, Sourcing-Praktiken, Security-Praktiken und Lernen. Bis 2011 treffen Ericsson unter anderem ein Stromausfall, die Finanzkrise mit Lieferantenproblemen, ein Vulkanausbruch und das Erdbeben mit Tsunami in Japan. In derselben Zeit führt Ericsson verstreute Vertriebsgesellschaften in eine ERP-Plattform zusammen, nutzt ein Krisenbüro und eine Google-Earth-Karte ("site@risk"), weitet den SCRM-Fokus auf die nachgelagerten Distributionszentren aus und lernt "from few heroes to formalized line", also weg von Einzelpersonen hin zu festen Abläufen.
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg013_Ericsson_Erdbeben_2011.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg013_Ericsson_Erdbeben_2011.webp]]
 
 <p class="image-caption">Ericssons Reaktion auf das Erdbeben und den Tsunami in Japan 2011 (Norrman und Wieland 2020, S. 648 ff.).</p>
 
@@ -215,7 +215,7 @@ Nach dem Erdbeben 2011 umfasst der erste Scope 37 Lieferanten mit 104 Produktion
 - übergangsweise am Spot-Markt beschaffen,
 - in den ersten Wochen verstärkt mit Lieferanten und Kunden kommunizieren.
 
-![[pictures/supplychainmanagement/10/Lecture10_Pg014_Ericsson_Entwicklung_Fortsetzung.png]]
+![[pictures/supplychainmanagement/10/Lecture10_Pg014_Ericsson_Entwicklung_Fortsetzung.webp]]
 
 <p class="image-caption">Die Zeitleiste über 2011 hinaus (Norrman und Wieland 2020, S. 665).</p>
 

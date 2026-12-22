@@ -8,7 +8,7 @@ date: 2026-11-05
 
 Several physical systems can serve as qubits, and none has won yet. They differ in how fast their gates run, how long their coherence lasts, which qubits can interact directly, and what stops them from scaling. I keep this page for one reason: a circuit that looks identical on paper compiles and performs very differently on each platform, so it helps to know what the machine underneath can and cannot do. All figures below are rough orders of magnitude that vary by device, vendor and year. Treat them as a way to compare platforms, not as specifications.
 
-![[pictures/topics/quantum/quantum-hardware.png]]
+![[pictures/topics/quantum/quantum-hardware.webp]]
 
 <p class="image-caption">A real quantum computer: most of what you see keeps the chip colder than outer space. Image: IBM Research, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>.</p>
 
@@ -38,7 +38,7 @@ Strengths are speed and a mature chip-fabrication process. Weaknesses are fixed 
 
 ## 3. Trapped Ions
 
-![[pictures/topics/quantum/quantum-hardware-1.png]]
+![[pictures/topics/quantum/quantum-hardware-1.webp]]
 
 <p class="image-caption">Trapped ions: single charged atoms held still by electric fields and poked with lasers. Image: National Institute of Standards and Technology, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Quantum_Computing;_Ion_Trapping_(5941055642).jpg">Wikimedia Commons</a>.</p>
 
@@ -58,7 +58,7 @@ There is no dilution refrigerator, only vacuum and lasers. The open issues are a
 
 ## 5. Photonics
 
-![[pictures/topics/quantum/quantum-hardware-3.png]]
+![[pictures/topics/quantum/quantum-hardware-3.webp]]
 
 <p class="image-caption">Photonic qubits: particles of light guided through tiny channels on a chip. Image: FMNLab, CC BY 4.0, via <a href="https://commons.wikimedia.org/wiki/File:FMN_Lab_electro-optical_integrated_modulator.jpg">Wikimedia Commons</a>.</p>
 

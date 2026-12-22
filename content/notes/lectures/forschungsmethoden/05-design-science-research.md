@@ -21,11 +21,11 @@ date: 2026-10-27
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg003_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg003_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -33,7 +33,7 @@ Die Einheit behandelt das Memorandum zur gestaltungsorientierten WI, Artefakte u
 
 ## 2. Memorandum zur gestaltungsorientierten Wirtschaftsinformatik
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg006_Memorandum_Zur_Gestaltungsorientierten_Wirtschaftsinformatik.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg006_Memorandum_Zur_Gestaltungsorientierten_Wirtschaftsinformatik.webp]]
 
 <p class="image-caption">Ziele des Memorandums (Österle u. a. 2010).</p>
 
@@ -41,7 +41,7 @@ Das Memorandum (Österle u. a. 2010, 2011) ist eine Antwort der europäischen WI
 
 ### Vier Prinzipien
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg007_Vier_Prinzipien.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg007_Vier_Prinzipien.webp]]
 
 <p class="image-caption">Abstraktion, Originalität, Begründung und Nutzen.</p>
 
@@ -54,7 +54,7 @@ Das Memorandum (Österle u. a. 2010, 2011) ist eine Antwort der europäischen WI
 
 ### Was sind Artefakte?
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg009_Was_Sind_Artefakte.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg009_Was_Sind_Artefakte.webp]]
 
 <p class="image-caption">Artefakte nach Herbert A. Simon.</p>
 
@@ -62,7 +62,7 @@ Nach Herbert A. Simons nobelpreisgekrönter Arbeit (The Sciences of the Artifici
 
 ### Design Science und Designtheorie
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg010_Design_Science_Und_Designtheorie.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg010_Design_Science_Und_Designtheorie.webp]]
 
 <p class="image-caption">Definitionen von Design Science und Designtheorie.</p>
 
@@ -70,7 +70,7 @@ Design Science ist "the scientific study and creation of artifacts as they are d
 
 ## 4. Der Design Science Research Ansatz
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg012_Der_Design_Science_Research_Ansatz.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg012_Der_Design_Science_Research_Ansatz.webp]]
 
 <p class="image-caption">Prinzipien von Design Science Research.</p>
 
@@ -78,7 +78,7 @@ DSR ist der prominenteste Ansatz der gestaltungsorientierten WI: ein Forschungsa
 
 ### Das DSR-Framework
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg013_Das_Dsr_Framework.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg013_Das_Dsr_Framework.webp]]
 
 <p class="image-caption">Das DSR-Framework mit Relevance, Design und Rigor Cycle (Hevner u. a. 2004).</p>
 
@@ -92,7 +92,7 @@ DSR läuft zyklisch: Der Relevance Cycle bringt Anforderungen aus der Umgebung u
 
 ### Vorgehensmodell nach Peffers u. a. (2007)
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg014_Vorgehensmodell_Nach_Peffers_U_A_2007.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg014_Vorgehensmodell_Nach_Peffers_U_A_2007.webp]]
 
 <p class="image-caption">Das Vorgehensmodell nach Peffers u. a. (2007) mit Einstiegspunkten.</p>
 
@@ -107,7 +107,7 @@ Der Prozess iteriert, und es gibt vier Einstiegspunkte: problemzentriert, zielze
 
 ### Evaluationskriterien für Artefakte
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg015_Evaluationskriterien_F_R_Artefakte.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg015_Evaluationskriterien_F_R_Artefakte.webp]]
 
 <p class="image-caption">Kriterien zur Wiederverwendbarkeit von DSR-Artefakten (Iivari u. a. 2018).</p>
 
@@ -117,7 +117,7 @@ Iivari u. a. (2018) bewerten die Wiederverwendbarkeit von DSR-Artefakten, insbes
 
 ### Elemente praxeologischer Aussagen
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg017_Elemente_Praxeologischer_Aussagen.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg017_Elemente_Praxeologischer_Aussagen.webp]]
 
 <p class="image-caption">Gestaltungsparameter, -bedingungen, -wirkungen und -ziele (Kubicek 1975, Herzwurm 2000).</p>
 
@@ -125,7 +125,7 @@ Der Bezugsrahmen nach Kubicek (1975) und Herzwurm (2000) verbindet vier Elemente
 
 ### Ebenen der Koevolution
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg018_Ebenen_Der_Koevolution.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg018_Ebenen_Der_Koevolution.webp]]
 
 <p class="image-caption">Umwelt, Netzwerkstrukturen und Einzelorganisationen über die Zeit (Hoffmann 2010).</p>
 
@@ -133,7 +133,7 @@ Hoffmann (2010) zeigt, dass sich Umwelt (institutionell, technologisch, wettbewe
 
 ### Stuttgarter Bezugsrahmen zur situativen Gestaltung
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg019_Stuttgarter_Bezugsrahmen_Zur_Situativen_Gestaltung.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg019_Stuttgarter_Bezugsrahmen_Zur_Situativen_Gestaltung.webp]]
 
 <p class="image-caption">Der Stuttgarter Bezugsrahmen mit IuK-Systemen im Zentrum.</p>
 
@@ -141,7 +141,7 @@ Der Stuttgarter Bezugsrahmen stellt IuK-Systeme ins Zentrum eines Netzes aus Con
 
 ### Checkliste für Gestaltungsempfehlungen
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg020_Checkliste_F_R_Gestaltungsempfehlungen.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg020_Checkliste_F_R_Gestaltungsempfehlungen.webp]]
 
 <p class="image-caption">Checkliste für Gestaltungsempfehlungen (Wache u. a. 2022).</p>
 
@@ -155,7 +155,7 @@ Wache u. a. (2022) geben fünf Hinweise:
 
 ## 6. Method Engineering
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg022_Method_Engineering.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg022_Method_Engineering.webp]]
 
 <p class="image-caption">Methoden als DSR-Artefakt.</p>
 
@@ -163,7 +163,7 @@ Methoden sind ein mögliches DSR-Artefakt. Method Engineering (ME) befasst sich 
 
 ### Konfigurationsprozess
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg023_Konfigurationsprozess.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg023_Konfigurationsprozess.webp]]
 
 <p class="image-caption">Der Konfigurationsprozess des Method Engineering.</p>
 
@@ -171,7 +171,7 @@ Das Projektumfeld wird charakterisiert, passende Methodenfragmente werden aus ei
 
 ### DSR und Situational Method Engineering
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg024_Dsr_Und_Situational_Method_Engineering.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg024_Dsr_Und_Situational_Method_Engineering.webp]]
 
 <p class="image-caption">Zusammenspiel von DSR und Situational Method Engineering am Beispiel IoT in der Landwirtschaft.</p>
 
@@ -179,7 +179,7 @@ Beide lassen sich verbinden: DSR liefert Relevance, Design und Rigor Cycle, Situ
 
 ### WIUS-Bezugsrahmen für umfassende methodische Ansätze
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg025_Wius_Bezugsrahmen_F_R_Umfassende_Methodische.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg025_Wius_Bezugsrahmen_F_R_Umfassende_Methodische.webp]]
 
 <p class="image-caption">Methode, Rollen, Softwaretool, Qualität und Situation.</p>
 
@@ -187,7 +187,7 @@ Ein umfassender methodischer Ansatz beantwortet fünf Fragen: Wie wird die Metho
 
 ### Forschungsprojekte am WIUS
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg026_Forschungsprojekte_Am_Wius.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg026_Forschungsprojekte_Am_Wius.webp]]
 
 <p class="image-caption">Forschungsprojekte am WIUS.</p>
 
@@ -195,11 +195,11 @@ Die Projekte reichen von agilen Prozessmodellen in multidisziplinärer Produkten
 
 ### Beispielprojekt: Product-Backlog-Priorisierung in Scrum
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg027_Beispielprojekt_Product_Backlog_Priorisierung_In_Scrum.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg027_Beispielprojekt_Product_Backlog_Priorisierung_In_Scrum.webp]]
 
 <p class="image-caption">Das Projekt zur agilen Anforderungspriorisierung in verteilten Scrum-Projekten (Modell 2022).</p>
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg028_Beispielprojekt_Product_Backlog_Priorisierung_In_Scrum.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg028_Beispielprojekt_Product_Backlog_Priorisierung_In_Scrum.webp]]
 
 <p class="image-caption">Problem und Bedarf: der Product Owner als Flaschenhals.</p>
 
@@ -209,7 +209,7 @@ Das Projekt hat zwei Teilziele: ein konzeptuelles Modell zur agilen Anforderungs
 
 ## 7. Evaluation in der Wirtschaftsinformatik
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg030_Evaluation_In_Der_Wirtschaftsinformatik.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg030_Evaluation_In_Der_Wirtschaftsinformatik.webp]]
 
 <p class="image-caption">Was ist eine wissenschaftliche Evaluation?</p>
 
@@ -217,7 +217,7 @@ Allgemein ist Evaluation die Prüfung einer Theorie an Daten, also ein Hypothese
 
 ### Evaluationsmethoden
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg031_Evaluationsmethoden.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg031_Evaluationsmethoden.webp]]
 
 <p class="image-caption">Übersicht der Evaluationsmethoden (Peffers u. a. 2012).</p>
 
@@ -238,11 +238,11 @@ Alle Belege für den Wert des Artefakts gehören in die Arbeit, Rohdaten gegeben
 
 ## 8. Prototyping
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg032_Prototyping.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg032_Prototyping.webp]]
 
 <p class="image-caption">Prototyping nach Budde u. a. (1992) und der Lean-Startup-Zyklus.</p>
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg033_Prototyping.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg033_Prototyping.webp]]
 
 <p class="image-caption">Beispiele für Prototypen in der Softwareentwicklung.</p>
 
@@ -250,7 +250,7 @@ Alle Belege für den Wert des Artefakts gehören in die Arbeit, Rohdaten gegeben
 
 ### Klassifikation von Prototypen
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg034_Klassifikation_Von_Prototypen.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg034_Klassifikation_Von_Prototypen.webp]]
 
 <p class="image-caption">Horizontaler und vertikaler Prototyp, Vollsystem und MVP.</p>
 
@@ -261,7 +261,7 @@ Alle Belege für den Wert des Artefakts gehören in die Arbeit, Rohdaten gegeben
 
 ### Ergebnistyp oder Evaluationsmethode?
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg035_Ergebnistyp_Oder_Evaluationsmethode.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg035_Ergebnistyp_Oder_Evaluationsmethode.webp]]
 
 <p class="image-caption">Prototypen als Ergebnistyp oder als Evaluationsmethode.</p>
 
@@ -269,7 +269,7 @@ Im Vorgehensmodell von Peffers u. a. (2007) kann ein Prototyp ein eigenständige
 
 ### Evaluation mit Prototypen
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg036_Evaluation_Mit_Prototypen.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg036_Evaluation_Mit_Prototypen.webp]]
 
 <p class="image-caption">Wozu die Evaluation mit Prototypen dient.</p>
 
@@ -277,7 +277,7 @@ Ein Prototyp weist nach, dass das Artefakt in einer bestimmten Umgebung (Unterne
 
 ### Proof-of-\* Evaluation
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg037_Proof_Of_Evaluation.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg037_Proof_Of_Evaluation.webp]]
 
 <p class="image-caption">Proof of Concept, Proof of Value und Proof of Use (Nunamaker u. a. 2015).</p>
 
@@ -285,15 +285,15 @@ Nunamaker u. a. (2015) unterscheiden drei Stufen: Proof of Concept (eher ein ver
 
 ## 9. Evaluation mit Fokusgruppen, Gruppen-Delphi und Thinking Aloud
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg038_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg038_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.webp]]
 
 <p class="image-caption">Evaluation mit Fokusgruppen und Expertenworkshops.</p>
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg040_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg040_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.webp]]
 
 <p class="image-caption">Gruppen-Delphi zur Strukturierung von Workshops.</p>
 
-![[pictures/forschungsmethoden/05/Lecture05_Pg041_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.png]]
+![[pictures/forschungsmethoden/05/Lecture05_Pg041_Evaluation_Mit_Fokusgruppen_Gruppen_Delphi_Und.webp]]
 
 <p class="image-caption">Thinking-Aloud-Tests.</p>
 

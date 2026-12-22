@@ -32,7 +32,7 @@ This course is **in-depth, hands-on, and advanced** - it assumes prior exposure 
 
 ## Refresher: Neural Networks
 
-![[pictures/mpl/01/Lecture01_Pg041_Refresher_Neural_Networks_Architectures.png]]
+![[pictures/mpl/01/Lecture01_Pg041_Refresher_Neural_Networks_Architectures.webp]]
 
 <p class="image-caption">A compact refresher on feed-forward network structure: inputs, hidden layers, and outputs.</p>
 
@@ -51,7 +51,7 @@ where:
 
 ### Multi-Layer Perceptron (MLP)
 
-![[pictures/mpl/01/Lecture01_Pg030_Multi_Layer_Perceptron_Mlp.png]]
+![[pictures/mpl/01/Lecture01_Pg030_Multi_Layer_Perceptron_Mlp.webp]]
 
 <p class="image-caption">A basic MLP with layers stacked on top of each other.</p>
 
@@ -91,7 +91,7 @@ So the network is gradually **rewriting the problem into a space where the final
 
 ### Why Activation Functions?
 
-![[pictures/mpl/01/Lecture01_Pg093_Why_Activation_Functions_Clean.png]]
+![[pictures/mpl/01/Lecture01_Pg093_Why_Activation_Functions_Clean.webp]]
 
 <p class="image-caption">Nonlinear activations are what let us learn complex patterns.</p>
 
@@ -107,7 +107,7 @@ $$f = W_3 \max(0,\, W_2 \max(0,\, W_1 x))$$
 
 ### Brain Analogy - Be Careful
 
-![[pictures/mpl/01/Lecture01_Pg040_Brain_Analogy_Be_Careful.png]]
+![[pictures/mpl/01/Lecture01_Pg040_Brain_Analogy_Be_Careful.webp]]
 
 <p class="image-caption">The brain analogy is a good start, but real neurons are way more complex.</p>
 
@@ -120,7 +120,7 @@ Biological neurons ≠ artificial neurons:
 
 ### Universal Approximation Theorem
 
-![[pictures/mpl/01/Lecture01_Pg052_Universal_Approximation_Theorem.png]]
+![[pictures/mpl/01/Lecture01_Pg052_Universal_Approximation_Theorem.webp]]
 
 <p class="image-caption">The math says even a shallow network can model any continuous function.</p>
 
@@ -145,7 +145,7 @@ _(Original proof: Hornik et al., 1989; formal statement: Cybenko, 1989)_
 
 ## Optimisation
 
-![[pictures/mpl/01/Lecture01_Pg002_Optimisation.png]]
+![[pictures/mpl/01/Lecture01_Pg002_Optimisation.webp]]
 
 <p class="image-caption">Optimizing is just about finding the weights that make the loss as small as possible.</p>
 
@@ -155,7 +155,7 @@ $$L(W) = \frac{1}{n} \sum_{i=1}^{n} L_i(W)$$
 
 ### Gradient Descent
 
-![[pictures/mpl/01/Lecture01_Pg061_Gradient_Descent.png]]
+![[pictures/mpl/01/Lecture01_Pg061_Gradient_Descent.webp]]
 
 <p class="image-caption">Gradient descent works by taking small steps downhill to find the minimum.</p>
 
@@ -168,7 +168,7 @@ $$\frac{\partial f(x)}{\partial x} = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}$$
 
 In multiple dimensions, the gradient is the vector of partial derivatives along each dimension. The direction of **steepest descent** is the negative gradient.
 
-![[pictures/mpl/01/Lecture01_Pg061_Gradient_Descent_Math.png]]
+![[pictures/mpl/01/Lecture01_Pg061_Gradient_Descent_Math.webp]]
 
 <p class="image-caption">Gradient descent steps "downhill" using the negative slope to find the minimum loss.</p>
 
@@ -201,7 +201,7 @@ while True:
 
 ### Numerical vs. Analytic Gradient
 
-![[pictures/mpl/01/Lecture01_Pg074_Numerical_Vs_Analytic_Gradient.png]]
+![[pictures/mpl/01/Lecture01_Pg074_Numerical_Vs_Analytic_Gradient.webp]]
 
 <p class="image-caption">Comparing numerical and analytic gradients for speed and accuracy.</p>
 
@@ -214,7 +214,7 @@ while True:
 
 ### Batch Training
 
-![[pictures/mpl/01/Lecture01_Pg077_Batch_Training.png]]
+![[pictures/mpl/01/Lecture01_Pg077_Batch_Training.webp]]
 
 <p class="image-caption">Batch training looks at every single sample before making one update.</p>
 
@@ -228,7 +228,7 @@ Process **all** $n$ training samples, then update weights once based on $L(W) = 
 
 ### Stochastic Gradient Descent (SGD)
 
-![[pictures/mpl/01/Lecture01_Pg078_Stochastic_Gradient_Descent_Sgd.png]]
+![[pictures/mpl/01/Lecture01_Pg078_Stochastic_Gradient_Descent_Sgd.webp]]
 
 <p class="image-caption">SGD updates the weights after every single example it sees.</p>
 
@@ -243,11 +243,11 @@ Randomly choose **one** training sample $x_i$, update weights based on $L_i(W)$.
 
 ### Mini-Batch Training
 
-![[pictures/mpl/01/Lecture01_Pg081_Mini_Batch_Training.png]]
+![[pictures/mpl/01/Lecture01_Pg081_Mini_Batch_Training.webp]]
 
 <p class="image-caption">Mini-batches give us a nice balance between speed and stable updates.</p>
 
-![[pictures/mpl/01/Lecture01_Pg083_Mini_Batch_Training.png]]
+![[pictures/mpl/01/Lecture01_Pg083_Mini_Batch_Training.webp]]
 
 <p class="image-caption">This second mini-batch slide makes the tradeoff explicit: cheaper updates than full batch, but less noise than pure SGD.</p>
 
@@ -265,7 +265,7 @@ Seeks a balance between the robustness of SGD and the efficiency of batch gradie
 
 ### Backpropagation
 
-![[pictures/mpl/01/Lecture01_Pg084_Backpropagation.png]]
+![[pictures/mpl/01/Lecture01_Pg084_Backpropagation.webp]]
 
 <p class="image-caption">Backprop uses the chain rule to figure out how much each weight contributed to the error.</p>
 
@@ -273,7 +273,7 @@ How do we compute gradients for nodes in **hidden layers**? → **Backpropagatio
 
 ### Computational Graphs
 
-![[pictures/mpl/01/Lecture01_Pg085_Computational_Graph.png]]
+![[pictures/mpl/01/Lecture01_Pg085_Computational_Graph.webp]]
 
 <p class="image-caption">Computational graphs turn complex math into a sequence of simple, doable steps.</p>
 
@@ -327,9 +327,9 @@ During the backward pass, each gate acts as a "gradient router":
 
 ### Patterns in Backward Flow
 
-![[pictures/mpl/01/Lecture01_Pg090_Patterns_In_Backward_Flow.png]]
+![[pictures/mpl/01/Lecture01_Pg090_Patterns_In_Backward_Flow.webp]]
 
-![[pictures/mpl/01/Lecture01_Pg089_Patterns_In_Backward_Flow.png]]
+![[pictures/mpl/01/Lecture01_Pg089_Patterns_In_Backward_Flow.webp]]
 
 <p class="image-caption">Together these two slides summarize how gradients propagate through addition, multiplication, and max operations.</p>
 
@@ -345,7 +345,7 @@ During the backward pass, each gate acts as a "gradient router":
 
 ### Sigmoid
 
-![[pictures/mpl/01/Lecture01_Pg103_Sigmoid_Clean.png]]
+![[pictures/mpl/01/Lecture01_Pg103_Sigmoid_Clean.webp]]
 
 <p class="image-caption">Sigmoid squashes everything between 0 and 1, but it can make gradients disappear.</p>
 
@@ -370,7 +370,7 @@ Squashes numbers to $[0, 1]$. Can be interpreted as a saturating "firing rate" o
 
 ### Tanh
 
-![[pictures/mpl/01/Lecture01_Pg105_Tanh_Clean.png]]
+![[pictures/mpl/01/Lecture01_Pg105_Tanh_Clean.webp]]
 
 <p class="image-caption">Tanh is zero-centered, but it still has the same saturation problems as sigmoid.</p>
 
@@ -382,7 +382,7 @@ $$\tanh(x) = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$
 
 ### ReLU
 
-![[pictures/mpl/01/Lecture01_Pg093_Relu_Clean.png]]
+![[pictures/mpl/01/Lecture01_Pg093_Relu_Clean.webp]]
 
 <p class="image-caption">ReLU is fast and efficient, but watch out for "dead" neurons that stop learning.</p>
 
@@ -402,7 +402,7 @@ _(Krizhevsky et al., 2012; Nair and Hinton, 2010)_
 
 ### Leaky ReLU / PReLU
 
-![[pictures/mpl/01/Lecture01_Pg115_Leaky_Relu_Prelu.png]]
+![[pictures/mpl/01/Lecture01_Pg115_Leaky_Relu_Prelu.webp]]
 
 <p class="image-caption">Leaky ReLU keeps a small slope for negative values so neurons never truly die.</p>
 
@@ -416,7 +416,7 @@ _(Maas et al., 2013; He et al., 2015)_
 
 ### ELU (Exponential Linear Unit)
 
-![[pictures/mpl/01/Lecture01_Pg093_Elu_Exponential_Linear_Unit.png]]
+![[pictures/mpl/01/Lecture01_Pg093_Elu_Exponential_Linear_Unit.webp]]
 
 <p class="image-caption">ELU gives you the best of ReLU but with smoother activations for negative inputs.</p>
 
@@ -431,7 +431,7 @@ _(Clevert et al., 2016)_
 
 ### Maxout
 
-![[pictures/mpl/01/Lecture01_Pg118_Maxout.png]]
+![[pictures/mpl/01/Lecture01_Pg118_Maxout.webp]]
 
 <p class="image-caption">Maxout picks the best of several linear functions to create flexible activation shapes.</p>
 
@@ -445,7 +445,7 @@ _(Goodfellow et al., 2013)_
 
 ### In Practice (TLDR)
 
-![[pictures/mpl/01/Lecture01_Pg119_In_Practice_Tldr.png]]
+![[pictures/mpl/01/Lecture01_Pg119_In_Practice_Tldr.webp]]
 
 <p class="image-caption">Some quick advice on which activation functions to use in practice.</p>
 
@@ -459,7 +459,7 @@ _(Goodfellow et al., 2013)_
 
 ### All-Zero / Constant Init
 
-![[pictures/mpl/01/Lecture01_Pg126_All_Zero_Constant_Init.png]]
+![[pictures/mpl/01/Lecture01_Pg126_All_Zero_Constant_Init.webp]]
 
 <p class="image-caption">Initializing everyone to the same value causes "symmetry" and breaks learning.</p>
 
@@ -467,7 +467,7 @@ If all weights are the same value, all neurons compute **identical gradients** �
 
 ### Small Random Numbers - `W = 0.01 * randn(Din, Dout)`
 
-![[pictures/mpl/01/Lecture01_Pg122_Small_Random_Numbers_W_0_01.png]]
+![[pictures/mpl/01/Lecture01_Pg122_Small_Random_Numbers_W_0_01.webp]]
 
 <p class="image-caption">Tiny initial weights can make the signal fade away as it goes deeper.</p>
 
@@ -478,7 +478,7 @@ Works okay for small networks, but **not** for deep ones:
 
 ### Larger Random Numbers - `W = 0.05 * randn(Din, Dout)` (with tanh)
 
-![[pictures/mpl/01/Lecture01_Pg122_Larger_Random_Numbers_W_0_05.png]]
+![[pictures/mpl/01/Lecture01_Pg122_Larger_Random_Numbers_W_0_05.webp]]
 
 <p class="image-caption">Large initial weights will saturate your activations and stall the training.</p>
 
@@ -487,7 +487,7 @@ Works okay for small networks, but **not** for deep ones:
 
 ### Xavier / Glorot Initialisation (2010)
 
-![[pictures/mpl/01/Lecture01_Pg138_Xavier_Glorot_Initialisation_2010.png]]
+![[pictures/mpl/01/Lecture01_Pg138_Xavier_Glorot_Initialisation_2010.webp]]
 
 <p class="image-caption">Xavier initialization keeps the signal steady as it passes through the network.</p>
 
@@ -505,7 +505,7 @@ Activations are nicely scaled across all layers. **Assumes a zero-centred activa
 
 ### Kaiming / MSRA Initialisation - for ReLU (He et al., 2015)
 
-![[pictures/mpl/01/Lecture01_Pg138_Kaiming_Msra_Initialisation_For_Relu_He.png]]
+![[pictures/mpl/01/Lecture01_Pg138_Kaiming_Msra_Initialisation_For_Relu_He.webp]]
 
 <p class="image-caption">Kaiming initialization is the go-to choice when you’re using ReLU.</p>
 
@@ -688,7 +688,7 @@ In practice, **weight decay + dropout** is a strong baseline regularisation comb
 
 ### PyTorch Implementation: Multi-Layer Perceptron (MLP)
 
-![[pictures/mpl/01/Lecture01_Pg030_Pytorch_Implementation_Multi_Layer_Perceptron_Mlp.png]]
+![[pictures/mpl/01/Lecture01_Pg030_Pytorch_Implementation_Multi_Layer_Perceptron_Mlp.webp]]
 
 <p class="image-caption">A straightforward way to build an MLP using PyTorch.</p>
 
@@ -781,7 +781,7 @@ accuracy = model.score(X_test, y_test)
 
 ---
 
-![[pictures/mpl/01/Lecture01_Pg101_Saturated_Neurons_Kill_The_Gradients.png]]
+![[pictures/mpl/01/Lecture01_Pg101_Saturated_Neurons_Kill_The_Gradients.webp]]
 
 <p class="image-caption">The fullest version of this slide shows the sigmoid saturation cases explicitly, making the zero-gradient failure mode much clearer.</p>
 ## Summary

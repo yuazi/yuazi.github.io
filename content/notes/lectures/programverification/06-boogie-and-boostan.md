@@ -38,7 +38,7 @@ Modern verifiers follow a specific translation chain:
 
 ## Boogie: The Verification Language
 
-![[pictures/programverification/06/Lecture06_Pg149_Boogie.png]]
+![[pictures/programverification/06/Lecture06_Pg149_Boogie.webp]]
 
 Developed by Rustan Leino at Microsoft Research, Boogie is used by tools like **Ultimate Automizer** and **Dafny**.
 
@@ -75,7 +75,7 @@ Boogaloo is an **interpreter** and **symbolic executor** for Boogie. It allows y
 
 ### Command Line Options
 
-![[pictures/programverification/06/Lecture06_Pg150_Boogie_Tools_Boogaloo.png]]
+![[pictures/programverification/06/Lecture06_Pg150_Boogie_Tools_Boogaloo.webp]]
 
 - **`-o [n]`**: Control the total number of **executions** to explore.
 - **`-n [n]`**: Limit the number of executions per **unique sequence of statements** (prevents getting stuck in infinite loops).
@@ -92,7 +92,7 @@ Boogaloo is an **interpreter** and **symbolic executor** for Boogie. It allows y
 
 ## Boostan: The Formal Fragment
 
-![[pictures/programverification/06/Lecture06_Pg154_Boostan.png]]
+![[pictures/programverification/06/Lecture06_Pg154_Boostan.webp]]
 
 Boostan is a simplified version of Boogie used for defining formal relational semantics.
 

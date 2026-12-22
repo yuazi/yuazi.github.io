@@ -27,7 +27,7 @@ date: 2026-12-12
 
 ## 1. Nachhaltige Entwicklung
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg003_Nachhaltige_Entwicklung.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg003_Nachhaltige_Entwicklung.webp]]
 
 <p class="image-caption">Die Brundtland-Definition nachhaltiger Entwicklung und vier politische Rahmenwerke (United Nations 1987, S. 24 f.).</p>
 
@@ -37,7 +37,7 @@ Die Definition stammt aus dem Bericht "Our Common Future" der Weltkommission fü
 
 Rahmenwerke, die darauf aufbauen: die Deutsche Nachhaltigkeitsstrategie, "EUROPE 2020: A strategy for smart, sustainable and inclusive growth", die OECD-Leitsätze für multinationale Unternehmen zu verantwortungsvollem unternehmerischem Handeln und der UN Global Compact.
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg004_Sdg_Fortschritt.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg004_Sdg_Fortschritt.webp]]
 
 <p class="image-caption">Die 17 Sustainable Development Goals der UN und der Stand ihrer Zielvorgaben.</p>
 
@@ -45,7 +45,7 @@ Die Folie zeigt die 17 Sustainable Development Goals (SDGs) und den Stand ihrer 
 
 ## 2. Warum Nachhaltigkeit im Supply Chain Management?
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg005_Warum_Nachhaltigkeit_Im_Scm.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg005_Warum_Nachhaltigkeit_Im_Scm.webp]]
 
 <p class="image-caption">Druck und Anreize, Motivatoren und Barrieren für nachhaltiges SCM (Seuring und Müller 2008, S. 460; Sajjad et al. 2015, S. 647 ff.).</p>
 
@@ -63,7 +63,7 @@ Barrieren sind mangelnde Aufmerksamkeit und mangelndes Bewusstsein, verhaltensbe
 
 ## 3. Sustainable Supply Chain Management
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg006_Sustainable_Scm.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg006_Sustainable_Scm.webp]]
 
 <p class="image-caption">SSCM als Schnittmenge aus Umwelt-, sozialer und wirtschaftlicher Performance, getragen von Strategie, Kultur, Transparenz und Risikomanagement (Carter und Rogers 2008, S. 368 f.; Carter und Easton 2011, S. 48).</p>
 
@@ -84,7 +84,7 @@ Vier Bestandteile tragen SSCM, und damit beantwortet die Folie die erste Leitfra
 
 ## 4. Green Supply Chain Management
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg007_Green_Scm.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg007_Green_Scm.webp]]
 
 <p class="image-caption">GSCM-Definition nach Srivastava (2007) und die vier Umweltstrategien nach Orsato (2006).</p>
 
@@ -103,13 +103,13 @@ Hart (1995) nennt drei Umweltstrategien: Vermeidung von Umweltverschmutzung, Pro
 
 ### GSCM-Praktiken
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg008_Gscm_Praktiken_Strategisch.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg008_Gscm_Praktiken_Strategisch.webp]]
 
 <p class="image-caption">Strategische und innovative GSCM-Praktiken über Upstream, intern und Downstream (Herrmann et al. 2021, S. 13).</p>
 
 Herrmann et al. (2021) ordnen die Praktiken nach ihrer Reichweite in der Kette (upstream, intern, downstream) und nach ihrer Art. Die strategischen und innovativen Praktiken sind Environmental Strategy, Supplier Cooperation, Green Performance, Customer Cooperation, Communication, Investment Recovery, Green Product, Green Process, Eco Design, Organizational, Green Marketing, Green Market und Environmental Technology. Viele davon reichen über mehrere Stufen.
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg009_Gscm_Praktiken_Operativ.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg009_Gscm_Praktiken_Operativ.webp]]
 
 <p class="image-caption">Operative GSCM-Praktiken entlang der Kette (Herrmann et al. 2021, S. 13).</p>
 
@@ -117,7 +117,7 @@ Die operativen Praktiken folgen dem Materialfluss: Green Purchase, Green Manufac
 
 ### GSCM-Praktiken und Performance (Green et al. 2012)
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg010_Gscm_Performance.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg010_Gscm_Performance.webp]]
 
 <p class="image-caption">Pfadmodell: zwei Phasen von GSCM-Praktiken und ihre Erfolgsauswirkungen (Green et al. 2012, S. 290 ff.).</p>
 
@@ -127,7 +127,7 @@ Die Erfolgskette verläuft weiter von der Umwelt- zur ökonomischen Performance 
 
 ### Kritische Perspektive: Green Washing
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg011_Green_Washing.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg011_Green_Washing.webp]]
 
 <p class="image-caption">Ursachen von Green Washing im SCM und Maßnahmen dagegen (Ines et al. 2023, S. 1 ff.).</p>
 
@@ -139,7 +139,7 @@ Dagegen helfen nach Ines et al. (2023): Beziehungen zwischen lokalen Unternehmen
 
 ### Green Bullwhip-Effekt
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg012_Green_Bullwhip.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg012_Green_Bullwhip.webp]]
 
 <p class="image-caption">Umweltanforderungen laufen vom Markt über den Kunden und den OEM zum Lieferanten und verstärken sich dabei (Seles et al. 2016; Lo 2014; Lee et al. 2014).</p>
 
@@ -153,7 +153,7 @@ Umweltanforderungen werden über Druckmechanismen weitergegeben: Vorschriften, A
 
 ### Supply Chain Position Paradox (Schmidt et al. 2017)
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg013_Position_Paradox.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg013_Position_Paradox.webp]]
 
 <p class="image-caption">Kundennahe Unternehmen setzen mehr GSCM-Praktiken um, gewinnen aber weniger Performance daraus (Schmidt et al. 2017, S. 3 ff.).</p>
 
@@ -173,7 +173,7 @@ Zusammen mit dem Green Bullwhip beantwortet das die dritte Leitfrage: Die Positi
 
 ## 6. Circular Economy
 
-![[pictures/supplychainmanagement/11/Lecture11_Pg014_Circular_Economy.png]]
+![[pictures/supplychainmanagement/11/Lecture11_Pg014_Circular_Economy.webp]]
 
 <p class="image-caption">Definition, Prinzipien und Geschäftsmodelle der Circular Economy (Geissdörfer et al. 2017, S. 759; Baldassarre et al. 2019, S. 448; Nikolaou et al. 2021, S. 12).</p>
 

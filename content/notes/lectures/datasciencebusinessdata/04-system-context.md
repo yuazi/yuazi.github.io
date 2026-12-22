@@ -22,7 +22,7 @@ date: 2026-10-27
 
 ## 1. New System Landscapes
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg003_New_System_Landscapes.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg003_New_System_Landscapes.webp]]
 
 <p class="image-caption">Big data components next to established BI components, overlaid with product logos.</p>
 
@@ -30,7 +30,7 @@ The new system landscape combines established BI components with big data compon
 
 ### The Tool Market
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg005_The_Tool_Market.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg005_The_Tool_Market.webp]]
 
 <p class="image-caption">The 2025 MAD landscape of machine learning, AI and data vendors (FirstMark).</p>
 
@@ -38,11 +38,11 @@ Filled with product logos, the same landscape becomes crowded: Kafka, Storm, Fli
 
 ## 2. The Model and Its Tools
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg006_The_Model_And_Its_Tools.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg006_The_Model_And_Its_Tools.webp]]
 
 <p class="image-caption">A premium customer model: built with scikit-learn and random forests, used for exploration or in applications.</p>
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg007_The_Model_And_Its_Tools.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg007_The_Model_And_Its_Tools.webp]]
 
 <p class="image-caption">Visualized as a Sankey diagram, handed to IT as a Jupyter notebook in Git, coordinated through a workbench.</p>
 
@@ -57,7 +57,7 @@ At the heart of advanced and predictive analytics is an algorithmic or statistic
 
 ## 3. Tools for the Model Lifecycle
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg008_Tools_For_The_Model_Lifecycle.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg008_Tools_For_The_Model_Lifecycle.webp]]
 
 <p class="image-caption">Tool types by focus, from completed analytics services to platforms and languages.</p>
 
@@ -74,7 +74,7 @@ Tools differ by how much of the model they provide:
 
 ### Foundation Models
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg009_Foundation_Models.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg009_Foundation_Models.webp]]
 
 <p class="image-caption">Foundation models can be adapted with little data or prompted without parameter updates.</p>
 
@@ -82,7 +82,7 @@ The range of ready-made models and templates that can be adapted quickly through
 
 ## 4. The Tool Environment of a Data Scientist
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg010_The_Tool_Environment_Of_A_Data.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg010_The_Tool_Environment_Of_A_Data.webp]]
 
 <p class="image-caption">The tool environment of a data scientist: data sources, model creation tools, analytical models and distribution (based on Baars 2016).</p>
 
@@ -99,7 +99,7 @@ An analytics workbench can wrap the whole environment for access control and adm
 
 ### Tool With Model Templates: Fraud Detection
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg011_Tool_With_Model_Templates_Fraud_Detection.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg011_Tool_With_Model_Templates_Fraud_Detection.webp]]
 
 <p class="image-caption">The fraud detection tool of deepsense.ai with prepared model templates.</p>
 
@@ -107,7 +107,7 @@ The fraud detection tool by deepsense.ai comes with prepared model templates. It
 
 ### Tool for a Method Group: Process Mining
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg012_Tool_For_A_Method_Group_Process.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg012_Tool_For_A_Method_Group_Process.webp]]
 
 <p class="image-caption">A purchase-to-pay analysis in the Celonis process mining tool.</p>
 
@@ -115,11 +115,11 @@ Celonis is a tool for one group of methods, process mining. The example shows a 
 
 ### Data Science Environments: RapidMiner and SPSS Modeler
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg013_Data_Science_Environments_Rapidminer_And_Spss.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg013_Data_Science_Environments_Rapidminer_And_Spss.webp]]
 
 <p class="image-caption">A process of operators in RapidMiner.</p>
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg015_Data_Science_Environments_Rapidminer_And_Spss.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg015_Data_Science_Environments_Rapidminer_And_Spss.webp]]
 
 <p class="image-caption">An excerpt of a real ML process in SPSS Modeler (Hecht and Rathgeb 2015).</p>
 
@@ -127,7 +127,7 @@ Data science environments like RapidMiner and IBM SPSS Modeler let analysts buil
 
 ## 6. AutoML, Low-Code AI, No-Code AI and Augmented Analytics
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg016_Automl_Low_Code_Ai_No_Code.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg016_Automl_Low_Code_Ai_No_Code.webp]]
 
 <p class="image-caption">AutoML (Truong et al. 2019), low-code and no-code AI (Keil 2022) and augmented analytics.</p>
 
@@ -137,7 +137,7 @@ Data science environments like RapidMiner and IBM SPSS Modeler let analysts buil
 
 ### AutoML in Data Preprocessing
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg017_Automl_In_Data_Preprocessing.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg017_Automl_In_Data_Preprocessing.webp]]
 
 <p class="image-caption">Automatic Data Preparation in IBM SPSS Modeler.</p>
 
@@ -145,7 +145,7 @@ An early example is "Automatic Data Preparation" in IBM SPSS Modeler.
 
 ### Talk to Your Data?
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg018_Talk_To_Your_Data.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg018_Talk_To_Your_Data.webp]]
 
 <p class="image-caption">Can LLMs augment ML solutions, and will chatbots replace low-code and no-code tools?</p>
 
@@ -153,7 +153,7 @@ The next step in no-code ML may be to talk to your data. The slide asks how an L
 
 ## 7. Programming Languages for Data Science
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg019_Programming_Languages_For_Data_Science.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg019_Programming_Languages_For_Data_Science.webp]]
 
 <p class="image-caption">A random forest in R: import, training, prediction, accuracy and ROC curve in a few lines.</p>
 
@@ -161,11 +161,11 @@ Development environments and analysis-oriented languages give the most freedom. 
 
 ### Language Rankings
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg020_Language_Rankings.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg020_Language_Rankings.webp]]
 
 <p class="image-caption">The top programming languages for machine learning (GeeksforGeeks).</p>
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg021_Language_Rankings.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg021_Language_Rankings.webp]]
 
 <p class="image-caption">AI programming languages by TIOBE rating, use case and job demand.</p>
 
@@ -186,7 +186,7 @@ GeeksforGeeks ranks the top languages for machine learning as Python, R, Java, J
 
 ### Languages by Context of Use
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg022_Languages_By_Context_Of_Use.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg022_Languages_By_Context_Of_Use.webp]]
 
 <p class="image-caption">Languages for ML and data science by context of use and special features.</p>
 
@@ -203,11 +203,11 @@ GeeksforGeeks ranks the top languages for machine learning as Python, R, Java, J
 
 ### Python
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg023_Python.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg023_Python.webp]]
 
 <p class="image-caption">Python as a general-purpose language, from IT automation to deep learning frameworks.</p>
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg024_Python.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg024_Python.webp]]
 
 <p class="image-caption">The characteristics of Python and the growth of PyPI.</p>
 
@@ -224,7 +224,7 @@ Its characteristics:
 
 ## 8. Distributing Results, Models and Model Templates
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg025_Distributing_Results_Models_And_Model_Templates.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg025_Distributing_Results_Models_And_Model_Templates.webp]]
 
 <p class="image-caption">Distribution channels by subject (results or models) and recipient (humans or machines).</p>
 
@@ -237,7 +237,7 @@ Distribution channels differ by what is distributed (results or models and model
 
 ### Data Exchange Formats
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg026_Data_Exchange_Formats.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg026_Data_Exchange_Formats.webp]]
 
 <p class="image-caption">The same maintenance case as CSV, XML and JSON.</p>
 
@@ -245,7 +245,7 @@ Common exchange formats are CSV, XML and JSON. The slide shows the same elevator
 
 ### Data Science Notebooks
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg027_Data_Science_Notebooks.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg027_Data_Science_Notebooks.webp]]
 
 <p class="image-caption">A Jupyter notebook mixing explanations and Python code, before and after execution.</p>
 
@@ -253,7 +253,7 @@ Jupyter notebooks mix HTML or Markdown cells for comments and explanations with 
 
 ### Version Management Systems
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg028_Version_Management_Systems.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg028_Version_Management_Systems.webp]]
 
 <p class="image-caption">A GitHub repository for teaching cluster analysis.</p>
 
@@ -261,7 +261,7 @@ Models and model templates can also be shared through source code and version ma
 
 ## 9. Workbenches
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg029_Workbenches.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg029_Workbenches.webp]]
 
 <p class="image-caption">A workbench bundling Jupyter, Zeppelin and RStudio.</p>
 
@@ -269,7 +269,7 @@ Workbenches are data science and data analysis environments that bundle several 
 
 ## 10. Cloud Computing for Data Science
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg030_Cloud_Computing_For_Data_Science.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg030_Cloud_Computing_For_Data_Science.webp]]
 
 <p class="image-caption">Why ML and data mining suit cloud services, and the question of downsides.</p>
 
@@ -286,7 +286,7 @@ Cloud services provide scalable, shared, internet-based infrastructure, platform
 
 ### Cloud Analytics Offerings
 
-![[pictures/datasciencebusinessdata/04/Lecture04_Pg031_Cloud_Analytics_Offerings.png]]
+![[pictures/datasciencebusinessdata/04/Lecture04_Pg031_Cloud_Analytics_Offerings.webp]]
 
 <p class="image-caption">Cloud analytics offerings by tool level and the higher-level systems that combine them.</p>
 

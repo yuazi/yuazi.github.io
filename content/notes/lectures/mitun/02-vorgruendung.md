@@ -21,7 +21,7 @@ date: 2026-10-27
 
 ## 1. Die Vorgründungsphase im Lebenszyklus
 
-![[pictures/mitun/02/Lecture02_Pg002_Die_Vorgr_Ndungsphase_Im_Lebenszyklus.png]]
+![[pictures/mitun/02/Lecture02_Pg002_Die_Vorgr_Ndungsphase_Im_Lebenszyklus.webp]]
 
 <p class="image-caption">Der Lebenszyklus von IT-Unternehmen als Aufbau des Moduls.</p>
 
@@ -29,7 +29,7 @@ Das Modul folgt dem Lebenszyklus von IT-Unternehmen: Vorgründung (Seed), Gründ
 
 ### Merkmale der Seed-Phase
 
-![[pictures/mitun/02/Lecture02_Pg003_Merkmale_Der_Seed_Phase.png]]
+![[pictures/mitun/02/Lecture02_Pg003_Merkmale_Der_Seed_Phase.webp]]
 
 <p class="image-caption">Die Vorgründungsphase mit Tätigkeiten, Finanzierung und Problembereichen.</p>
 
@@ -46,11 +46,11 @@ Das Modul folgt dem Lebenszyklus von IT-Unternehmen: Vorgründung (Seed), Gründ
 
 ## 2. Inhalt und Lernziele
 
-![[pictures/mitun/02/Lecture02_Pg005_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/02/Lecture02_Pg005_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
-![[pictures/mitun/02/Lecture02_Pg006_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/02/Lecture02_Pg006_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
@@ -58,7 +58,7 @@ Die Einheit beginnt mit einem Kahoot-Rückblick auf die Grundlagen. Das Kapitel 
 
 ## 3. Entrepreneurial Opportunity
 
-![[pictures/mitun/02/Lecture02_Pg008_Entrepreneurial_Opportunity.png]]
+![[pictures/mitun/02/Lecture02_Pg008_Entrepreneurial_Opportunity.webp]]
 
 <p class="image-caption">Ideen, Überzeugungen und Aktionen als Bestandteile einer Entrepreneurial Opportunity.</p>
 
@@ -70,7 +70,7 @@ Die Einheit beginnt mit einem Kahoot-Rückblick auf die Grundlagen. Das Kapitel 
 
 ### Recognition, Discovery und Creation
 
-![[pictures/mitun/02/Lecture02_Pg009_Recognition_Discovery_Und_Creation.png]]
+![[pictures/mitun/02/Lecture02_Pg009_Recognition_Discovery_Und_Creation.webp]]
 
 <p class="image-caption">Recognition, Discovery und Creation je nach vorhandenen Angebots- und Nachfragequellen.</p>
 
@@ -88,7 +88,7 @@ Die Einheit beginnt mit einem Kahoot-Rückblick auf die Grundlagen. Das Kapitel 
 
 ### Quellen unternehmerischer Möglichkeiten
 
-![[pictures/mitun/02/Lecture02_Pg011_Quellen_Unternehmerischer_M_Glichkeiten.png]]
+![[pictures/mitun/02/Lecture02_Pg011_Quellen_Unternehmerischer_M_Glichkeiten.webp]]
 
 <p class="image-caption">Quellen unternehmerischer Möglichkeiten nach Frank und Mitterer (2009).</p>
 
@@ -96,7 +96,7 @@ Frank und Mitterer (2009) ordnen die Quellen nach Informationsasymmetrien (Kirzn
 
 ## 4. Ansätze zur Implementierung
 
-![[pictures/mitun/02/Lecture02_Pg013_Ans_Tze_Zur_Implementierung.png]]
+![[pictures/mitun/02/Lecture02_Pg013_Ans_Tze_Zur_Implementierung.webp]]
 
 <p class="image-caption">Effectuation, Design Thinking und Lean Startup nach sinkender Ungewissheit (Grichnik u. a. 2017).</p>
 
@@ -104,7 +104,7 @@ Welcher Ansatz passt, hängt von der Ungewissheit ab (Grichnik u. a. 2017). Mit 
 
 ### Causation und Effectuation
 
-![[pictures/mitun/02/Lecture02_Pg014_Causation_Und_Effectuation.png]]
+![[pictures/mitun/02/Lecture02_Pg014_Causation_Und_Effectuation.webp]]
 
 <p class="image-caption">Die Entscheidungslogiken Causation und Effectuation (Sarasvathy 2001).</p>
 
@@ -117,7 +117,7 @@ Saras Sarasvathy hat Effectuation entwickelt. Es ist eine Entscheidungslogik, di
 
 ### Der Causation-Ansatz
 
-![[pictures/mitun/02/Lecture02_Pg015_Der_Causation_Ansatz.png]]
+![[pictures/mitun/02/Lecture02_Pg015_Der_Causation_Ansatz.webp]]
 
 <p class="image-caption">Der lineare Causation-Prozess (Fisher 2012).</p>
 
@@ -125,7 +125,7 @@ Fisher (2012) beschreibt Causation als linearen Prozess: Eine Gelegenheit wird i
 
 ### Der Effectuation-Ansatz
 
-![[pictures/mitun/02/Lecture02_Pg016_Der_Effectuation_Ansatz.png]]
+![[pictures/mitun/02/Lecture02_Pg016_Der_Effectuation_Ansatz.webp]]
 
 <p class="image-caption">Der Effectuation-Prozess mit wachsenden Mitteln und sich verengenden Zielen (Fisher 2012).</p>
 
@@ -133,7 +133,7 @@ Bei Effectuation (Fisher 2012, nach Sarasvathy und Dew 2005) startet der Gründe
 
 ### Prinzipien von Effectuation
 
-![[pictures/mitun/02/Lecture02_Pg017_Prinzipien_Von_Effectuation.png]]
+![[pictures/mitun/02/Lecture02_Pg017_Prinzipien_Von_Effectuation.webp]]
 
 <p class="image-caption">Die fünf Prinzipien von Effectuation.</p>
 
@@ -147,7 +147,7 @@ Bei Effectuation (Fisher 2012, nach Sarasvathy und Dew 2005) startet der Gründe
 
 ### Causation und Effectuation im Vergleich
 
-![[pictures/mitun/02/Lecture02_Pg018_Causation_Und_Effectuation_Im_Vergleich.png]]
+![[pictures/mitun/02/Lecture02_Pg018_Causation_Und_Effectuation_Im_Vergleich.webp]]
 
 <p class="image-caption">Causation und Effectuation im Vergleich.</p>
 
@@ -163,7 +163,7 @@ Bei Effectuation (Fisher 2012, nach Sarasvathy und Dew 2005) startet der Gründe
 
 ## 5. Design Thinking
 
-![[pictures/mitun/02/Lecture02_Pg019_Design_Thinking.png]]
+![[pictures/mitun/02/Lecture02_Pg019_Design_Thinking.webp]]
 
 <p class="image-caption">Der Design-Thinking-Prozess.</p>
 
@@ -171,7 +171,7 @@ Design Thinking ist eine Methode aus den Kreativitätstechniken, um Probleme zu 
 
 ## 6. Lean Startup
 
-![[pictures/mitun/02/Lecture02_Pg020_Lean_Startup.png]]
+![[pictures/mitun/02/Lecture02_Pg020_Lean_Startup.webp]]
 
 <p class="image-caption">Gegenstand und Merkmale des Lean Startup.</p>
 
@@ -179,7 +179,7 @@ Lean Startup wendet Lean Thinking auf den Innovationsprozess an. Es verbindet ku
 
 ### Build-Measure-Learn
 
-![[pictures/mitun/02/Lecture02_Pg021_Build_Measure_Learn.png]]
+![[pictures/mitun/02/Lecture02_Pg021_Build_Measure_Learn.webp]]
 
 <p class="image-caption">Der Build-Measure-Learn-Zyklus (Ries 2011).</p>
 
@@ -187,7 +187,7 @@ Ideen werden gebaut (Code), gemessen (Daten) und daraus wird gelernt (neue Ideen
 
 ### Minimum Viable Product
 
-![[pictures/mitun/02/Lecture02_Pg022_Minimum_Viable_Product.png]]
+![[pictures/mitun/02/Lecture02_Pg022_Minimum_Viable_Product.webp]]
 
 <p class="image-caption">Das MVP und der Testprozess.</p>
 
@@ -201,11 +201,11 @@ Ideen werden gebaut (Code), gemessen (Daten) und daraus wird gelernt (neue Ideen
 
 ## 7. Prototyping
 
-![[pictures/mitun/02/Lecture02_Pg023_Prototyping.png]]
+![[pictures/mitun/02/Lecture02_Pg023_Prototyping.webp]]
 
 <p class="image-caption">Was Prototyping ist und welche Arten es gibt.</p>
 
-![[pictures/mitun/02/Lecture02_Pg024_Prototyping.png]]
+![[pictures/mitun/02/Lecture02_Pg024_Prototyping.webp]]
 
 <p class="image-caption">Beispiele für Prototypen in der Softwareentwicklung.</p>
 
@@ -219,7 +219,7 @@ Die Beispiele reichen von Papierskizzen über Mockups bis zu klickbaren Oberflä
 
 ### Vibe Coding
 
-![[pictures/mitun/02/Lecture02_Pg025_Vibe_Coding.png]]
+![[pictures/mitun/02/Lecture02_Pg025_Vibe_Coding.webp]]
 
 <p class="image-caption">Vibe Coding als schneller Weg zum Prototyp?</p>
 
@@ -227,7 +227,7 @@ Vibe Coding, also Software per Prompt an eine KI zu entwickeln, wird als möglic
 
 ### Vibe Coding: die Ernüchterung
 
-![[pictures/mitun/02/Lecture02_Pg026_Vibe_Coding_Ernuechterung.png]]
+![[pictures/mitun/02/Lecture02_Pg026_Vibe_Coding_Ernuechterung.webp]]
 
 <p class="image-caption">Karpathys Tweets von 2025 und 2026: Der Engpass verschiebt sich.</p>
 
@@ -237,7 +237,7 @@ Die Folie zieht daraus den Schluss, warum aus schnellen Prototypen noch keine sk
 
 ### Design Thinking, Lean Startup und agile Entwicklung
 
-![[pictures/mitun/02/Lecture02_Pg028_Design_Thinking_Lean_Startup_Und_Agile.png]]
+![[pictures/mitun/02/Lecture02_Pg028_Design_Thinking_Lean_Startup_Und_Agile.webp]]
 
 <p class="image-caption">Design Thinking, Lean Startup und Agile kombiniert (Gartner 2016).</p>
 
@@ -245,7 +245,7 @@ Gartner (2016) kombiniert die drei Ansätze: Design Thinking erkundet das Kunden
 
 ## 8. Value Proposition
 
-![[pictures/mitun/02/Lecture02_Pg030_Value_Proposition.png]]
+![[pictures/mitun/02/Lecture02_Pg030_Value_Proposition.webp]]
 
 <p class="image-caption">Value Proposition nach Osterwalder und Pigneur und nach Stähler.</p>
 
@@ -253,7 +253,7 @@ Ein Geschäftsmodell beschreibt, welchen Nutzen Kunden oder Partner aus der Verb
 
 ### Alleinstellungsmerkmal
 
-![[pictures/mitun/02/Lecture02_Pg031_Alleinstellungsmerkmal.png]]
+![[pictures/mitun/02/Lecture02_Pg031_Alleinstellungsmerkmal.webp]]
 
 <p class="image-caption">Merkmale eines Alleinstellungsmerkmals (Kollmann 2014).</p>
 
@@ -261,7 +261,7 @@ Eine Value Proposition heißt auch Unique Selling Proposition oder Unique Sellin
 
 ### Templates für Value Propositions
 
-![[pictures/mitun/02/Lecture02_Pg032_Templates_F_R_Value_Propositions.png]]
+![[pictures/mitun/02/Lecture02_Pg032_Templates_F_R_Value_Propositions.webp]]
 
 <p class="image-caption">Templates zur Formulierung von Value Propositions.</p>
 
@@ -273,7 +273,7 @@ Eine Value Proposition heißt auch Unique Selling Proposition oder Unique Sellin
 
 ### Value Proposition Canvas
 
-![[pictures/mitun/02/Lecture02_Pg033_Value_Proposition_Canvas.png]]
+![[pictures/mitun/02/Lecture02_Pg033_Value_Proposition_Canvas.webp]]
 
 <p class="image-caption">Der Value Proposition Canvas.</p>
 
@@ -287,7 +287,7 @@ Der Canvas (Osterwalder u. a. 2015) verbindet zwei Seiten:
 
 ### Beispiel Foodora
 
-![[pictures/mitun/02/Lecture02_Pg034_Beispiel_Foodora.png]]
+![[pictures/mitun/02/Lecture02_Pg034_Beispiel_Foodora.webp]]
 
 <p class="image-caption">Der Value Proposition Canvas für Foodora.</p>
 
@@ -295,7 +295,7 @@ Im Canvas für Foodora sind Products and Services etwa Lieferservice, Bestellung
 
 ### Übungsaufgabe: Lovable
 
-![[pictures/mitun/02/Lecture02_Pg035_Bungsaufgabe_Lovable.png]]
+![[pictures/mitun/02/Lecture02_Pg035_Bungsaufgabe_Lovable.webp]]
 
 <p class="image-caption">Übung: eine Value Proposition für Lovable.</p>
 

@@ -20,11 +20,11 @@ date: 2026-10-27
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg003_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg003_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -32,7 +32,7 @@ Die Einheit behandelt Forschungsphilosophie, Forschungslücken, Forschungsfragen
 
 ## 2. Was ist Wissenschaft?
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg006_Was_Ist_Wissenschaft.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg006_Was_Ist_Wissenschaft.webp]]
 
 <p class="image-caption">Definitionen der Wissenschaft und Forschung als Produkt und Prozess (Recker 2021).</p>
 
@@ -42,7 +42,7 @@ Nach Recker (2021) ist Forschung Produkt und Prozess zugleich. Das Produkt ist d
 
 ### Grundsätze der Wissenschaft
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg007_Grunds_Tze_Der_Wissenschaft.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg007_Grunds_Tze_Der_Wissenschaft.webp]]
 
 <p class="image-caption">Falsifizierbarkeit, Replizierbarkeit, Unabhängigkeit und Genauigkeit.</p>
 
@@ -53,7 +53,7 @@ Nach Recker (2021) ist Forschung Produkt und Prozess zugleich. Das Produkt ist d
 
 ### Den Wissenskorpus durch Evidenz erweitern
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg008_Den_Wissenskorpus_Durch_Evidenz_Erweitern.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg008_Den_Wissenskorpus_Durch_Evidenz_Erweitern.webp]]
 
 <p class="image-caption">Von der flachen Erde zur Kugel: Evidenz erweitert den Wissenskorpus.</p>
 
@@ -61,7 +61,7 @@ Das Beispiel ist der Übergang von "Die Erde ist flach" zu "Die Erde ist eine Ku
 
 ## 3. Forschungslücken
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg010_Forschungsl_Cken.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg010_Forschungsl_Cken.webp]]
 
 <p class="image-caption">Was ist eine Forschungslücke?</p>
 
@@ -69,7 +69,7 @@ Eine Forschungslücke ist ein typisches Problem im bestehenden Wissenskorpus. Si
 
 ### Nachweis einer Forschungslücke
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg011_Nachweis_Einer_Forschungsl_Cke.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg011_Nachweis_Einer_Forschungsl_Cke.webp]]
 
 <p class="image-caption">Wie man ein Forschungsproblem identifiziert (nach Collis und Hussey 2003).</p>
 
@@ -77,7 +77,7 @@ Nach Collis und Hussey (2003): Literatur lesen, reflektieren, diskutieren und L�
 
 ### Lücke mit Praxisrelevanz
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg012_L_Cke_Mit_Praxisrelevanz.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg012_L_Cke_Mit_Praxisrelevanz.webp]]
 
 <p class="image-caption">Forschungslücke und Praxisproblem als Grundlage der Forschungsfrage.</p>
 
@@ -85,7 +85,7 @@ Eine fundierte Grundlage für die Forschungsfrage entsteht, wenn eine Forschungs
 
 ### Besteht Potenzial für Erkenntnisgewinn?
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg013_Besteht_Potenzial_F_R_Erkenntnisgewinn.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg013_Besteht_Potenzial_F_R_Erkenntnisgewinn.webp]]
 
 <p class="image-caption">Echte Lücke und realistische Chance, sie zu schließen.</p>
 
@@ -93,7 +93,7 @@ Eine echte Lücke liegt vor, wenn eine Frage in der Literatur nicht oder unzurei
 
 ### Muss dieses Paper geschrieben werden?
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg014_Muss_Dieses_Paper_Geschrieben_Werden.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg014_Muss_Dieses_Paper_Geschrieben_Werden.webp]]
 
 <p class="image-caption">Ist das Vorhaben einmalig?</p>
 
@@ -101,7 +101,7 @@ Ein Vorhaben sollte einmalig sein: Was ist neu an Ergebnis oder Methodik, und wa
 
 ### Ist das Thema fokussiert genug?
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg015_Ist_Das_Thema_Fokussiert_Genug.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg015_Ist_Das_Thema_Fokussiert_Genug.webp]]
 
 <p class="image-caption">Ein ungelöstes Problem statt einer gehypten Lösung.</p>
 
@@ -111,7 +111,7 @@ Die Lücke muss sich auf ein ungelöstes Problem beziehen, nicht auf eine gehypt
 
 ### Zwei Typen
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg018_Zwei_Typen.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg018_Zwei_Typen.webp]]
 
 <p class="image-caption">Explorative Was-, Wer- und Wo-Fragen und erklärende Wie- und Warum-Fragen.</p>
 
@@ -122,7 +122,7 @@ Fragen des zweiten Typs folgen oft auf die des ersten (konsekutiver Aufbau), wei
 
 ### Hierarchische Strukturierung
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg019_Hierarchische_Strukturierung.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg019_Hierarchische_Strukturierung.webp]]
 
 <p class="image-caption">Managementfrage, Forscherfrage und untersuchende Frage.</p>
 
@@ -134,7 +134,7 @@ Wer Mühe mit der Formulierung hat, kann die Frage hierarchisch strukturieren (M
 
 ### Häufige Probleme
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg020_H_Ufige_Probleme.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg020_H_Ufige_Probleme.webp]]
 
 <p class="image-caption">Monolog-, So-what- und Solving-the-world-Problem.</p>
 
@@ -148,7 +148,7 @@ Eine Forschungsmethode ist eine genau definierte Abfolge elementarer Aktivitäte
 
 ### Methodenprofil der WI
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg023_Methodenprofil_Der_Wi.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg023_Methodenprofil_Der_Wi.webp]]
 
 <p class="image-caption">Das Methodenprofil der WI nach Wilde und Hess (2007).</p>
 
@@ -161,7 +161,7 @@ Wilde und Hess (2007) ordnen die Methoden nach zwei Achsen:
 
 ### Forschungsformen
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg024_Forschungsformen.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg024_Forschungsformen.webp]]
 
 <p class="image-caption">Theoretische, empirische und praktische Forschungsformen.</p>
 
@@ -171,7 +171,7 @@ Wilde und Hess (2007) ordnen die Methoden nach zwei Achsen:
 
 ### Fallstudien
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg025_Fallstudien.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg025_Fallstudien.webp]]
 
 <p class="image-caption">Fallstudien mit Vor- und Nachteilen.</p>
 
@@ -179,7 +179,7 @@ Fallstudien beziehen Sammlung und Auswertung von Daten auf eine Untersuchungsein
 
 ### Experimente
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg026_Experimente.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg026_Experimente.webp]]
 
 <p class="image-caption">Experimente mit Vor- und Nachteilen.</p>
 
@@ -187,7 +187,7 @@ Im Experiment manipuliert der Forscher gezielt eine Variable und kontrolliert al
 
 ### Aktionsforschung
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg027_Aktionsforschung.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg027_Aktionsforschung.webp]]
 
 <p class="image-caption">Aktionsforschung mit Vor- und Nachteilen.</p>
 
@@ -195,7 +195,7 @@ Der Forscher ist aktiv an einem betrieblichen Gestaltungsprozess beteiligt und l
 
 ## 6. Forschungsdesign und -ablauf
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg029_Forschungsdesign_Und_Ablauf.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg029_Forschungsdesign_Und_Ablauf.webp]]
 
 <p class="image-caption">Was ist ein Forschungsdesign?</p>
 
@@ -203,7 +203,7 @@ Ein Forschungsdesign ist der Entwurf für Sammlung, Messung und Analyse von Date
 
 ### Abläufe von Forschungsprojekten
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg030_Abl_Ufe_Von_Forschungsprojekten.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg030_Abl_Ufe_Von_Forschungsprojekten.webp]]
 
 <p class="image-caption">Generischer Ablauf, qualitative Studie und typischer Ablauf am Lehrstuhl.</p>
 
@@ -213,7 +213,7 @@ Ein Forschungsdesign ist der Entwurf für Sammlung, Messung und Analyse von Date
 
 ### Schlussformen
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg031_Schlussformen.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg031_Schlussformen.webp]]
 
 <p class="image-caption">Deduktion, Induktion und Abduktion im Vergleich (Saunders 2019).</p>
 
@@ -228,7 +228,7 @@ Ein Forschungsdesign ist der Entwurf für Sammlung, Messung und Analyse von Date
 
 ### Forschungsstrategien
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg032_Forschungsstrategien.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg032_Forschungsstrategien.webp]]
 
 <p class="image-caption">Falsifikations-, Explorations- und Konstruktionsstrategie.</p>
 
@@ -238,7 +238,7 @@ Ein Forschungsdesign ist der Entwurf für Sammlung, Messung und Analyse von Date
 
 ### Pragmatische Ablaufmuster der WI-Forschung
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg033_Pragmatische_Ablaufmuster_Der_Wi_Forschung.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg033_Pragmatische_Ablaufmuster_Der_Wi_Forschung.webp]]
 
 <p class="image-caption">Typische Studiendesigns der WI (Robra-Bissantz 2020).</p>
 
@@ -246,7 +246,7 @@ Robra-Bissantz (2020) zeigt typische Studiendesigns: von der Literaturanalyse ü
 
 ### Erwartung und Realität
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg034_Erwartung_Und_Realit_T.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg034_Erwartung_Und_Realit_T.webp]]
 
 <p class="image-caption">Erwartung und Realität im Forschungsprozess.</p>
 
@@ -256,7 +256,7 @@ Ein geplanter Forschungsprozess schadet nie, aber Fehlschlüsse lassen sich nich
 
 ### Einleitung
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg036_Einleitung.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg036_Einleitung.webp]]
 
 <p class="image-caption">Spezifische Begründung und Stand der Forschung in der Einleitung.</p>
 
@@ -266,7 +266,7 @@ Ein geplanter Forschungsprozess schadet nie, aber Fehlschlüsse lassen sich nich
 
 ### Ziel der Arbeit
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg037_Ziel_Der_Arbeit.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg037_Ziel_Der_Arbeit.webp]]
 
 <p class="image-caption">Defizite herausstellen und das Ziel knackig formulieren.</p>
 
@@ -274,7 +274,7 @@ Das Ziel ist eine knackige Aussage zur Kernbotschaft. Nicht "Die Arbeit möchte 
 
 ### Gute und schlechte Forschungsfragen
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg038_Gute_Und_Schlechte_Forschungsfragen.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg038_Gute_Und_Schlechte_Forschungsfragen.webp]]
 
 <p class="image-caption">Gute und schlechte Forschungsfragen.</p>
 
@@ -287,7 +287,7 @@ Das Ziel ist eine knackige Aussage zur Kernbotschaft. Nicht "Die Arbeit möchte 
 
 ### Bezugsrahmen und Vorgehensweise
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg039_Bezugsrahmen_Und_Vorgehensweise.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg039_Bezugsrahmen_Und_Vorgehensweise.webp]]
 
 <p class="image-caption">Bezugsrahmen und Vorgehensweise.</p>
 
@@ -295,7 +295,7 @@ Der theoretische oder heuristische Bezugsrahmen erläutert den Forschungsgegenst
 
 ### Hauptkapitel und Schluss
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg040_Hauptkapitel_Und_Schluss.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg040_Hauptkapitel_Und_Schluss.webp]]
 
 <p class="image-caption">Hauptkapitel und Schluss.</p>
 
@@ -307,7 +307,7 @@ Der Schluss ist keine reine Wiederholung und enthält keine Allgemeinplätze ("D
 
 ### Bewertung empirischer Ergebnisse
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg042_Bewertung_Empirischer_Ergebnisse.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg042_Bewertung_Empirischer_Ergebnisse.webp]]
 
 <p class="image-caption">Bewertung empirischer Untersuchungsergebnisse.</p>
 
@@ -317,7 +317,7 @@ Der Schluss ist keine reine Wiederholung und enthält keine Allgemeinplätze ("D
 
 ### Kongruenz
 
-![[pictures/forschungsmethoden/03/Lecture03_Pg043_Kongruenz.png]]
+![[pictures/forschungsmethoden/03/Lecture03_Pg043_Kongruenz.webp]]
 
 <p class="image-caption">Kongruenz von Strategie, Methoden und Ziel.</p>
 

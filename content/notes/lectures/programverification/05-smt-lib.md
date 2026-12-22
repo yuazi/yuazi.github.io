@@ -20,7 +20,7 @@ date: 2026-04-16
 
 ## Introduction to SMT-LIB
 
-![[pictures/programverification/05/Lecture05_Pg128_Smt_Lib.png]]
+![[pictures/programverification/05/Lecture05_Pg128_Smt_Lib.webp]]
 
 SMT-LIB (Satisfiability Modulo Theories Library) provides a standard for theories, logics, and solver interaction. Instead of learning a new language for every tool, we use SMT-LIB as a universal interface.
 
@@ -99,7 +99,7 @@ We want to check if $(P \Rightarrow Q) \Rightarrow (\neg Q \Rightarrow \neg P)$ 
 
 ## Important SMT Logics
 
-![[pictures/programverification/05/Lecture05_Pg132_Smt_Lib_Logics.png]]
+![[pictures/programverification/05/Lecture05_Pg132_Smt_Lib_Logics.webp]]
 
 Solvers use these labels to pick the best algorithm for the job:
 

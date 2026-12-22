@@ -24,11 +24,11 @@ date: 2026-10-31
 
 ## 1. Inhalt und Lernziele
 
-![[pictures/mitun/06/Lecture06_Pg005_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/06/Lecture06_Pg005_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
-![[pictures/mitun/06/Lecture06_Pg004_Inhalt_Und_Lernziele.png]]
+![[pictures/mitun/06/Lecture06_Pg004_Inhalt_Und_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
@@ -38,13 +38,13 @@ Das Kapitel hat drei Teile: Allgemeines, die Dimensionen Produkt, Prozess und Or
 
 ### Motivation
 
-![[pictures/mitun/06/Lecture06_Pg007_Motivation.png]]
+![[pictures/mitun/06/Lecture06_Pg007_Motivation.webp]]
 
 <p class="image-caption">Wachstumsphase und nachhaltige Skaleneffekte aus Kapitel 1.</p>
 
 Aus [[/notes/lectures/mitun/01-grundlagen|Kapitel 1]] ist die Wachstumsphase bekannt: Der Break-even ist erreicht, Produktion und Vertrieb werden ausgebaut, neue Märkte erschlossen, der Kapitalbedarf steigt. Mögliche Problembereiche sind Kundengewinnung, fehlendes Kapital, aktiver werdende Wettbewerber, die Organisation und die Qualität. Software hat dabei nachhaltige Skaleneffekte: Die First-Copy-Costs verteilen sich auf immer mehr Kopien (Degressionseffekt), und ab einer kritischen Masse steigen die Erlöse überproportional (Skalierungseffekt).
 
-![[pictures/mitun/06/Lecture06_Pg008_Motivation.png]]
+![[pictures/mitun/06/Lecture06_Pg008_Motivation.webp]]
 
 <p class="image-caption">Herausforderungen von Startups (Bitkom 2025), das "Double Valley of Death" (Europäische Kommission 2025) und Elon Musk zur Serienproduktion (Twitter 2020).</p>
 
@@ -56,7 +56,7 @@ Elon Musk beschreibt dasselbe für Hardware: Prototypen seien einfach, die Serie
 
 ### Wachstum, Skalierbarkeit und Skalierung
 
-![[pictures/mitun/06/Lecture06_Pg009_Wachstum_Skalierbarkeit_Und_Skalierung.png]]
+![[pictures/mitun/06/Lecture06_Pg009_Wachstum_Skalierbarkeit_Und_Skalierung.webp]]
 
 <p class="image-caption">Definitionen von Wachstum, Skalierbarkeit und Skalierung.</p>
 
@@ -69,7 +69,7 @@ Elon Musk beschreibt dasselbe für Hardware: Prototypen seien einfach, die Serie
 
 ### Determinanten der Skalierung von Geschäftsmodellen
 
-![[pictures/mitun/06/Lecture06_Pg010_Determinanten_Der_Skalierung_Von_Gesch_Ftsmodellen.png]]
+![[pictures/mitun/06/Lecture06_Pg010_Determinanten_Der_Skalierung_Von_Gesch_Ftsmodellen.webp]]
 
 <p class="image-caption">Explorative model of business model scalability (nach Stampfl u. a. 2013).</p>
 
@@ -87,7 +87,7 @@ Ein skalierbares Geschäftsmodell führt zu Unternehmenswachstum über zusätzli
 
 ## 3. Dimensionen der Skalierung
 
-![[pictures/mitun/06/Lecture06_Pg012_Dimensionen_Der_Skalierung.png]]
+![[pictures/mitun/06/Lecture06_Pg012_Dimensionen_Der_Skalierung.webp]]
 
 <p class="image-caption">Produkt, Prozess und Organisation als Dimensionen der Skalierung (Fitzgerald u. a. 2017).</p>
 
@@ -97,13 +97,13 @@ Fitzgerald u. a. (2017) stellen Produkt, Organisation und Prozess als drei Teile
 
 ### Microservice-Architekturen
 
-![[pictures/mitun/06/Lecture06_Pg014_Microservice_Architekturen.png]]
+![[pictures/mitun/06/Lecture06_Pg014_Microservice_Architekturen.webp]]
 
 <p class="image-caption">Monolith und Microservices (Microservices.io 2020, Kwiecien 2019).</p>
 
 Eine Microservice-Architektur strukturiert eine Anwendung als Sammlung von Services, die lose gekoppelt, unabhängig deploybar, um Geschäftsfähigkeiten herum organisiert, im Besitz eines kleinen Teams und gut wart- und testbar sind. Sie erlaubt schnelle, häufige und zuverlässige Auslieferung großer, komplexer Anwendungen und die schrittweise Weiterentwicklung des Technologie-Stacks. Im Monolithen dagegen laufen Oberfläche, Geschäftslogik und Datenbank als eine Instanz. Die Service-Graphen von Amazon und Netflix zeigen, wie komplex solche Landschaften werden. Die Folie warnt vor Antipatterns.
 
-![[pictures/mitun/06/Lecture06_Pg015_Microservice_Architekturen.png]]
+![[pictures/mitun/06/Lecture06_Pg015_Microservice_Architekturen.webp]]
 
 <p class="image-caption">Prime Video wechselt von Microservices zum Monolithen (Amazon 2023).</p>
 
@@ -111,7 +111,7 @@ Das Team von Prime Video baute 2023 seinen Dienst zur Überwachung der Audio- un
 
 ### Skalieren über externe Innovationsleistung
 
-![[pictures/mitun/06/Lecture06_Pg016_Skalieren_Ber_Externe_Innovationsleistung.png]]
+![[pictures/mitun/06/Lecture06_Pg016_Skalieren_Ber_Externe_Innovationsleistung.webp]]
 
 <p class="image-caption">Verschiebung der treibenden Innovationsquellen (nach Hoch und Freking 2009).</p>
 
@@ -119,7 +119,7 @@ Mit steigenden kumulierten Investitionen in Innovation verschieben sich die trei
 
 ### Boundary Resources
 
-![[pictures/mitun/06/Lecture06_Pg017_Boundary_Resources.png]]
+![[pictures/mitun/06/Lecture06_Pg017_Boundary_Resources.webp]]
 
 <p class="image-caption">Boundary Resources als Skalierungsinstrument (Ghazawneh und Henfridsson 2013, Mautsch 2015).</p>
 
@@ -127,11 +127,11 @@ Der Plattformanbieter entwickelt und stellt Boundary Resources bereit, Komplemen
 
 ### Entwicklerportale und öffentliche Roadmaps
 
-![[pictures/mitun/06/Lecture06_Pg018_Entwicklerportale_Und_Ffentliche_Roadmaps.png]]
+![[pictures/mitun/06/Lecture06_Pg018_Entwicklerportale_Und_Ffentliche_Roadmaps.webp]]
 
 <p class="image-caption">Entwicklerportal von OpenAI (2026).</p>
 
-![[pictures/mitun/06/Lecture06_Pg019_Entwicklerportale_Und_Ffentliche_Roadmaps.png]]
+![[pictures/mitun/06/Lecture06_Pg019_Entwicklerportale_Und_Ffentliche_Roadmaps.webp]]
 
 <p class="image-caption">Öffentliche Roadmap von GitHub (2026).</p>
 
@@ -141,7 +141,7 @@ Zwei Beispiele für Boundary Resources: Das Entwicklerportal von OpenAI bietet L
 
 ### Build, Measure, Learn im Großen
 
-![[pictures/mitun/06/Lecture06_Pg021_Build_Measure_Learn_Im_Gro_En.png]]
+![[pictures/mitun/06/Lecture06_Pg021_Build_Measure_Learn_Im_Gro_En.webp]]
 
 <p class="image-caption">Design Thinking, Lean UX, Agile und Growth Hacking sowie Design und Delivery (Longleafcollective 2020, Forsgren u. a. 2018).</p>
 
@@ -156,7 +156,7 @@ Der Weg vom Pain Point zum Wachstum verbindet Design Thinking (Empathie, Definit
 
 ### Metriken für Software Delivery Performance
 
-![[pictures/mitun/06/Lecture06_Pg022_Metriken_F_R_Software_Delivery_Performance.png]]
+![[pictures/mitun/06/Lecture06_Pg022_Metriken_F_R_Software_Delivery_Performance.webp]]
 
 <p class="image-caption">Software Delivery Performance nach Leistungsgruppen (Forsgren u. a. 2018).</p>
 
@@ -173,13 +173,13 @@ Low Performer lagen bei Deployment Frequency und Lead Time im Mittel signifikant
 
 ### Lean Product Management und transformationale Führung
 
-![[pictures/mitun/06/Lecture06_Pg023_Lean_Product_Management_Und_Transformationale_F.png]]
+![[pictures/mitun/06/Lecture06_Pg023_Lean_Product_Management_Und_Transformationale_F.webp]]
 
 <p class="image-caption">Lean Product Management, Software Delivery Performance und Organizational Performance (Forsgren u. a. 2018).</p>
 
 Lean Product Management bedeutet, in kleinen Batches zu arbeiten, den Arbeitsfluss sichtbar zu machen, Kundenfeedback einzuholen und umzusetzen und Teams experimentieren zu lassen. Es wirkt auf die Software Delivery Performance und umgekehrt, und beide verbessern die Organizational Performance. Außerdem wirkt es auf die Organisationskultur nach Westrum und senkt Burnout.
 
-![[pictures/mitun/06/Lecture06_Pg024_Lean_Product_Management_Und_Transformationale_F.png]]
+![[pictures/mitun/06/Lecture06_Pg024_Lean_Product_Management_Und_Transformationale_F.webp]]
 
 <p class="image-caption">Transformational Leadership und ihre Wirkung auf technische und Lean-Praktiken (Forsgren u. a. 2018).</p>
 
@@ -187,7 +187,7 @@ Transformationale Führung (Vision, inspirierende Kommunikation, intellektuelle 
 
 ### Mehr Entwickler, mehr Leistung?
 
-![[pictures/mitun/06/Lecture06_Pg025_Mehr_Entwickler_Mehr_Leistung.png]]
+![[pictures/mitun/06/Lecture06_Pg025_Mehr_Entwickler_Mehr_Leistung.webp]]
 
 <p class="image-caption">Deployment-Frequenz in Abhängigkeit von der Zahl der Entwickler (Forsgren u. a. 2018).</p>
 
@@ -195,7 +195,7 @@ Mehr Entwickler bedeuten nicht automatisch höhere Software Delivery Performance
 
 ### DORA-Metriken in der Praxis
 
-![[pictures/mitun/06/Lecture06_Pg026_Dora_Metriken_In_Der_Praxis.png]]
+![[pictures/mitun/06/Lecture06_Pg026_Dora_Metriken_In_Der_Praxis.webp]]
 
 <p class="image-caption">Verbreitung der DORA-Metriken (LeanIX 2022).</p>
 
@@ -203,7 +203,7 @@ Nach LeanIX (2022) erfassen Teams im Schnitt 2,0 der vier DORA-Metriken. Von den
 
 ### DevOps Delivery Pipeline
 
-![[pictures/mitun/06/Lecture06_Pg028_Devops_Delivery_Pipeline.png]]
+![[pictures/mitun/06/Lecture06_Pg028_Devops_Delivery_Pipeline.webp]]
 
 <p class="image-caption">Continuous Integration und Continuous Delivery in der Delivery Pipeline (Halstenberg u. a. 2020).</p>
 
@@ -211,7 +211,7 @@ DevOps ist der Ansatz, mit dem sich die Software Delivery Performance verbessern
 
 ### DevOps Evolution Model
 
-![[pictures/mitun/06/Lecture06_Pg029_Devops_Evolution_Model.png]]
+![[pictures/mitun/06/Lecture06_Pg029_Devops_Evolution_Model.webp]]
 
 <p class="image-caption">Vom Release nach Finalisierungssprints zum Release on Demand (SAFe 2020b).</p>
 
@@ -219,7 +219,7 @@ Das DevOps Evolution Model von SAFe zeigt vier Reifestufen. In Modell 1 folgen a
 
 ### Golden Paths und Maturity Models
 
-![[pictures/mitun/06/Lecture06_Pg030_Golden_Paths_Und_Maturity_Models.png]]
+![[pictures/mitun/06/Lecture06_Pg030_Golden_Paths_Und_Maturity_Models.webp]]
 
 <p class="image-caption">Golden Paths bei Spotify und das STACKIT Maturity Model.</p>
 
@@ -227,7 +227,7 @@ Golden Paths sind ausgetretene Pfade, die etwa Prozesse, Tools oder Technologien
 
 ### Vom internen Werkzeug zum Produkt: Spotify Technology
 
-![[pictures/mitun/06/Lecture06_Pg032_Vom_Internen_Werkzeug_Zum_Produkt.png]]
+![[pictures/mitun/06/Lecture06_Pg032_Vom_Internen_Werkzeug_Zum_Produkt.webp]]
 
 <p class="image-caption">Wie aus Spotifys internem Entwicklerportal Backstage eine eigene Produktmarke wurde (Spotify Technology 2026; Spotify 2025; Music Business Worldwide 2026).</p>
 
@@ -246,7 +246,7 @@ Der Slogan lautet "Build like Spotify. Proven at Spotify. Now yours." Die Folie 
 
 ### Agile Prinzipien und Skalierung
 
-![[pictures/mitun/06/Lecture06_Pg033_Agile_Prinzipien_Und_Skalierung.png]]
+![[pictures/mitun/06/Lecture06_Pg033_Agile_Prinzipien_Und_Skalierung.webp]]
 
 <p class="image-caption">Die zwölf Prinzipien des Agilen Manifests und Skalierungseffekte (Beck u. a. 2001).</p>
 
@@ -254,7 +254,7 @@ Die zwölf Prinzipien des Agilen Manifests stellen unter anderem frühe und kont
 
 ### Komplexitätsprobleme beim Skalieren agiler Setups
 
-![[pictures/mitun/06/Lecture06_Pg034_Komplexit_Tsprobleme_Beim_Skalieren_Agiler_Setups.png]]
+![[pictures/mitun/06/Lecture06_Pg034_Komplexit_Tsprobleme_Beim_Skalieren_Agiler_Setups.webp]]
 
 <p class="image-caption">Brooks's Law, Conway's Law und die Pizza-Regel (Lighthouse 2020, Conway 1968).</p>
 
@@ -262,7 +262,7 @@ Nach Brooks's Law wächst die Zahl der Beziehungen in einem Team mit $n(n-1)/2$,
 
 ### Spotify-Modell
 
-![[pictures/mitun/06/Lecture06_Pg035_Spotify_Modell.png]]
+![[pictures/mitun/06/Lecture06_Pg035_Spotify_Modell.webp]]
 
 <p class="image-caption">Rollen und Einheiten im Spotify-Modell (Bäcklander 2019, Schmiedinger 2020).</p>
 
@@ -277,7 +277,7 @@ Nach Brooks's Law wächst die Zahl der Beziehungen in einem Team mit $n(n-1)/2$,
 
 ### Large Scale Scrum (LeSS)
 
-![[pictures/mitun/06/Lecture06_Pg036_Large_Scale_Scrum_Less.png]]
+![[pictures/mitun/06/Lecture06_Pg036_Large_Scale_Scrum_Less.webp]]
 
 <p class="image-caption">Das LeSS-Framework (LeSS 2020).</p>
 
@@ -285,13 +285,13 @@ LeSS überträgt Scrum auf mehrere Feature-Teams, die an einem gemeinsamen Produ
 
 ### Scaled Agile Framework (SAFe)
 
-![[pictures/mitun/06/Lecture06_Pg037_Scaled_Agile_Framework_Safe.png]]
+![[pictures/mitun/06/Lecture06_Pg037_Scaled_Agile_Framework_Safe.webp]]
 
 <p class="image-caption">SAFe 6.0 (SAFe 2024).</p>
 
 SAFe organisiert agile Arbeit auf mehreren Ebenen. Auf Portfolioebene stehen Lean Portfolio Management, Portfoliostrategie und Portfolio Backlog mit Epics, die in Value Streams umgesetzt werden. Darunter arbeiten Agile Release Trains (ART) mit Product Management, System Architect und Release Train Engineer. Die agilen Teams liefern in Iterationen über eine Continuous Delivery Pipeline, synchronisiert durch PI Planning, System Demos und Inspect and Adapt, und releasen bei Bedarf. Fundament sind Lean-Agile Leadership sowie Mindset, Werte und Prinzipien.
 
-![[pictures/mitun/06/Lecture06_Pg038_Scaled_Agile_Framework_Safe.png]]
+![[pictures/mitun/06/Lecture06_Pg038_Scaled_Agile_Framework_Safe.webp]]
 
 <p class="image-caption">Die zehn SAFe-Prinzipien (SAFe 2020).</p>
 
@@ -299,7 +299,7 @@ Die zehn Prinzipien: wirtschaftliche Sicht einnehmen, Systemdenken anwenden, Var
 
 ### Taxonomie skaliert-agiler Rahmenwerke
 
-![[pictures/mitun/06/Lecture06_Pg039_Taxonomie_Skaliert_Agiler_Rahmenwerke.png]]
+![[pictures/mitun/06/Lecture06_Pg039_Taxonomie_Skaliert_Agiler_Rahmenwerke.webp]]
 
 <p class="image-caption">Taxonomie skaliert-agiler Rahmenwerke (nach Turhan u. a. 2024).</p>
 
@@ -314,11 +314,11 @@ Turhan u. a. (2024) ordnen skaliert-agile Rahmenwerke über sechs Dimensionen ei
 | Prozesse                     | Komplexität, Flexibilität, Transparenz                                        |
 | Kontinuierliche Verbesserung | Training, unterstützende Werkzeuge, Metriken, unterstützende Praktiken        |
 
-![[pictures/mitun/06/Lecture06_Pg040_Taxonomie_Skaliert_Agiler_Rahmenwerke.png]]
+![[pictures/mitun/06/Lecture06_Pg040_Taxonomie_Skaliert_Agiler_Rahmenwerke.webp]]
 
 <p class="image-caption">Anwendung der Taxonomie auf SAFe.</p>
 
-![[pictures/mitun/06/Lecture06_Pg041_Taxonomie_Skaliert_Agiler_Rahmenwerke.png]]
+![[pictures/mitun/06/Lecture06_Pg041_Taxonomie_Skaliert_Agiler_Rahmenwerke.webp]]
 
 <p class="image-caption">Anwendung der Taxonomie auf LeSS.</p>
 
@@ -326,7 +326,7 @@ SAFe hat eine hohe Marktakzeptanz, richtet sich an große Organisationen ohne Be
 
 ### Skalierbare Organisation des Supports
 
-![[pictures/mitun/06/Lecture06_Pg042_Skalierbare_Organisation_Des_Supports.png]]
+![[pictures/mitun/06/Lecture06_Pg042_Skalierbare_Organisation_Des_Supports.webp]]
 
 <p class="image-caption">1st, 2nd und 3rd Level Support (Half 2020a, 2020b).</p>
 
@@ -340,7 +340,7 @@ SAFe hat eine hohe Marktakzeptanz, richtet sich an große Organisationen ohne Be
 
 ### Exemplarische DevOps-Toolchain
 
-![[pictures/mitun/06/Lecture06_Pg044_Exemplarische_Devops_Toolchain.png]]
+![[pictures/mitun/06/Lecture06_Pg044_Exemplarische_Devops_Toolchain.webp]]
 
 <p class="image-caption">Exemplarische DevOps-Toolchain (Medium 2020).</p>
 
@@ -348,13 +348,13 @@ Für jede Phase der DevOps-Schleife gibt es Werkzeuge, etwa Jira und Confluence 
 
 ### Planung und Design
 
-![[pictures/mitun/06/Lecture06_Pg045_Planung_Und_Design.png]]
+![[pictures/mitun/06/Lecture06_Pg045_Planung_Und_Design.webp]]
 
 <p class="image-caption">Jira als Issue Tracker und für das Requirements Management (Atlassian 2020).</p>
 
 Jira schafft Transparenz über Prozessschritte und Teams hinweg. Es erfasst Anforderungen und Issues (Ideen, Epics, User Stories), plant Sprints und Tasks, verfolgt sie nach, bietet Scrum- und Kanban-Boards, überwacht Aufwände und dient als Issue Tracker für Support-Systeme.
 
-![[pictures/mitun/06/Lecture06_Pg046_Planung_Und_Design.png]]
+![[pictures/mitun/06/Lecture06_Pg046_Planung_Und_Design.webp]]
 
 <p class="image-caption">Design Systems mit Zeplin oder Figma.</p>
 
@@ -362,13 +362,13 @@ Design-Systeme wie Zeplin oder Figma "skalieren die Kreativität". Sie schaffen 
 
 ### Entwicklung und Versionsverwaltung
 
-![[pictures/mitun/06/Lecture06_Pg047_Entwicklung_Und_Versionsverwaltung.png]]
+![[pictures/mitun/06/Lecture06_Pg047_Entwicklung_Und_Versionsverwaltung.webp]]
 
 <p class="image-caption">KI-gestützte Entwicklung mit GitHub Copilot.</p>
 
 GitHub Copilot unterstützt Entwickler mit einem KI-Chat direkt im Editor.
 
-![[pictures/mitun/06/Lecture06_Pg048_Entwicklung_Und_Versionsverwaltung.png]]
+![[pictures/mitun/06/Lecture06_Pg048_Entwicklung_Und_Versionsverwaltung.webp]]
 
 <p class="image-caption">Git, GitHub Flow und Trunk-Based Development (GitHub 2020, Hammant u. a. 2020).</p>
 
@@ -376,23 +376,23 @@ Git verwaltet Versionen über Trunks, Branches, Merges und Tags. Im GitHub Flow 
 
 ### Build, Test und Deploy
 
-![[pictures/mitun/06/Lecture06_Pg049_Build_Test_Und_Deploy.png]]
+![[pictures/mitun/06/Lecture06_Pg049_Build_Test_Und_Deploy.webp]]
 
 <p class="image-caption">Jenkins, Black Duck und Cypress.</p>
 
-![[pictures/mitun/06/Lecture06_Pg050_Build_Test_Und_Deploy.png]]
+![[pictures/mitun/06/Lecture06_Pg050_Build_Test_Und_Deploy.webp]]
 
 <p class="image-caption">End-to-End-Tests mit Cypress.</p>
 
 Jenkins automatisiert CI/CD mit zahlreichen Plugins für die Pipeline. Black Duck analysiert die Software-Zusammensetzung, erkennt Open-Source-Komponenten, prüft Lizenzen und sucht Sicherheitslücken. Cypress ist ein Framework für automatisierte End-to-End-UI-Tests auf verschiedenen Endgeräten.
 
-![[pictures/mitun/06/Lecture06_Pg051_Build_Test_Und_Deploy.png]]
+![[pictures/mitun/06/Lecture06_Pg051_Build_Test_Und_Deploy.webp]]
 
 <p class="image-caption">Container mit Docker, Kubernetes und Gardener.</p>
 
 Container teilen sich das Host-Betriebssystem über eine Container Runtime, virtuelle Maschinen bringen jeweils ein eigenes Gastbetriebssystem über einen Hypervisor mit. Beide bieten eine konsistente Laufzeitumgebung und Sandboxing, Container zusätzlich geringen Speicherbedarf und wenig Verwaltungsaufwand (Google 2020). Docker baut, verteilt und startet Container, Kubernetes (K8s) automatisiert Deployment, Skalierung und Verwaltung containerisierter Anwendungen, Gardener verwaltet Kubernetes-Cluster.
 
-![[pictures/mitun/06/Lecture06_Pg052_Build_Test_Und_Deploy.png]]
+![[pictures/mitun/06/Lecture06_Pg052_Build_Test_Und_Deploy.webp]]
 
 <p class="image-caption">Infrastructure as Code und das Spektrum der Werkzeuge (Nayak 2019).</p>
 
@@ -400,19 +400,19 @@ Infrastructure as Code verwaltet Infrastruktur (Netze, virtuelle Maschinen, Load
 
 ### All-in-one-Plattformen und Chatbots
 
-![[pictures/mitun/06/Lecture06_Pg054_All_In_One_Plattformen_Und_Chatbots.png]]
+![[pictures/mitun/06/Lecture06_Pg054_All_In_One_Plattformen_Und_Chatbots.webp]]
 
 <p class="image-caption">GitLab und Azure DevOps als All-in-one-Plattformen.</p>
 
 Der Trend geht zu All-in-one-DevOps-Plattformen wie GitLab oder Azure DevOps (Boards, Pipelines, Repos, Test Plans, Artifacts, Marketplace). Sie decken unterschiedlich viel ab und sollten für den konkreten Anwendungsfall evaluiert werden. Daneben gibt es Produktmanagement- und Roadmapping-Werkzeuge wie Productboard.
 
-![[pictures/mitun/06/Lecture06_Pg055_All_In_One_Plattformen_Und_Chatbots.png]]
+![[pictures/mitun/06/Lecture06_Pg055_All_In_One_Plattformen_Und_Chatbots.webp]]
 
 <p class="image-caption">Chatbots im Support und in der Teamkommunikation.</p>
 
 Chatbots sollen den Supportprozess effizienter machen, etwa Kundenservice-Chats, die Bestellungen stornieren, Statusabfragen per Messenger, Bots in Slack-Kanälen oder Plattformen wie SAP Conversational AI. Die Folie stellt das als offene Frage.
 
-![[pictures/mitun/06/Lecture06_Pg056_All_In_One_Plattformen_Und_Chatbots.png]]
+![[pictures/mitun/06/Lecture06_Pg056_All_In_One_Plattformen_Und_Chatbots.webp]]
 
 <p class="image-caption">A fool with a tool is still a fool.</p>
 

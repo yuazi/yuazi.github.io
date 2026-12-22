@@ -27,7 +27,7 @@ date: 2026-11-07
 
 ### Einordnung nach dem SCOR-Modell
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg002_Uebersicht_Scm_Konzepte_Nach_Scor.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg002_Uebersicht_Scm_Konzepte_Nach_Scor.webp]]
 
 <p class="image-caption">17 SCM-Konzepte nach dem SCOR-Modell, verteilt auf Planung und Steuerung, Beschaffung, Produktion und Distribution (Göpfert und Wellbrock 2012; Göpfert 2019).</p>
 
@@ -45,7 +45,7 @@ SRM und CRM kamen schon in [[/notes/lectures/supplychainmanagement/04-vertraege-
 
 ### Bekanntheitsgrad
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg003_Bekanntheitsgrad_Der_Scm_Konzepte.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg003_Bekanntheitsgrad_Der_Scm_Konzepte.webp]]
 
 <p class="image-caption">Der Bekanntheitsgrad der 17 Konzepte nach Göpfert und Wellbrock (2012): JIT/JIS, Konsignationslager und Kanban am bekanntesten, VAP, Postponement und CE am wenigsten.</p>
 
@@ -75,7 +75,7 @@ Die Folie markiert die drei bekanntesten grün und die drei unbekanntesten rot. 
 
 ## 2. Collaborative Engineering (CE)
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg004_Collaborative_Engineering.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg004_Collaborative_Engineering.webp]]
 
 <p class="image-caption">Collaborative Engineering: strategische Entwicklungspartnerschaften entlang der Supply Chain in drei Entwicklungsstufen.</p>
 
@@ -87,7 +87,7 @@ Collaborative Engineering bezeichnet langfristige, strategische Entwicklungspart
 
 ## 3. Value Added Partnership (VAP)
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg005_Value_Added_Partnership.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg005_Value_Added_Partnership.webp]]
 
 <p class="image-caption">Value Added Partnership am Beispiel des Smart-Werks in Frankreich: Systempartner montieren direkt auf dem Werksgelände ("Factory within a Factory").</p>
 
@@ -117,7 +117,7 @@ Das fertige Fahrzeug verlässt das Werk über das Produktintegrations- und Vorbe
 
 ### Fertigungsstrategien und Order Penetration Point
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg006_Postponement_Fertigungsstrategien.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg006_Postponement_Fertigungsstrategien.webp]]
 
 <p class="image-caption">Die vier grundlegenden Fertigungsstrategien mit der Lage ihres OPP und der Order Penetration Point als Grenze zwischen Push und Pull.</p>
 
@@ -134,7 +134,7 @@ Der **Order Penetration Point** (OPP) ist der Punkt in der Supply Chain, an dem 
 
 ### Das Konzept
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg007_Postponement.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg007_Postponement.webp]]
 
 <p class="image-caption">Postponement verschiebt den OPP Richtung Kunde: Die kumulierten Kosten bleiben niedrig, solange das Produkt generisch ist, und die Varianten entstehen erst nach dem Entkopplungspunkt.</p>
 
@@ -147,7 +147,7 @@ Die kurzen Erklärungen der beiden Ausprägungen stehen nicht auf der Folie. Die
 
 ### Fallbeispiel Benetton
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg008_Postponement_Bei_Benetton.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg008_Postponement_Bei_Benetton.webp]]
 
 <p class="image-caption">Postponement bei Benetton: Durch das Färben der fertigen Bekleidung statt des Garns wandert der OPP drei Schritte nach hinten. Darunter die Vor- und Nachteile.</p>
 
@@ -172,7 +172,7 @@ Im klassischen Ablauf steht die Farbe schon nach dem ersten Schritt fest. Bei Be
 
 ### Begriff und Ausprägungen
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg009_Mass_Customization.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg009_Mass_Customization.webp]]
 
 <p class="image-caption">Mass Customization: Massenproduktion und Individualisierung als hybride Wettbewerbsstrategie, mit Soft und Hard Customization als Ausprägungen.</p>
 
@@ -185,7 +185,7 @@ Mass Customization verbindet kostengünstige Massenproduktion ("Mass") mit kunde
 
 ### Wirkung auf Umsatz, Kosten und Gewinn
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg010_Mass_Customization_Kosten_Und_Nutzen.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg010_Mass_Customization_Kosten_Und_Nutzen.webp]]
 
 <p class="image-caption">Die Wirkungskette der Mass Customization: drei Nutzenquellen, mehr Absatz und mehr Varietät, sinkende und zusätzliche Kosten und am Ende Umsatz minus Kosten gleich Gewinn.</p>
 
@@ -208,7 +208,7 @@ Die höhere Absatzmenge erhöht den Umsatz. Der Gewinn ist Umsatz minus Kosten, 
 
 ### Prinzip
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg011_Kanban.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg011_Kanban.webp]]
 
 <p class="image-caption">Kanban: verbrauchsorientierte Pull-Steuerung mit Karten, Behältern oder eKanban als Signal zwischen Quelle und Senke.</p>
 
@@ -218,7 +218,7 @@ Ein Kanban ist ein vorbereitetes, wiederverwendbares Steuerungselement. Es enth�
 
 ### Voraussetzungen, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg012_Kanban_Voraussetzungen.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg012_Kanban_Voraussetzungen.webp]]
 
 <p class="image-caption">Was Kanban voraussetzt und was es bringt und kostet.</p>
 
@@ -239,7 +239,7 @@ Kanban funktioniert nur unter bestimmten Bedingungen:
 
 ### Prinzip
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg013_Just_In_Time_Just_In_Sequence.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg013_Just_In_Time_Just_In_Sequence.webp]]
 
 <p class="image-caption">JIT und JIS: einsatzsynchrone Bereitstellung, Voraussetzungen und der Unterschied zwischen bedarfssynchroner und sequenztreuer Anlieferung.</p>
 
@@ -252,7 +252,7 @@ JIT/JIS bedeutet einsatzsynchrone Bereitstellung, also die bedarfsgenaue Abwickl
 
 ### Stufen der Anlieferung, Vor- und Nachteile
 
-![[pictures/supplychainmanagement/06/Lecture06_Pg014_Jit_Jis_Anlieferungsformen.png]]
+![[pictures/supplychainmanagement/06/Lecture06_Pg014_Jit_Jis_Anlieferungsformen.webp]]
 
 <p class="image-caption">Vier Stufen von konventionell bis Line to Line: Mit jeder Stufe fallen beim Abnehmer Prüfung und Lager weg, am Ende auch beim Zulieferer.</p>
 

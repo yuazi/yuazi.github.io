@@ -24,7 +24,7 @@ date: 2026-12-17
 
 ## 1. Ein Experiment setzt eine Wirkungsfrage in Bedingungen um
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg061_Experimentelle_Faktoren.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg061_Experimentelle_Faktoren.webp]]
 
 <p class="image-caption">Faktor, Stufen, Vergleichsbedingung und ein vollständig gekreuztes 2 × 2-Design.</p>
 
@@ -41,7 +41,7 @@ Die Zielgröße ist die erklärte Leihabsicht. Nur das gekreuzte Design kann die
 
 ## 2. Rekrutierung und Randomisierung haben verschiedene Aufgaben
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg062_Rekrutierung_Und_Randomisierung.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg062_Rekrutierung_Und_Randomisierung.webp]]
 
 <p class="image-caption">Von der Zielgruppe über die Rekrutierung zur zufälligen Zuweisung auf zwei Varianten.</p>
 
@@ -52,7 +52,7 @@ Die Zuweisung kann auf Personen- oder auf Standortebene stattfinden. Wird nach S
 
 ## 3. In allen vier Varianten bleibt das Angebot gleich
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg063_Vier_Varianten.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg063_Vier_Varianten.webp]]
 
 <p class="image-caption">2 Situationen × 2 Botschaften = 4 Varianten, alles andere konstant.</p>
 
@@ -66,7 +66,7 @@ Die Stimuli unterscheiden sich nur in diesen beiden Bausteinen. Würde eine Vari
 
 ## 4. Ein Manipulationscheck prüft, welche Variation wahrgenommen wurde
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg064_Manipulationscheck.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg064_Manipulationscheck.webp]]
 
 <p class="image-caption">Manipulationscheck, Prüfung auf unbeabsichtigte Unterschiede und die Zielgröße.</p>
 
@@ -80,7 +80,7 @@ Die Reihenfolge der Checks kann Teilnehmende auf den Zweck der Studie aufmerksam
 
 ## 5. Labor, Online-Szenario und Feld liefern verschiedene Evidenz
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg065_Labor_Online_Feld.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg065_Labor_Online_Feld.webp]]
 
 <p class="image-caption">Drei Settings mit Kontrolle, beobachtbarer Reaktion und Reichweite.</p>
 
@@ -94,7 +94,7 @@ Die Reihenfolge der Checks kann Teilnehmende auf den Zweck der Studie aufmerksam
 
 ## 6. Eine Bedingung pro Person oder mehrere?
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg066_Between_Within.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg066_Between_Within.webp]]
 
 <p class="image-caption">Between-Subjects mit getrennten Personen je Bedingung, Within-Subjects mit mehreren Bedingungen pro Person.</p>
 
@@ -105,7 +105,7 @@ Within-Designs sparen Personen, weil jede Person ihre eigene Vergleichsbasis ist
 
 ## 7. Historischer Smoothie-Fall
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg067_Smoothie_Fall.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg067_Smoothie_Fall.webp]]
 
 <p class="image-caption">Nutzenversprechen und Konsumkontext gekreuzt (Vorjahresmaterial 2025/26, Folien 241–245, Schema neu gezeichnet).</p>
 
@@ -120,7 +120,7 @@ Die Kennzeichnung verspricht einen eigenen Gesundheitsnutzen oder einen Umweltnu
 
 ## 8. Der t-Test folgt der Datenstruktur
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg068_T_Test.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg068_T_Test.webp]]
 
 <p class="image-caption">Unabhängige Gruppen mit Welch-Standardfehler und gepaarter Vergleich über Differenzen innerhalb derselben Personen.</p>
 
@@ -132,7 +132,7 @@ $$SE = \sqrt{\frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}$$
 
 ## 9. Die einfaktorielle ANOVA prüft Unterschiede zwischen Gruppenmitteln
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg069_Anova.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg069_Anova.webp]]
 
 <p class="image-caption">Streuung zwischen den Gruppenmitteln und innerhalb der Gruppen.</p>
 
@@ -142,7 +142,7 @@ $MQ$ ist die mittlere Quadratsumme. "Zwischen" misst die Abstände der Gruppenmi
 
 ## 10. Eine Interaktion vergleicht zwei Botschaftsunterschiede
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg070_Interaktion.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg070_Interaktion.webp]]
 
 <p class="image-caption">Zellmittel der Leihabsicht im 2 × 2-Design mit n = 4 je Zelle.</p>
 
@@ -155,7 +155,7 @@ Bei gleich großen Zellen beträgt der durchschnittliche Botschaftsunterschied $
 
 ## 11. Einfacher Kontrast und Interaktion haben eigene Tests
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg071_Kontrast_Und_Interaktion_Tests.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg071_Kontrast_Und_Interaktion_Tests.webp]]
 
 <p class="image-caption">Der einfache Kontrast bei geplantem Bedarf mit Konfidenzintervall und die Interaktion mit ANOVA-Test.</p>
 
@@ -168,7 +168,7 @@ Beides sind verschiedene Fragen. Der einfache Kontrast fragt, ob die Ressourcenb
 
 ## 12. Kovariaten und mehrere Zielgrößen ändern die Modellfrage
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg072_Ancova_Manova.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg072_Ancova_Manova.webp]]
 
 <p class="image-caption">ANCOVA, MANOVA, MANCOVA und Messwiederholungsmodell.</p>
 
@@ -183,7 +183,7 @@ Eine Warnung der Folie: Eine Kovariate, die nach der Manipulation gemessen wird,
 
 ## 13. Eine Studienfolge kann Wirkung, Mechanismus und Übertragung prüfen
 
-![[pictures/appliedmarketresearch/07/Lecture07_Pg073_Studienfolge.png]]
+![[pictures/appliedmarketresearch/07/Lecture07_Pg073_Studienfolge.webp]]
 
 <p class="image-caption">Vier Studien von der Online-Erststudie bis zur Feldstudie.</p>
 

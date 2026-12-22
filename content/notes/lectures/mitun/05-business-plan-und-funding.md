@@ -23,15 +23,15 @@ date: 2026-11-05
 
 ## 1. Einstieg, Lernziele und Inhalt
 
-![[pictures/mitun/05/Lecture05_Pg002_Aufbau_Des_Moduls.png]]
+![[pictures/mitun/05/Lecture05_Pg002_Aufbau_Des_Moduls.webp]]
 
 <p class="image-caption">Die Kapitel des Moduls entlang des Lebenszyklus von IT-Unternehmen.</p>
 
-![[pictures/mitun/05/Lecture05_Pg003_Lernziele.png]]
+![[pictures/mitun/05/Lecture05_Pg003_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
-![[pictures/mitun/05/Lecture05_Pg004_Inhalt_Der_Vorlesung.png]]
+![[pictures/mitun/05/Lecture05_Pg004_Inhalt_Der_Vorlesung.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
@@ -43,7 +43,7 @@ Ziel ist, die Bedeutung und die zielgruppenspezifischen Inhalte eines Business P
 
 ### Was ist ein Business Plan?
 
-![[pictures/mitun/05/Lecture05_Pg006_Was_Ist_Ein_Business_Plan.png]]
+![[pictures/mitun/05/Lecture05_Pg006_Was_Ist_Ein_Business_Plan.webp]]
 
 <p class="image-caption">Aufbau eines Business Plans und die zugehörigen Kapitel der Vorlesung (nach Kubicek und Brückner 2010).</p>
 
@@ -63,7 +63,7 @@ Ein Business Plan umfasst etwa 30 Seiten (Kubicek und Brückner 2010). Seine Tei
 
 ### Adressaten eines Businessplans
 
-![[pictures/mitun/05/Lecture05_Pg007_Adressaten_Eines_Businessplans.png]]
+![[pictures/mitun/05/Lecture05_Pg007_Adressaten_Eines_Businessplans.webp]]
 
 <p class="image-caption">Wichtigkeit der einzelnen Kapitel je Adressat (nach Grichnik 2017, Kubicek und Brückner 2010).</p>
 
@@ -71,7 +71,7 @@ Die Matrix bewertet, welche Teile für welchen Leser "sehr wichtig" oder "wichti
 
 ### Executive Summary
 
-![[pictures/mitun/05/Lecture05_Pg008_Executive_Summary.png]]
+![[pictures/mitun/05/Lecture05_Pg008_Executive_Summary.webp]]
 
 <p class="image-caption">Was eine Executive Summary ist und was sie enthält.</p>
 
@@ -81,13 +81,13 @@ Inhaltlich gehören hinein: die Produktvorstellung (Geschäftsfeld und Produkt o
 
 ### Beispiele für Executive Summaries
 
-![[pictures/mitun/05/Lecture05_Pg009_Beispiel_Executive_Summary_Software.png]]
+![[pictures/mitun/05/Lecture05_Pg009_Beispiel_Executive_Summary_Software.webp]]
 
 <p class="image-caption">Executive Summary eines Einzelunternehmens für Software-Entwicklung und Beratung (Weltbild 2015).</p>
 
 Das erste Beispiel (Weltbild 2015) beschreibt ein Münchner Einzelunternehmen, das Web-Anwendungen in PHP, Perl und Ruby entwickelt und pflegt, für etwa 60 Euro pro Stunde. Die Summary nennt Gründungsdatum und Rechtsform, die persönliche Eignung des Gründers, Zielgruppen, die Marktlage (Bitkom erwartet 2,4% Umsatzwachstum, Wettbewerber verlangen 40 bis 100 Euro pro Stunde), das Alleinstellungsmerkmal, Vertrieb, Organisation, Chancen und Risiken und die erwarteten Ergebnisse vor Steuern von 40.000, 49.000 und 53.000 Euro in den ersten drei Jahren.
 
-![[pictures/mitun/05/Lecture05_Pg010_Beispiel_Executive_Summary_SaaS.png]]
+![[pictures/mitun/05/Lecture05_Pg010_Beispiel_Executive_Summary_SaaS.webp]]
 
 <p class="image-caption">Executive Summary des fiktiven SaaS-Startups Probelane Software (nach Upmetrics).</p>
 
@@ -108,7 +108,7 @@ Jede dieser Zahlen setzt einen fertigen Business Plan mit Marktanalyse, Preis- u
 
 ### Entrepreneurship-Ökosystem nach Isenberg
 
-![[pictures/mitun/05/Lecture05_Pg012_Entrepreneurship_Oekosystem_Nach_Isenberg.png]]
+![[pictures/mitun/05/Lecture05_Pg012_Entrepreneurship_Oekosystem_Nach_Isenberg.webp]]
 
 <p class="image-caption">Die sechs Domänen des Entrepreneurship-Ökosystems (Isenberg 2016).</p>
 
@@ -125,7 +125,7 @@ Isenberg (2016) beschreibt sechs Domänen, die zusammen bestimmen, wie gut ein S
 
 ### Typen von Entrepreneurship-Ökosystemen
 
-![[pictures/mitun/05/Lecture05_Pg013_Typen_Von_Entrepreneurship_Oekosystemen.png]]
+![[pictures/mitun/05/Lecture05_Pg013_Typen_Von_Entrepreneurship_Oekosystemen.webp]]
 
 <p class="image-caption">Vier Typen von Entrepreneurship-Ökosystemen nach Hess u. a. (2026).</p>
 
@@ -140,7 +140,7 @@ Kein Typ ist das Ideal, und Wechsel in alle Richtungen sind möglich. Die Checkl
 
 ### Startup-Ökosystem Deutschland: Wo hakt es?
 
-![[pictures/mitun/05/Lecture05_Pg014_Startup_Oekosystem_Deutschland.png]]
+![[pictures/mitun/05/Lecture05_Pg014_Startup_Oekosystem_Deutschland.webp]]
 
 <p class="image-caption">Bewertung von Standortfaktoren durch deutsche Startups 2020, mit positiven Werten aus 2026 in Klammern (PwC 2020, Deutscher Startup Monitor 2026).</p>
 
@@ -163,7 +163,7 @@ Am schlechtesten schneidet der Zugang zu Kapital ab, und er ist bis 2026 noch we
 
 ### Rechtsformen für Startups
 
-![[pictures/mitun/05/Lecture05_Pg015_Rechtsformen_Fuer_Startups.png]]
+![[pictures/mitun/05/Lecture05_Pg015_Rechtsformen_Fuer_Startups.webp]]
 
 <p class="image-caption">Ausgewählte Rechtsformen im Vergleich anhand typischer Entscheidungskriterien (nach Kollmann 2022, Wöhe und Döring 2010).</p>
 
@@ -186,7 +186,7 @@ Bei der Finanzierung sind Einzelunternehmen und GbR beim Eigenkapital durch das 
 
 ### Finanzplanung
 
-![[pictures/mitun/05/Lecture05_Pg017_Finanzplanung.png]]
+![[pictures/mitun/05/Lecture05_Pg017_Finanzplanung.webp]]
 
 <p class="image-caption">Bausteine der Finanzplanung (nach Kubicek und Brückner 2010).</p>
 
@@ -196,7 +196,7 @@ Finanzplanung prüft die Geschäftsidee finanziell, sichert Liquidität und Rent
 
 ### Grundmodelle der Unternehmensfinanzierung
 
-![[pictures/mitun/05/Lecture05_Pg018_Grundmodelle_Der_Unternehmensfinanzierung.png]]
+![[pictures/mitun/05/Lecture05_Pg018_Grundmodelle_Der_Unternehmensfinanzierung.webp]]
 
 <p class="image-caption">No-, Low- und Big-Budget-Modell (Nathusius 2003, nach Kollmann 2016).</p>
 
@@ -210,7 +210,7 @@ IT-Unternehmen finanzieren sich eher über das Low- und das Big-Budget-Modell.
 
 ### Genutzte und bevorzugte Finanzierungsquellen
 
-![[pictures/mitun/05/Lecture05_Pg019_Unternehmensfinanzierung_Deutschland.png]]
+![[pictures/mitun/05/Lecture05_Pg019_Unternehmensfinanzierung_Deutschland.webp]]
 
 <p class="image-caption">Genutzte und bevorzugte Kapitalquellen deutscher Startups 2022 mit Update 2025 (PwC 2022, Startup-Verband 2025).</p>
 
@@ -220,7 +220,7 @@ Das Update von 2025 (Startup-Verband) zeigt dasselbe Bild: Business Angels 31% g
 
 ### Die wichtigsten Investorenarten
 
-![[pictures/mitun/05/Lecture05_Pg020_Die_Wichtigsten_Investorenarten.png]]
+![[pictures/mitun/05/Lecture05_Pg020_Die_Wichtigsten_Investorenarten.webp]]
 
 <p class="image-caption">Investorenarten im Überblick.</p>
 
@@ -233,7 +233,7 @@ Das Update von 2025 (Startup-Verband) zeigt dasselbe Bild: Business Angels 31% g
 
 ### Venture Capital und Business Angels im Vergleich
 
-![[pictures/mitun/05/Lecture05_Pg021_VC_Und_Business_Angel.png]]
+![[pictures/mitun/05/Lecture05_Pg021_VC_Und_Business_Angel.webp]]
 
 <p class="image-caption">Unterschiede zwischen VC-Unternehmen und Business Angels (Bell 1999).</p>
 
@@ -250,7 +250,7 @@ Das Update von 2025 (Startup-Verband) zeigt dasselbe Bild: Business Angels 31% g
 
 ### Managementleistung und Kapitaleinsatz
 
-![[pictures/mitun/05/Lecture05_Pg022_Managementleistung_Und_Kapitaleinsatz.png]]
+![[pictures/mitun/05/Lecture05_Pg022_Managementleistung_Und_Kapitaleinsatz.webp]]
 
 <p class="image-caption">Investoren nach Managementleistung und Kapitaleinsatz (Grabherr 2001, nach Kollmann 2016).</p>
 
@@ -258,7 +258,7 @@ Investoren lassen sich danach ordnen, wie viel Kapital und wie viel Managementun
 
 ### Strategische Investitionen bei John Deere
 
-![[pictures/mitun/05/Lecture05_Pg023_Strategische_Investitionen_Bei_John_Deere.png]]
+![[pictures/mitun/05/Lecture05_Pg023_Strategische_Investitionen_Bei_John_Deere.webp]]
 
 <p class="image-caption">John Deeres Strategy Map (CB Insights 2022).</p>
 
@@ -266,7 +266,7 @@ Ein Beispiel für einen strategischen Investor ist John Deere. CB Insights (2022
 
 ### Finanzierung im Lebenszyklus eines IT-Startups
 
-![[pictures/mitun/05/Lecture05_Pg024_Finanzierung_Im_Lebenszyklus.png]]
+![[pictures/mitun/05/Lecture05_Pg024_Finanzierung_Im_Lebenszyklus.webp]]
 
 <p class="image-caption">Finanzierungsphasen, -instrumente und -quellen im Lebenszyklus (Kollmann 2011). Die Grafik stammt aus dem Foliensatz 2025/26, weil sie im PDF 2026/27 fehlerhaft exportiert ist; der Inhalt ist derselbe.</p>
 
@@ -280,7 +280,7 @@ In der Early Stage geht es um Konzept, Marktanalyse, Grundlagenentwicklung und d
 
 ### Finanzierungsphasen im Überblick
 
-![[pictures/mitun/05/Lecture05_Pg025_Finanzierungsphasen_Im_Ueberblick.png]]
+![[pictures/mitun/05/Lecture05_Pg025_Finanzierungsphasen_Im_Ueberblick.webp]]
 
 <p class="image-caption">Was in welcher Phase passiert und wer finanziert (nach Kollmann 2011, Volumina als Richtwerte nach Capvisory).</p>
 
@@ -296,7 +296,7 @@ In der Early Stage geht es um Konzept, Marktanalyse, Grundlagenentwicklung und d
 
 ### Fallbeispiel Airbnb
 
-![[pictures/mitun/05/Lecture05_Pg026_Finanzierungsverlauf_Von_Airbnb.png]]
+![[pictures/mitun/05/Lecture05_Pg026_Finanzierungsverlauf_Von_Airbnb.webp]]
 
 <p class="image-caption">Finanzierungsverlauf von Airbnb (nach Reinhold und Dolnicar 2021).</p>
 
@@ -308,7 +308,7 @@ Airbnb startete 2007 als Airbedandbreakfast.com. Im Herbst 2008, während der Fi
 > [!success]- Lösungsskizze
 > Pre-Seed sind die eigenen Mittel der Gründer und der Verkauf der Müslischachteln. Seed ist das Geld von Y Combinator und Sequoia (2009). Start-up ist Serie A (2010). Expansion sind die Serien B bis F (2011 bis 2016), mit stark wachsenden Runden. Private Equity in der Pandemie ist die Bridge-Finanzierung vor dem IPO im Dezember 2020.
 
-![[pictures/mitun/05/Lecture05_Pg027_Boersengang_Von_Airbnb.png]]
+![[pictures/mitun/05/Lecture05_Pg027_Boersengang_Von_Airbnb.webp]]
 
 <p class="image-caption">Börsengang von Airbnb am 10.12.2020 (Handelsblatt 2020, SEC 2020).</p>
 
@@ -316,7 +316,7 @@ Beim Börsengang am 10.12.2020 legte die Aktie am ersten Tag mehr als 100% zu, e
 
 ### Der idealtypische Ablauf einer Finanzierung
 
-![[pictures/mitun/05/Lecture05_Pg028_Ablauf_Einer_Finanzierung.png]]
+![[pictures/mitun/05/Lecture05_Pg028_Ablauf_Einer_Finanzierung.webp]]
 
 <p class="image-caption">Phasen einer Beteiligungsfinanzierung (nach Kollmann 2016).</p>
 
@@ -330,7 +330,7 @@ Beim Börsengang am 10.12.2020 legte die Aktie am ersten Tag mehr als 100% zu, e
 
 ### Gegensätzliche Beteiligungsziele
 
-![[pictures/mitun/05/Lecture05_Pg029_Gegensaetzliche_Beteiligungsziele.png]]
+![[pictures/mitun/05/Lecture05_Pg029_Gegensaetzliche_Beteiligungsziele.webp]]
 
 <p class="image-caption">Gründer und Investoren verfolgen bei der Bewertung entgegengesetzte Ziele.</p>
 
@@ -338,7 +338,7 @@ Gründer streben eine möglichst hohe Bewertung an, damit sie für viel Kapital 
 
 ### Rule of 40 für SaaS
 
-![[pictures/mitun/05/Lecture05_Pg030_Rule_Of_40.png]]
+![[pictures/mitun/05/Lecture05_Pg030_Rule_Of_40.webp]]
 
 <p class="image-caption">Die Rule of 40 als Effizienzwert für SaaS-Unternehmen (Mazzeu 2020, Aktien Guide 2020, Waldhauser 2018).</p>
 
@@ -348,13 +348,13 @@ $$\text{Effizienzwert}\,[\%] = \text{Wachstumsrate}\,[\%] + \text{Free-Cashflow-
 
 Je höher der Wert, desto besser das Geschäftsmodell, Werte über 40 gelten als attraktiv. Eine weitere Faustregel ist T2D3: den Umsatz zwei Jahre hintereinander verdreifachen und danach drei Jahre hintereinander verdoppeln. Die Kennzahl passt zu den Merkmalen des Softwaregeschäfts aus dem Grundlagenkapitel: Startups streben eine Monopolstellung an, die Kundengewinnung ist in den ersten Jahren sehr teuer, später sind große Margen möglich. Bei KI-Produkten begrenzen die nutzungsabhängigen Inferenzkosten diese Margen.
 
-![[pictures/mitun/05/Lecture05_Pg031_Rule_Of_40_Pinterest.png]]
+![[pictures/mitun/05/Lecture05_Pg031_Rule_Of_40_Pinterest.webp]]
 
 <p class="image-caption">Rule of 40 am Beispiel Pinterest (Aktien Guide 2022).</p>
 
 Pinterest erreichte im Februar 2022 einen Effizienzwert von 83,13%, zusammengesetzt aus 52,31% Umsatzwachstum und 30,82% Free-Cashflow-Marge (jeweils TTM).
 
-![[pictures/mitun/05/Lecture05_Pg032_Rule_Of_40_Bewertung.png]]
+![[pictures/mitun/05/Lecture05_Pg032_Rule_Of_40_Bewertung.webp]]
 
 <p class="image-caption">Effizienzwert und Bewertungsmultiple (McKinsey 2021), mit der Grenze der Kennzahl.</p>
 
@@ -366,7 +366,7 @@ Die Kennzahl hat eine Grenze. Bei Hyperwachstum, etwa bei Anthropic oder OpenAI 
 
 ### Risikomanagement-Kreislauf
 
-![[pictures/mitun/05/Lecture05_Pg034_Risikomanagement_Kreislauf.png]]
+![[pictures/mitun/05/Lecture05_Pg034_Risikomanagement_Kreislauf.webp]]
 
 <p class="image-caption">Der Risikomanagement-Kreislauf (Gleißner 2020).</p>
 
@@ -374,7 +374,7 @@ Der Kreislauf nach Gleißner (2020) beginnt mit den Unternehmenszielen und der R
 
 ### Risikofelder im Businessplan
 
-![[pictures/mitun/05/Lecture05_Pg035_Risikofelder_Im_Businessplan.png]]
+![[pictures/mitun/05/Lecture05_Pg035_Risikofelder_Im_Businessplan.webp]]
 
 <p class="image-caption">Risikofelder für die Risikoanalyse (Bitkom 2022).</p>
 
@@ -382,7 +382,7 @@ Bitkom (2022) gliedert die Risiken in sechs Felder: Beschaffung (Flexibilität, 
 
 ### Beispiel: Risiken im Börsenprospekt von Anthropic
 
-![[pictures/mitun/05/Lecture05_Pg036_Risiken_Im_Boersenprospekt_Von_Anthropic.png]]
+![[pictures/mitun/05/Lecture05_Pg036_Risiken_Im_Boersenprospekt_Von_Anthropic.webp]]
 
 <p class="image-caption">Risiken aus dem Börsenprospekt von Anthropic im Raster von Bitkom (Anthropic PBC 2026, Form S-1; Handelsblatt 2026).</p>
 
@@ -402,13 +402,13 @@ Das Beispiel zeigt, dass das Bitkom-Raster kein eigenes Feld für rechtliche Ris
 
 ### SWOT-Analyse
 
-![[pictures/mitun/05/Lecture05_Pg037_SWOT_Analyse.png]]
+![[pictures/mitun/05/Lecture05_Pg037_SWOT_Analyse.webp]]
 
 <p class="image-caption">SWOT-Analyse als Zustandsbeschreibung (nach Kubicek und Brückner 2018).</p>
 
 Die SWOT-Analyse beschreibt zunächst den Zustand. Stärken und Schwächen kommen aus der Unternehmensanalyse der internen Einflussfaktoren (Resource-based View), Chancen und Risiken aus der Umweltanalyse der externen Faktoren (Market-based View).
 
-![[pictures/mitun/05/Lecture05_Pg038_SWOT_Strategien.png]]
+![[pictures/mitun/05/Lecture05_Pg038_SWOT_Strategien.webp]]
 
 <p class="image-caption">Aus der SWOT-Matrix abgeleitete Strategien.</p>
 
@@ -423,7 +423,7 @@ Kombiniert man beide Seiten, entstehen vier Strategietypen:
 
 ### Beispiel IBM
 
-![[pictures/mitun/05/Lecture05_Pg039_Beispiel_IBM.png]]
+![[pictures/mitun/05/Lecture05_Pg039_Beispiel_IBM.webp]]
 
 <p class="image-caption">SWOT-Analyse von IBM (Harshavardhan 2018).</p>
 
@@ -431,7 +431,7 @@ Stärken: qualifizierte Mitarbeitende und ein stabiler CEO, große F&E, erfolgre
 
 ### Übungsaufgabe SWOT für Amazon
 
-![[pictures/mitun/05/Lecture05_Pg040_Uebungsaufgabe_SWOT_Amazon.png]]
+![[pictures/mitun/05/Lecture05_Pg040_Uebungsaufgabe_SWOT_Amazon.webp]]
 
 <p class="image-caption">Übungsaufgabe: SWOT-Analyse für Amazon im Mobilitätsmarkt.</p>
 

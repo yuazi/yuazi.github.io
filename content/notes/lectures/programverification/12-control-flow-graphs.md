@@ -12,7 +12,7 @@ date: 2026-06-16
 
 ## Mental Model for Control-Flow Graphs (CFGs)
 
-![[pictures/programverification/12/Lecture12_Pg302_Example_Control_Flow_Graph.png]]
+![[pictures/programverification/12/Lecture12_Pg302_Example_Control_Flow_Graph.webp]]
 
 - **Flattening Code**: Real programs have nested structure (`if` inside `while` inside `if`). A **CFG** flattens this into a simple directed graph of locations and transitions.
 - **Edges are Statements**: Every edge in the graph represents a single "primitive" operation (Assignment, Havoc, or Assume).
@@ -21,7 +21,7 @@ date: 2026-06-16
 
 ## Formal Definition of a CFG
 
-![[pictures/programverification/12/Lecture12_Pg304_Definition_Control_Flow_Graph.png]]
+![[pictures/programverification/12/Lecture12_Pg304_Definition_Control_Flow_Graph.webp]]
 
 A Control-Flow Graph is a tuple $G = (Loc, \Delta, \ell_{\text{init}}, \ell_{\text{ex}})$ where:
 
@@ -32,7 +32,7 @@ A Control-Flow Graph is a tuple $G = (Loc, \Delta, \ell_{\text{init}}, \ell_{\te
 
 ### Types of Transition Statements
 
-![[pictures/programverification/12/Lecture12_Pg305_Cfg_For_Simple_Statements.png]]
+![[pictures/programverification/12/Lecture12_Pg305_Cfg_For_Simple_Statements.webp]]
 
 1.  **Assignments**: `x := expr` or `a[i] := expr`.
 2.  **Havoc**: `havoc x`.
@@ -53,7 +53,7 @@ An `if (B) {st1} else {st2}` statement starting at $\ell_{\text{in}}$ and ending
 
 ### 2. While Loops
 
-![[pictures/programverification/12/Lecture12_Pg309_Cfg_For_While.png]]
+![[pictures/programverification/12/Lecture12_Pg309_Cfg_For_While.webp]]
 
 A `while (B) {st}` loop starting at $\ell_{\text{loop}}$ (the loop head) becomes:
 
@@ -76,7 +76,7 @@ To verify correctness, `assert P` is translated using a special **Error Location
 
 ## Program Executions and Correctness
 
-![[pictures/programverification/12/Lecture12_Pg314_Example_Execution.png]]
+![[pictures/programverification/12/Lecture12_Pg314_Example_Execution.webp]]
 
 An **Execution** is a sequence of states $(s_0, s_1, \dots, s_n)$ that follows a path of transitions $(\ell_0, \text{st}_1, \ell_1, \dots, \text{st}_n, \ell_n)$ in the graph.
 

@@ -27,7 +27,7 @@ date: 2026-11-07
 
 ## 1. Handlungen der Steuerung
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg003_Handlungen_Der_Steuerung.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg003_Handlungen_Der_Steuerung.webp]]
 
 <p class="image-caption">Steuerung in der BWL nach Schweitzer et al. (2015) und Large (2012), die Definition der Supply Chain Steuerung und ihre sechs Ausprägungen.</p>
 
@@ -43,7 +43,7 @@ Die sechs Ausprägungen verteilen sich auf zwei Lerneinheiten. Diese hier behand
 
 ### Agency-Theorie
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg004_Vertraege_Agency_Theorie.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg004_Vertraege_Agency_Theorie.webp]]
 
 <p class="image-caption">Die Agency-Theorie: drei Formen der Informationsasymmetrie mit Gegenmaßnahmen, die Agency-Kosten und die Kette aus Prinzipal-Agent-Beziehungen vom Zulieferer bis zum Endkunden.</p>
 
@@ -63,7 +63,7 @@ Die Grafik unten auf der Folie zeigt, dass jedes Unternehmen in der Kette beide 
 
 ### Vertragsformen und mehrstufige Vertragsgestaltung
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg005_Vertraege.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg005_Vertraege.webp]]
 
 <p class="image-caption">Was ein Vertrag ist, die drei Vertragsformen nach MacNeil (1978), die Merkmale von Supply-Chain-Verträgen und die vier Ebenen der mehrstufigen Vertragsgestaltung.</p>
 
@@ -90,7 +90,7 @@ Jede Ebene baut auf der darunter auf. Je höher die Ebene, desto kürzer und kon
 
 ### Theoretische Erklärungsansätze: Individuum und Motivation
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg006_Verhandlungen_Theoretische_Erklaerungsansaetze.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg006_Verhandlungen_Theoretische_Erklaerungsansaetze.webp]]
 
 <p class="image-caption">Normative und deskriptive Ansätze, individuelle Unterschiede und Motivationsmodelle, mit Äsops Fabel vom Fuchs und den Trauben als Beispiel für kognitive Dissonanz.</p>
 
@@ -103,7 +103,7 @@ Kognitive Dissonanz entsteht, wenn Handeln und Überzeugung nicht zusammenpassen
 
 ### Kognitive Modelle
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg007_Verhandlungen_Kognitive_Modelle.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg007_Verhandlungen_Kognitive_Modelle.webp]]
 
 <p class="image-caption">Kognitive Modelle: Informationsverarbeitung und Informationsüberflutung, Dual-Processing, Prospect-Theorie und Verzerrungen wie der Ankereffekt.</p>
 
@@ -118,13 +118,13 @@ Der wichtigste Effekt für Verhandlungen ist der **Ankereffekt** (Tversky und Ka
 
 ### Gedankenexperiment: der eigene Verhandlungsstil
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg008_Gedankenexperiment_Verhandlungsstil.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg008_Gedankenexperiment_Verhandlungsstil.webp]]
 
 <p class="image-caption">Das Gedankenexperiment nach Shell (2006): zehn Fremde am runden Tisch und 1.000 Euro für die ersten beiden, die ihr Gegenüber hinter den eigenen Stuhl holen.</p>
 
 Zehn Fremde sitzen an einem runden Konferenztisch. Eine weitere Person bietet insgesamt 1.000 Euro an die ersten beiden Personen, die ihr gegenübersitzendes Gegenüber dazu bringen, aufzustehen, um den Tisch zu gehen und sich hinter ihren Stuhl zu stellen. Alle anderen gehen leer aus. Die Aufgabe: die erste Strategie notieren, die einem einfällt, und dann weitere suchen (Shell 2006, S. 9 ff.; Voeth und Herbst 2015, S. 206).
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg009_Gedankenexperiment_Aufloesung.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg009_Gedankenexperiment_Aufloesung.webp]]
 
 <p class="image-caption">Die Auflösung: Jede typische Reaktion auf das Angebot entspricht einem der fünf Verhandlungsstile.</p>
 
@@ -142,7 +142,7 @@ Die integrierende Lösung ist die einzige, bei der beide 500 Euro bekommen: Beid
 
 ### Verhandlungsstile, Beziehungstyp und Verhandlungsprozess
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg010_Verhandlungen_Grundlagen.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg010_Verhandlungen_Grundlagen.webp]]
 
 <p class="image-caption">Die fünf Verhandlungsstile im Dual-Concern-Raster, die Matrix aus Beziehungstyp und Verhandlungsstrategie nach Zachariassen (2008) und die Phasen des Verhandlungsprozesses.</p>
 
@@ -168,7 +168,7 @@ Der Verhandlungsprozess läuft in fünf Phasen (Voeth und Herbst 2015, S. 225): 
 
 ### BATNA und Verhandlungstaktiken
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg011_Verhandlungstaktiken.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg011_Verhandlungstaktiken.webp]]
 
 <p class="image-caption">BATNA und eine Matrix der Verhandlungstaktiken nach Helmold et al. (2019) mit Beziehungsebene und Erfolg der Taktik als Achsen.</p>
 
@@ -186,7 +186,7 @@ Rot eingekreist sind auf der Folie Übertreibungen, Bluffen, Unwahrheiten und No
 
 ### Bluffen, Lügen und trügerisches Verhalten
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg012_Bluffen_Luegen_Und_Truegerisches_Verhalten.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg012_Bluffen_Luegen_Und_Truegerisches_Verhalten.webp]]
 
 <p class="image-caption">Bluffen und Lügen in Einkaufsverhandlungen nach Kaufmann et al. (2018) und Rottenburger et al. (2019): eine Q-Sortierung von "mostly lie" bis "mostly bluff" und wie Zielpersonen reagieren.</p>
 
@@ -199,7 +199,7 @@ Kaufmann et al. (2018) ließen Einkäufer Aussagen auf einer Skala von "mostly l
 
 ### Verhandlungen und GenAI/Agentic AI
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg013_Verhandlungen_Und_Genai.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg013_Verhandlungen_Und_Genai.webp]]
 
 <p class="image-caption">KI-Chatbots und KI-Agenten in Verhandlungen nach Herold et al. (2025): Einsatzbereiche, die untersuchten Variablen und die Ergebnisse.</p>
 
@@ -212,7 +212,7 @@ Herold et al. (2025) variierten zwei Größen: die Verhandlungsstrategie des Cha
 
 ## 4. Konfliktmanagement
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg014_Konfliktmanagement.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg014_Konfliktmanagement.webp]]
 
 <p class="image-caption">Konflikte in der Supply Chain: Auslöser, Ursachen, präventives und kuratives Konfliktmanagement und die Konfliktlösungsmechanismen nach Eßig et al. (2013) und Jost (1999).</p>
 
@@ -229,7 +229,7 @@ Konfliktmanagement kann präventiv (Konflikten vorbeugen) oder kurativ (bestehen
 
 ### Supply Chain Relationship Management (SCRM)
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg015_Supply_Chain_Relationship_Management.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg015_Supply_Chain_Relationship_Management.webp]]
 
 <p class="image-caption">SCRM nach Eßig et al. (2013): Definition, die vier Beziehungsrichtungen und wie sich Handlungsanweisungen, Vertrag und Beziehungsmanagement mit zunehmender Intensität verschieben.</p>
 
@@ -248,7 +248,7 @@ Die linke Grafik zeigt, wie sich die Regelungen einer Beziehung mit zunehmender 
 
 ### Supplier Relationship Management (SRM)
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg016_Supplier_Relationship_Management.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg016_Supplier_Relationship_Management.webp]]
 
 <p class="image-caption">SRM: die Beschaffungsformen nach Riemer (2008) und die Lieferantensegmentierung bei Coca-Cola nach Beschaffungsrisiko und Wertschöpfungspotenzial (Lambert und Schwieterman 2012).</p>
 
@@ -272,7 +272,7 @@ Das Beschaffungsrisiko bewerten Faktoren wie Produkt, Service, Qualität, Kontin
 
 ### Customer Relationship Management (CRM)
 
-![[pictures/supplychainmanagement/04/Lecture04_Pg017_Customer_Relationship_Management.png]]
+![[pictures/supplychainmanagement/04/Lecture04_Pg017_Customer_Relationship_Management.webp]]
 
 <p class="image-caption">CRM entlang des Customer Lifecycle nach Riemer (2008) und die operativen, analytischen und kollaborativen CRM-Komponenten nach Helmke et al. (2024).</p>
 

@@ -21,19 +21,19 @@ date: 2026-11-05
 
 ## 1. Einstieg, Lernziele und Inhalt
 
-![[pictures/mitun/04/Lecture04_Pg002_Kahoot_Rueckblick.png]]
+![[pictures/mitun/04/Lecture04_Pg002_Kahoot_Rueckblick.webp]]
 
 <p class="image-caption">Kahoot-Rückblick auf das Geschäftsmodell.</p>
 
-![[pictures/mitun/04/Lecture04_Pg003_Aufbau_Des_Moduls.png]]
+![[pictures/mitun/04/Lecture04_Pg003_Aufbau_Des_Moduls.webp]]
 
 <p class="image-caption">Die Kapitel des Moduls entlang des Lebenszyklus von IT-Unternehmen.</p>
 
-![[pictures/mitun/04/Lecture04_Pg004_Lernziele.png]]
+![[pictures/mitun/04/Lecture04_Pg004_Lernziele.webp]]
 
 <p class="image-caption">Lernziele der Einheit.</p>
 
-![[pictures/mitun/04/Lecture04_Pg005_Inhalt_Der_Vorlesung.png]]
+![[pictures/mitun/04/Lecture04_Pg005_Inhalt_Der_Vorlesung.webp]]
 
 <p class="image-caption">Inhalt der Vorlesung.</p>
 
@@ -45,7 +45,7 @@ Ziel ist, die Bedeutung des Teams und der IT-Fachkräfte für den Erfolg von IT-
 
 ### Das Timmons-Modell
 
-![[pictures/mitun/04/Lecture04_Pg007_Das_Timmons_Modell.png]]
+![[pictures/mitun/04/Lecture04_Pg007_Das_Timmons_Modell.webp]]
 
 <p class="image-caption">Das Timmons-Modell des unternehmerischen Prozesses (Timmons und Spinelli 2008).</p>
 
@@ -53,7 +53,7 @@ Das Timmons-Modell des unternehmerischen Prozesses (Timmons und Spinelli 2008) b
 
 ### Erfolgsfaktoren bei Unternehmensgründungen
 
-![[pictures/mitun/04/Lecture04_Pg008_Erfolgsfaktoren_Bei_Unternehmensgruendungen.png]]
+![[pictures/mitun/04/Lecture04_Pg008_Erfolgsfaktoren_Bei_Unternehmensgruendungen.webp]]
 
 <p class="image-caption">Gewichtung der Erfolgsfaktoren: das Managementteam wiegt 50% (Nathusius 2008).</p>
 
@@ -61,7 +61,7 @@ Nach Nathusius (2008) entfallen 50% des Gründungserfolgs auf das Managementteam
 
 ### Gründungen gelingen im Team
 
-![[pictures/mitun/04/Lecture04_Pg009_Gruendungen_Gelingen_Im_Team.png]]
+![[pictures/mitun/04/Lecture04_Pg009_Gruendungen_Gelingen_Im_Team.webp]]
 
 <p class="image-caption">Erfolgreiche Teamgründungen und die Zahl der Gründer bekannter IT-Unternehmen.</p>
 
@@ -69,7 +69,7 @@ Erfolgreiche deutsche Teamgründungen sind Flixbus (2013, drei Gründer), Trade 
 
 ### Typische Fragen zum Gründungsteam
 
-![[pictures/mitun/04/Lecture04_Pg010_Typische_Fragen_Zum_Gruendungsteam.png]]
+![[pictures/mitun/04/Lecture04_Pg010_Typische_Fragen_Zum_Gruendungsteam.webp]]
 
 <p class="image-caption">Typische Fragen zum Gründungsteam (Praxishandbuch Vertrieb der bwcon).</p>
 
@@ -77,7 +77,7 @@ Wer hat die Geschäftsführung, und wer bildet das Managementteam? Welche Kompet
 
 ### Manager-Rollen nach Scheer
 
-![[pictures/mitun/04/Lecture04_Pg011_Manager_Rollen_Nach_Scheer.png]]
+![[pictures/mitun/04/Lecture04_Pg011_Manager_Rollen_Nach_Scheer.webp]]
 
 <p class="image-caption">Fünf Manager-Rollen nach Scheer (2013), mit der Frage "Wer fällt Ihnen ein?".</p>
 
@@ -95,7 +95,7 @@ Als Lesetipp empfiehlt die Vorlesung Scheers Buch "Spiele der Manager".
 
 ### Merkmale einer Gründerpersönlichkeit
 
-![[pictures/mitun/04/Lecture04_Pg013_Merkmale_Einer_Gruenderpersoenlichkeit.png]]
+![[pictures/mitun/04/Lecture04_Pg013_Merkmale_Einer_Gruenderpersoenlichkeit.webp]]
 
 <p class="image-caption">Charaktereigenschaften und Kompetenzen einer Gründerpersönlichkeit (Kollmann 2016).</p>
 
@@ -107,7 +107,7 @@ Kollmann (2016) nennt Charaktereigenschaften und Kompetenzen:
 
 ### Gründungsmotive
 
-![[pictures/mitun/04/Lecture04_Pg014_Gruendungsmotive.png]]
+![[pictures/mitun/04/Lecture04_Pg014_Gruendungsmotive.webp]]
 
 <p class="image-caption">Warum Startup-Gründer:innen gründen, Mehrfachnennungen (Startup-Verband, Deutscher Startup Monitor 2026).</p>
 
@@ -130,7 +130,7 @@ Hohe Einkommen sind bei weitem nicht der wichtigste Anreiz, nur knapp jede:r Vie
 
 ### Lebensalter und Periode der Wahlfreiheit
 
-![[pictures/mitun/04/Lecture04_Pg015_Lebensalter_Und_Periode_Der_Wahlfreiheit.png]]
+![[pictures/mitun/04/Lecture04_Pg015_Lebensalter_Und_Periode_Der_Wahlfreiheit.webp]]
 
 <p class="image-caption">Die Periode der Wahlfreiheit zwischen etwa 30 und 40 Jahren (Kollmann 2016 nach Baaken 1989).</p>
 
@@ -138,7 +138,7 @@ Kollmann (2016, nach Baaken 1989) zeigt eine "Periode der Wahlfreiheit" etwa zwi
 
 ### Prinzipien des Team-Buildings
 
-![[pictures/mitun/04/Lecture04_Pg016_Prinzipien_Des_Team_Buildings.png]]
+![[pictures/mitun/04/Lecture04_Pg016_Prinzipien_Des_Team_Buildings.webp]]
 
 <p class="image-caption">Prinzipien des Team-Buildings bei Gründungen (Nathusius 2008).</p>
 
@@ -156,7 +156,7 @@ Nach Nathusius (2008):
 
 ### Fachkräftemangel trifft IT-Gründungen
 
-![[pictures/mitun/04/Lecture04_Pg018_Fachkraeftemangel_Trifft_IT_Gruendungen.png]]
+![[pictures/mitun/04/Lecture04_Pg018_Fachkraeftemangel_Trifft_IT_Gruendungen.webp]]
 
 <p class="image-caption">Gründer leiden unter dem IT-Fachkräftemangel (Handelsblatt 2018), und 78% sehen aktuell einen Mangel (Bitkom 2026a).</p>
 
@@ -164,7 +164,7 @@ Schon 2018 schlugen prominente Gründer mit einem offenen Brief an das EU-Parlam
 
 ### Probleme beim Hiring
 
-![[pictures/mitun/04/Lecture04_Pg019_Probleme_Beim_Hiring.png]]
+![[pictures/mitun/04/Lecture04_Pg019_Probleme_Beim_Hiring.webp]]
 
 <p class="image-caption">Schwierigkeiten bei der Besetzung von IT-Stellen (Bitkom 2026a).</p>
 
@@ -189,7 +189,7 @@ Schon 2018 schlugen prominente Gründer mit einem offenen Brief an das EU-Parlam
 
 ### Erfolg von Recruiting-Maßnahmen
 
-![[pictures/mitun/04/Lecture04_Pg020_Erfolg_Von_Recruiting_Massnahmen.png]]
+![[pictures/mitun/04/Lecture04_Pg020_Erfolg_Von_Recruiting_Massnahmen.webp]]
 
 <p class="image-caption">Nutzung und Erfolg ausgewählter Recruiting-Maßnahmen (Platten 2019).</p>
 
@@ -197,7 +197,7 @@ Platten (2019) vergleicht für eine Reihe von Recruiting-Maßnahmen, wie häufig
 
 ### KI als Mitarbeiter?
 
-![[pictures/mitun/04/Lecture04_Pg021_KI_Als_Mitarbeiter.png]]
+![[pictures/mitun/04/Lecture04_Pg021_KI_Als_Mitarbeiter.webp]]
 
 <p class="image-caption">Wo KI im Produktentstehungsprozess unterstützt und wo sie übernimmt (Cooper 2023).</p>
 
@@ -205,7 +205,7 @@ Cooper (2023) ordnet KI-Anwendungen entlang des Produktentstehungsprozesses an, 
 
 ### Diskussion: Ersetzt KI alle?
 
-![[pictures/mitun/04/Lecture04_Pg022_Diskussion_Ersetzt_KI_Alle.png]]
+![[pictures/mitun/04/Lecture04_Pg022_Diskussion_Ersetzt_KI_Alle.webp]]
 
 <p class="image-caption">Derselbe Markt aus Sicht von Gründer:innen und Absolvent:innen.</p>
 
@@ -222,7 +222,7 @@ Beide Seiten treffen sich in einer Frage: Kippt der Markt für Juniors dauerhaft
 
 ### Der Fachkräftemarkt aus der Limonadenperspektive
 
-![[pictures/mitun/04/Lecture04_Pg023_Fachkraeftemarkt_Aus_Der_Limonadenperspektive.png]]
+![[pictures/mitun/04/Lecture04_Pg023_Fachkraeftemarkt_Aus_Der_Limonadenperspektive.webp]]
 
 <p class="image-caption">Schlagzeilen zu Homeoffice, Rückkehr ins Büro und Entlassungen im Tech-Sektor.</p>
 
@@ -230,7 +230,7 @@ Im Sinne des Lemonade-Prinzips aus der Effectuation lässt sich die Lage auch al
 
 ## 4. Führung und Leadership
 
-![[pictures/mitun/04/Lecture04_Pg025_Was_Ist_Fuehrung.png]]
+![[pictures/mitun/04/Lecture04_Pg025_Was_Ist_Fuehrung.webp]]
 
 <p class="image-caption">Drei Definitionen von Führung.</p>
 
@@ -238,7 +238,7 @@ Führung ist die Fähigkeit, menschliche Ressourcen zur Durchsetzung bestimmter 
 
 ### Führungsstilkontinuum
 
-![[pictures/mitun/04/Lecture04_Pg026_Fuehrungsstilkontinuum.png]]
+![[pictures/mitun/04/Lecture04_Pg026_Fuehrungsstilkontinuum.webp]]
 
 <p class="image-caption">Das Führungsstilkontinuum nach Tannenbaum und Schmidt (1958).</p>
 
@@ -256,7 +256,7 @@ Tannenbaum und Schmidt (1958) ordnen sieben Stile zwischen dem Entscheidungsspie
 
 ### Klassische Führung hindert Intrapreneurship
 
-![[pictures/mitun/04/Lecture04_Pg027_Klassische_Fuehrung_Hindert_Intrapreneurship.png]]
+![[pictures/mitun/04/Lecture04_Pg027_Klassische_Fuehrung_Hindert_Intrapreneurship.webp]]
 
 <p class="image-caption">Woran Intrapreneurship scheitert (Mey 2019).</p>
 
@@ -264,7 +264,7 @@ Etablierte Unternehmen sind geprägt von Hierarchie und Struktur, Risikoaversion
 
 ### Ambidextrous Leadership
 
-![[pictures/mitun/04/Lecture04_Pg028_Ambidextrous_Leadership.png]]
+![[pictures/mitun/04/Lecture04_Pg028_Ambidextrous_Leadership.webp]]
 
 <p class="image-caption">Ambidextrous Leadership zwischen Exploration und Exploitation (nach Rosing u. a. 2011).</p>
 
@@ -272,7 +272,7 @@ Digitale Ambidextrie (lateinisch für Beidhändigkeit) ist die Fähigkeit, gleic
 
 ### Digitale, transformationale Führung
 
-![[pictures/mitun/04/Lecture04_Pg029_Digitale_Transformationale_Fuehrung.png]]
+![[pictures/mitun/04/Lecture04_Pg029_Digitale_Transformationale_Fuehrung.webp]]
 
 <p class="image-caption">Digitale, transformationale Führung (Winkler u. a. 2020).</p>
 
@@ -280,7 +280,7 @@ Winkler u. a. (2020) stellen den Menschen ins Zentrum eines digitalen Mindsets, 
 
 ### Selbstorganisierte Teams
 
-![[pictures/mitun/04/Lecture04_Pg030_Selbstorganisierte_Teams.png]]
+![[pictures/mitun/04/Lecture04_Pg030_Selbstorganisierte_Teams.webp]]
 
 <p class="image-caption">Stufen selbstorganisierter Teams (Kaltenecker 2018, Johannsen und Lübbers 2018).</p>
 
@@ -290,11 +290,11 @@ Selbstorganisation hat drei Stufen. Auf der ersten entscheiden die Teammitgliede
 
 ### Gehalt
 
-![[pictures/mitun/04/Lecture04_Pg032_Gehalt.png]]
+![[pictures/mitun/04/Lecture04_Pg032_Gehalt.webp]]
 
 <p class="image-caption">Gehälter der meistgesuchten IT-Jobs 2021 (Heise 2022).</p>
 
-![[pictures/mitun/04/Lecture04_Pg033_Fixe_Und_Variable_Verguetung.png]]
+![[pictures/mitun/04/Lecture04_Pg033_Fixe_Und_Variable_Verguetung.webp]]
 
 <p class="image-caption">Kombinationen von fixer und variabler Vergütung (Stock-Homburg 2010).</p>
 
@@ -302,13 +302,13 @@ Heise (2022) zeigt die Gehaltsspannen (Minimum, Median, Maximum) der meistgesuch
 
 ### Mitarbeiterbeteiligung
 
-![[pictures/mitun/04/Lecture04_Pg034_Mitarbeiterbeteiligung.png]]
+![[pictures/mitun/04/Lecture04_Pg034_Mitarbeiterbeteiligung.webp]]
 
 <p class="image-caption">Zielgruppe und Rahmenbedingungen von Beteiligungen (PwC 2019, Deutscher Startup Monitor 2019).</p>
 
 Beteiligung motiviert, zieht an und hält Mitarbeitende, besonders wenn hohe Gehälter nicht möglich sind. Sie können am Erfolg teilhaben, ohne dass das Unternehmen laufend Liquidität bindet, und kleine Unternehmen können mit großen um Talente konkurrieren. Für das Unternehmen verwässern die Anteile der übrigen Gesellschafter, und Mitarbeitende brauchen gesicherte Liquidität. Nach dem Deutschen Startup Monitor 2019 richten sich 48,2% der Beteiligungsprogramme an alle Mitarbeitenden, 36,7% nur an Mitarbeitende in leitender Position und 15,0% folgen einer anderen Regelung (n = 539). Die Rahmenbedingungen bewerteten 7,9% als sehr günstig und 23,7% als günstig, 38,0% als neutral, 22,2% als ungünstig und 8,1% als sehr ungünstig (n = 1.449).
 
-![[pictures/mitun/04/Lecture04_Pg035_ESOP_Und_VSOP.png]]
+![[pictures/mitun/04/Lecture04_Pg035_ESOP_Und_VSOP.webp]]
 
 <p class="image-caption">ESOP und VSOP im Vergleich (Rödl & Partner 2020, Harroch 2016, § 19a EStG).</p>
 
@@ -323,11 +323,11 @@ Beide Modelle müssen als Zusatzvereinbarung zum Arbeitsvertrag präzise geregel
 
 ### Objectives and Key Results
 
-![[pictures/mitun/04/Lecture04_Pg036_OKR_Praktische_Anwendung.png]]
+![[pictures/mitun/04/Lecture04_Pg036_OKR_Praktische_Anwendung.webp]]
 
 <p class="image-caption">Objectives and Key Results in der Anwendung (Paul und Wollny 2020, Engelhardt und Möller 2017).</p>
 
-![[pictures/mitun/04/Lecture04_Pg037_OKR_Strategische_Bedeutung.png]]
+![[pictures/mitun/04/Lecture04_Pg037_OKR_Strategische_Bedeutung.webp]]
 
 <p class="image-caption">Strategische Bedeutung und Nutzen von OKR (Paul und Wollny 2020).</p>
 
@@ -337,7 +337,7 @@ OKR eignen sich für Unternehmen, für die Agilität ein zentraler Erfolgsfaktor
 
 ### Vision
 
-![[pictures/mitun/04/Lecture04_Pg038_Vision.png]]
+![[pictures/mitun/04/Lecture04_Pg038_Vision.webp]]
 
 <p class="image-caption">Vision, Mission und Anforderungen an Ziele (Kollmann 2016).</p>
 

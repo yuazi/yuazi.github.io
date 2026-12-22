@@ -34,7 +34,7 @@ The transformer architecture diagram from _Attention Is All You Need_ appears th
 
 ## 2. Training and Inference
 
-![[pictures/foundationmodels/02/Lecture02_Pg004_Training_And_Inference.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg004_Training_And_Inference.webp]]
 
 <p class="image-caption">Training updates θ from examples and a loss. Inference only applies the learned function to a new input.</p>
 
@@ -42,7 +42,7 @@ During **training**, examples $(x, y)$ go into the model $f_\theta(x)$, the loss
 
 ## 3. Where Does the Learning Signal Come From?
 
-![[pictures/foundationmodels/02/Lecture02_Pg005_Where_Does_The_Learning_Signal_Come.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg005_Where_Does_The_Learning_Signal_Come.webp]]
 
 <p class="image-caption">Where the learning signal comes from: supervised, self-supervised, unsupervised and reinforcement learning.</p>
 
@@ -57,7 +57,7 @@ Foundation-model pretraining is mostly self-supervised: the data supplies its ow
 
 ## 4. Data Become Vectors, Matrices, and Tensors
 
-![[pictures/foundationmodels/02/Lecture02_Pg006_Data_Become_Vectors_Matrices_And_Tensors.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg006_Data_Become_Vectors_Matrices_And_Tensors.webp]]
 
 <p class="image-caption">A tensor's shape says what each axis means: d features, B×d mini-batches, B×C×H×W images and B×T×d sequences.</p>
 
@@ -70,7 +70,7 @@ A tensor's shape states what each axis represents:
 
 ## 5. The Supervised Learning Problem
 
-![[pictures/foundationmodels/02/Lecture02_Pg007_The_Supervised_Learning_Problem.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg007_The_Supervised_Learning_Problem.webp]]
 
 <p class="image-caption">A supervised learning problem: a dataset, a model class, parameters θ and a loss.</p>
 
@@ -82,7 +82,7 @@ Given a dataset $D = \{(x_i, y_i)\}_{i=1}^{N}$, a supervised learning problem ha
 
 ## 6. The Loss Must Match the Prediction Task
 
-![[pictures/foundationmodels/02/Lecture02_Pg008_The_Loss_Must_Match_The_Prediction.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg008_The_Loss_Must_Match_The_Prediction.webp]]
 
 <p class="image-caption">Squared error for numerical prediction and log loss for probabilistic prediction. Both return later in diffusion and language models.</p>
 
@@ -93,7 +93,7 @@ Both come back later: squared error for the noise target in diffusion, and log l
 
 ## 7. Population Risk and Empirical Risk
 
-![[pictures/foundationmodels/02/Lecture02_Pg009_Population_Risk_And_Empirical_Risk.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg009_Population_Risk_And_Empirical_Risk.webp]]
 
 <p class="image-caption">Population risk is the expected loss on new data from P. Empirical risk is the average loss on a finite dataset.</p>
 
@@ -104,7 +104,7 @@ The distribution $P$ we care about is not available in full.
 
 ## 8. Training, Validation, and Test Sets
 
-![[pictures/foundationmodels/02/Lecture02_Pg010_Training_Validation_And_Test_Sets.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg010_Training_Validation_And_Test_Sets.webp]]
 
 <p class="image-caption">Training fits parameters, validation chooses hyperparameters and checkpoints, and the test set evaluates once all decisions are fixed.</p>
 
@@ -118,7 +118,7 @@ Parameters belong to the fitted model. Hyperparameters configure learning.
 
 ### A Useful Test Set Must Avoid Leakage
 
-![[pictures/foundationmodels/02/Lecture02_Pg011_A_Useful_Test_Set_Must_Avoid.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg011_A_Useful_Test_Set_Must_Avoid.webp]]
 
 <p class="image-caption">Leakage (the same patient or document on both sides of the split) and distribution shift make a test set misleading.</p>
 
@@ -127,7 +127,7 @@ Parameters belong to the fitted model. Hyperparameters configure learning.
 
 ## 9. Underfitting and Overfitting
 
-![[pictures/foundationmodels/02/Lecture02_Pg012_Underfitting_And_Overfitting.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg012_Underfitting_And_Overfitting.webp]]
 
 <p class="image-caption">Underfitting and overfitting on synthetic data: too restrictive, a useful fit, and a fit that follows the noise.</p>
 
@@ -135,7 +135,7 @@ On synthetic data with a known true mean, three fits show the spectrum: a restri
 
 ### Bias, Variance, and Irreducible Noise
 
-![[pictures/foundationmodels/02/Lecture02_Pg013_Bias_Variance_And_Irreducible_Noise.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg013_Bias_Variance_And_Irreducible_Noise.webp]]
 
 <p class="image-caption">Repeated datasets separate bias (restricted class) from variance (flexible class). Expected test error = bias² + variance + noise.</p>
 
@@ -147,7 +147,7 @@ Model size alone does not determine generalization. Data, regularization and opt
 
 ## 10. Regularization
 
-![[pictures/foundationmodels/02/Lecture02_Pg014_Regularization.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg014_Regularization.webp]]
 
 <p class="image-caption">Regularization adds a penalty λΩ(θ): L2 shrinks weights, L1 can produce exact zeros, plus early stopping, augmentation and dropout.</p>
 
@@ -159,7 +159,7 @@ Penalties on the weights: $L_2$ with $\Omega(w) = \sum_j w_j^2$ shrinks weights,
 
 ## 11. Linear Regression
 
-![[pictures/foundationmodels/02/Lecture02_Pg015_Linear_Regression.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg015_Linear_Regression.webp]]
 
 <p class="image-caption">Linear regression fits a weighted sum. Residuals (red) are the gaps between prediction and target.</p>
 
@@ -171,7 +171,7 @@ The residual is $r_i = \hat y_i - y_i$. The weight vector $w$ controls the sensi
 
 ### Vectorized Regression and Dimensions
 
-![[pictures/foundationmodels/02/Lecture02_Pg016_Vectorized_Regression_And_Dimensions.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg016_Vectorized_Regression_And_Dimensions.webp]]
 
 <p class="image-caption">Vectorized regression: one matrix multiplication handles a whole mini-batch, the same pattern as the Q, K and V projections later.</p>
 
@@ -183,7 +183,7 @@ The same pattern returns in attention: $Q = XW_Q$, $K = XW_K$ and $V = XW_V$ are
 
 ## 12. Gradient Descent
 
-![[pictures/foundationmodels/02/Lecture02_Pg017_Gradient_Descent.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg017_Gradient_Descent.webp]]
 
 <p class="image-caption">Gradient descent steps against the gradient. The learning rate η sets the step size.</p>
 
@@ -195,7 +195,7 @@ The gradient points toward the steepest local increase, and the learning rate η
 
 ### One Gradient Update by Hand
 
-![[pictures/foundationmodels/02/Lecture02_Pg018_One_Gradient_Update_By_Hand.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg018_One_Gradient_Update_By_Hand.webp]]
 
 <p class="image-caption">One update by hand on (1, 2) and (2, 4): the loss drops from 5 to 2.1825 after a single step with η = 0.1.</p>
 
@@ -208,7 +208,7 @@ Two data points, $(1, 2)$ and $(2, 4)$, with $\hat y = wx + b$. Start with $w = 
 
 ### The Learning Rate Changes the Behavior
 
-![[pictures/foundationmodels/02/Lecture02_Pg019_The_Learning_Rate_Changes_The_Behavior.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg019_The_Learning_Rate_Changes_The_Behavior.webp]]
 
 <p class="image-caption">On J(w) = ½w², η = 0.1 is slow, η = 0.8 converges quickly, and η = 2.1 diverges. Convergence needs 0 < η < 2.</p>
 
@@ -216,7 +216,7 @@ For $J(w) = \frac{1}{2}w^2$, starting at $w = 2$, the gradient is $w$, so the ex
 
 ### Mini-batches and Optimizers
 
-![[pictures/foundationmodels/02/Lecture02_Pg020_Mini_Batches_And_Optimizers.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg020_Mini_Batches_And_Optimizers.webp]]
 
 <p class="image-caption">Full-batch descent, mini-batch SGD, and momentum and Adam, which use the gradient history.</p>
 
@@ -228,7 +228,7 @@ The mini-batch gradient is $g_t = \frac{1}{B}\sum_{i \in \text{batch}} \nabla_\t
 
 ### Learning Curves Guide Model Selection
 
-![[pictures/foundationmodels/02/Lecture02_Pg021_Learning_Curves_Guide_Model_Selection.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg021_Learning_Curves_Guide_Model_Selection.webp]]
 
 <p class="image-caption">Training loss keeps falling while validation loss turns up. Select the checkpoint at the validation minimum.</p>
 
@@ -236,7 +236,7 @@ Training loss alone does not select the best checkpoint. In the example, trainin
 
 ## 13. Linear Classification
 
-![[pictures/foundationmodels/02/Lecture02_Pg022_Linear_Classification.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg022_Linear_Classification.webp]]
 
 <p class="image-caption">Linear classification: the boundary is where z = x₁ − x₂ + 0.5 is zero, and points below it are class 1.</p>
 
@@ -248,7 +248,7 @@ Example: $z = x_1 - x_2 + 0.5$. The boundary is $x_2 = x_1 + 0.5$, and points be
 
 ### Logistic Regression
 
-![[pictures/foundationmodels/02/Lecture02_Pg023_Logistic_Regression.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg023_Logistic_Regression.webp]]
 
 <p class="image-caption">Logistic regression squashes the linear score with a sigmoid. Thresholding at 0.5 still gives a linear boundary.</p>
 
@@ -260,7 +260,7 @@ The sigmoid is nonlinear, but thresholding at 0.5 still gives a linear decision 
 
 ### Binary Cross-Entropy
 
-![[pictures/foundationmodels/02/Lecture02_Pg024_Binary_Cross_Entropy.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg024_Binary_Cross_Entropy.webp]]
 
 <p class="image-caption">Binary cross-entropy is maximum likelihood for a Bernoulli target. Its gradient with respect to the score is p − y.</p>
 
@@ -272,7 +272,7 @@ For $y = 1$: $p = 0.9$ gives loss ≈ 0.105, and $p = 0.1$ gives loss ≈ 2.303.
 
 ### Softmax and Multiclass Cross-Entropy
 
-![[pictures/foundationmodels/02/Lecture02_Pg025_Softmax_And_Multiclass_Cross_Entropy.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg025_Softmax_And_Multiclass_Cross_Entropy.webp]]
 
 <p class="image-caption">Softmax turns scores (2, 1, 0) into probabilities (0.665, 0.245, 0.090). With target B the loss is −log 0.245 ≈ 1.408.</p>
 
@@ -284,7 +284,7 @@ Example: scores $(2, 1, 0)$ for classes A, B, C give probabilities $(0.665, 0.24
 
 ### Entropy, Cross-Entropy, and Likelihood
 
-![[pictures/foundationmodels/02/Lecture02_Pg026_Entropy_Cross_Entropy_And_Likelihood.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg026_Entropy_Cross_Entropy_And_Likelihood.webp]]
 
 <p class="image-caption">Entropy measures uncertainty in p, and cross-entropy H(p, q) = H(p) + KL(p‖q) measures predicting p with q.</p>
 
@@ -307,7 +307,7 @@ The lecture's mid-session questions (answers in the Self-Check below):
 
 ## 15. Neural Networks Learn Intermediate Representations
 
-![[pictures/foundationmodels/02/Lecture02_Pg028_Neural_Networks_Learn_Intermediate_Representations.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg028_Neural_Networks_Learn_Intermediate_Representations.webp]]
 
 <p class="image-caption">A multilayer perceptron learns intermediate representations through affine maps and activations.</p>
 
@@ -319,7 +319,7 @@ The hidden features can make the final prediction easier.
 
 ### Nonlinearity Makes the Model Class Richer
 
-![[pictures/foundationmodels/02/Lecture02_Pg029_Nonlinearity_Makes_The_Model_Class_Richer.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg029_Nonlinearity_Makes_The_Model_Class_Richer.webp]]
 
 <p class="image-caption">Without activations, stacked affine layers collapse into one. For XOR, two hidden features make the classes separable.</p>
 
@@ -331,7 +331,7 @@ For XOR, one line is insufficient. Two useful hidden features detect whether $x_
 
 ### Activation Functions and Their Gradients
 
-![[pictures/foundationmodels/02/Lecture02_Pg030_Activation_Functions_And_Their_Gradients.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg030_Activation_Functions_And_Their_Gradients.webp]]
 
 <p class="image-caption">Sigmoid saturates, ReLU gives zero gradient to inactive units, and GELU is smooth and used in transformer feed-forward layers.</p>
 
@@ -341,7 +341,7 @@ For XOR, one line is insufficient. Two useful hidden features detect whether $x_
 
 ### Dimensions through an MLP
 
-![[pictures/foundationmodels/02/Lecture02_Pg031_Dimensions_Through_An_Mlp.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg031_Dimensions_Through_An_Mlp.webp]]
 
 <p class="image-caption">Tracking dimensions through an MLP. With d = 4, h = 8 and K = 3 the network has 67 parameters.</p>
 
@@ -354,7 +354,7 @@ Example: $d = 4$, $h = 8$, $K = 3$ gives $4 \times 8 + 8 + 8 \times 3 + 3 = 67$ 
 
 ## 16. A Computation Graph Makes Dependencies Explicit
 
-![[pictures/foundationmodels/02/Lecture02_Pg032_A_Computation_Graph_Makes_Dependencies_Explicit.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg032_A_Computation_Graph_Makes_Dependencies_Explicit.webp]]
 
 <p class="image-caption">A computation graph for one ReLU unit: x = 2 gives z = 1, h = 1, ŷ = 3 and a loss of 2 against target 1.</p>
 
@@ -367,7 +367,7 @@ The forward pass stores the intermediate values needed for differentiation.
 
 ### Backpropagation Applies the Chain Rule
 
-![[pictures/foundationmodels/02/Lecture02_Pg033_Backpropagation_Applies_The_Chain_Rule.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg033_Backpropagation_Applies_The_Chain_Rule.webp]]
 
 <p class="image-caption">Backpropagation on the same graph: multiply local derivatives along paths to get ∂ℓ/∂v = 2, ∂ℓ/∂z = 6, ∂ℓ/∂w = 12 and ∂ℓ/∂b = 6.</p>
 
@@ -397,7 +397,7 @@ The loss defines the learning problem; the optimizer uses its gradients.
 
 ## 17. Depth, Gradients, and Residual Connections
 
-![[pictures/foundationmodels/02/Lecture02_Pg035_Depth_Gradients_And_Residual_Connections.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg035_Depth_Gradients_And_Residual_Connections.webp]]
 
 <p class="image-caption">Repeated factors make gradients vanish (0.5¹⁰) or explode (2¹⁰). A residual block adds the input back, x + F(x).</p>
 
@@ -405,7 +405,7 @@ Backpropagation multiplies local Jacobians. Repeated small or large factors make
 
 ### Layer Normalization
 
-![[pictures/foundationmodels/02/Lecture02_Pg036_Layer_Normalization.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg036_Layer_Normalization.webp]]
 
 <p class="image-caption">Layer normalization computes mean and variance over the d features of each token, with learned γ and β per feature.</p>
 
@@ -417,7 +417,7 @@ $$\mu = \frac{1}{d}\sum_j x_j, \qquad \sigma^2 = \frac{1}{d}\sum_j (x_j - \mu)^2
 
 ## 18. Images Have Spatial Structure
 
-![[pictures/foundationmodels/02/Lecture02_Pg037_Images_Have_Spatial_Structure.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg037_Images_Have_Spatial_Structure.webp]]
 
 <p class="image-caption">Flattening an image keeps the values but loses neighborhoods. A fully connected layer has no locality or weight sharing built in.</p>
 
@@ -425,7 +425,7 @@ Flattening an image keeps the pixel values but removes the explicit neighborhood
 
 ### Convolution: One Local Computation
 
-![[pictures/foundationmodels/02/Lecture02_Pg038_Convolution_One_Local_Computation.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg038_Convolution_One_Local_Computation.webp]]
 
 <p class="image-caption">A convolution is a dot product between a local patch and a shared filter, here giving 1 − 3 + 2 = 0.</p>
 
@@ -433,11 +433,11 @@ A filter uses the same weights at every spatial position. Each output is the dot
 
 ### CNN Architecture
 
-![[pictures/foundationmodels/02/Lecture02_Pg039_Cnn_Architecture.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg039_Cnn_Architecture.webp]]
 
 <p class="image-caption">One filter turns an input digit into a response map.</p>
 
-![[pictures/foundationmodels/02/Lecture02_Pg040_Cnn_Architecture.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg040_Cnn_Architecture.webp]]
 
 <p class="image-caption">A CNN stacks convolution and pooling layers for feature learning, then flattens into an MLP for classification.</p>
 
@@ -445,11 +445,11 @@ A CNN consists of convolutional layers, which learn visual patterns by adapting 
 
 ### Stride and Padding
 
-![[pictures/foundationmodels/02/Lecture02_Pg041_Stride_And_Padding.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg041_Stride_And_Padding.webp]]
 
 <p class="image-caption">Stride is the pixel distance between receptive fields. Stride 2 shrinks the output volume.</p>
 
-![[pictures/foundationmodels/02/Lecture02_Pg042_Stride_And_Padding.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg042_Stride_And_Padding.webp]]
 
 <p class="image-caption">Zero padding adds a border so filters can also be applied at the corners.</p>
 
@@ -458,7 +458,7 @@ A CNN consists of convolutional layers, which learn visual patterns by adapting 
 
 ### Stride and Padding Determine Output Size
 
-![[pictures/foundationmodels/02/Lecture02_Pg043_Stride_And_Padding_Determine_Output_Size.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg043_Stride_And_Padding_Determine_Output_Size.webp]]
 
 <p class="image-caption">Output size H_out = ⌊(H + 2p − k)/s⌋ + 1. A 3×3 kernel with s = 1 and p = 1 keeps a 7×7 input at 7×7.</p>
 
@@ -468,11 +468,11 @@ with kernel size $k$, stride $s$ and padding $p$ on each side (dilation 1; the s
 
 ### Parameter Sharing and the Output Volume
 
-![[pictures/foundationmodels/02/Lecture02_Pg044_Parameter_Sharing_And_The_Output_Volume.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg044_Parameter_Sharing_And_The_Output_Volume.webp]]
 
 <p class="image-caption">Parameter sharing: one H_F × W_F × D_F filter has H_F · W_F · D_F + 1 parameters, whatever the image size.</p>
 
-![[pictures/foundationmodels/02/Lecture02_Pg045_Parameter_Sharing_And_The_Output_Volume.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg045_Parameter_Sharing_And_The_Output_Volume.webp]]
 
 <p class="image-caption">Each filter yields one output channel. Stacking D_O filters gives an H_O × W_O × D_O output tensor.</p>
 
@@ -480,7 +480,7 @@ The same filter is applied to every receptive field, which reduces the number of
 
 ### Equivariance, Invariance, and Pooling
 
-![[pictures/foundationmodels/02/Lecture02_Pg047_Equivariance_Invariance_And_Pooling.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg047_Equivariance_Invariance_And_Pooling.webp]]
 
 <p class="image-caption">Convolution is translation equivariant. Pooling summarizes a region (max 3, mean 1.5) and reduces, but does not remove, position sensitivity.</p>
 
@@ -490,7 +490,7 @@ Parameter sharing causes **translation equivariance**: $f(\text{shift}(x)) = \te
 
 ### Down-Sampling
 
-![[pictures/foundationmodels/02/Lecture02_Pg049_Down_Sampling.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg049_Down_Sampling.webp]]
 
 <p class="image-caption">Stride and pooling both down-sample, which can avoid overfitting or cause underfitting.</p>
 
@@ -498,7 +498,7 @@ Stride and pooling both down-sample: stride skips regions, pooling summarizes th
 
 ### Receptive Fields Grow with Depth
 
-![[pictures/foundationmodels/02/Lecture02_Pg050_Receptive_Fields_Grow_With_Depth.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg050_Receptive_Fields_Grow_With_Depth.webp]]
 
 <p class="image-caption">Receptive fields grow with depth: two 3×3 layers see a 5×5 region, and local patterns combine into parts.</p>
 
@@ -506,7 +506,7 @@ Successive layers combine information from progressively larger input regions: t
 
 ## 19. Embeddings Put Tokens into a Vector Space
 
-![[pictures/foundationmodels/02/Lecture02_Pg051_Embeddings_Put_Tokens_Into_A_Vector.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg051_Embeddings_Put_Tokens_Into_A_Vector.webp]]
 
 <p class="image-caption">Embeddings: a token id becomes a row of the embedding matrix E, and an image patch goes through a shared linear projection.</p>
 
@@ -517,7 +517,7 @@ Position information identifies where the tokens occur. A sequence of embeddings
 
 ## 20. A First Look at Self-Attention
 
-![[pictures/foundationmodels/02/Lecture02_Pg052_A_First_Look_At_Self_Attention.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg052_A_First_Look_At_Self_Attention.webp]]
 
 <p class="image-caption">Self-attention: dot products compare queries with keys, softmax turns each row into weights, and weighted sums combine values.</p>
 
@@ -533,7 +533,7 @@ $$Q = XW_Q,\quad K = XW_K,\quad V = XW_V, \qquad \mathrm{Attention}(Q, K, V) = \
 
 ## 21. Self-Supervision Creates Prediction Targets
 
-![[pictures/foundationmodels/02/Lecture02_Pg053_Self_Supervision_Creates_Prediction_Targets.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg053_Self_Supervision_Creates_Prediction_Targets.webp]]
 
 <p class="image-caption">Self-supervision builds the targets from the data. The autoregressive loss sums −log p(xₜ | x<ₜ) over the sequence.</p>
 
@@ -545,7 +545,7 @@ Other self-supervised tasks: masked prediction recovers hidden content, and cont
 
 ## 22. Pretraining and Adaptation Reuse Learned Parameters
 
-![[pictures/foundationmodels/02/Lecture02_Pg054_Pretraining_And_Adaptation_Reuse_Learned_Parameters.png]]
+![[pictures/foundationmodels/02/Lecture02_Pg054_Pretraining_And_Adaptation_Reuse_Learned_Parameters.webp]]
 
 <p class="image-caption">Pretraining gives θ_pre as a starting point, and adaptation adds Δθ using task data.</p>
 

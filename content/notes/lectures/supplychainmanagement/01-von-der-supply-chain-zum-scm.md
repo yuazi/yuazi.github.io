@@ -28,7 +28,7 @@ date: 2026-10-23
 
 ## 1. Motivation und Relevanz
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg003_Motivation_Und_Relevanz.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg003_Motivation_Und_Relevanz.webp]]
 
 <p class="image-caption">Schlagzeilen zu gestörten Lieferketten: Containerstaus, Fachkräftemangel, Corona in China, das Erdbeben in Japan und die Dürre am Panamakanal.</p>
 
@@ -36,7 +36,7 @@ Die Folie sammelt Schlagzeilen aus gut zehn Jahren: Containerstaus vor Handelsh�
 
 ## 2. Ursprung und Entwicklung
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg004_Ursprung_Und_Entwicklung.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg004_Ursprung_Und_Entwicklung.webp]]
 
 <p class="image-caption">Ursprung des SCM: der Bullwhip-Effekt, der Begriff aus der Praxis der 80er Jahre und die stark wachsende Zahl an Publikationen.</p>
 
@@ -49,7 +49,7 @@ Die Zahl der Publikationen zum Supply Chain Management bei Google Scholar (Sucky
 
 ## 3. Arbeitsdefinition von Supply Chains
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg005_Arbeitsdefinition_Von_Supply_Chains.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg005_Arbeitsdefinition_Von_Supply_Chains.webp]]
 
 <p class="image-caption">Die Arbeitsdefinition nach Mentzer et al. (2001): drei oder mehr Einheiten, die an den Strömen von einer Quelle bis zu einem Kunden beteiligt sind.</p>
 
@@ -66,7 +66,7 @@ Um die Definition herum gibt es mehrere Unterscheidungen:
 
 ## 4. Typen von Supply Chains
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg006_Typen_Von_Supply_Chains.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg006_Typen_Von_Supply_Chains.webp]]
 
 <p class="image-caption">Basic, Extended und Ultimate Supply Chain nach Mentzer et al. (2001), vom fokalen Unternehmen aus gesehen.</p>
 
@@ -80,7 +80,7 @@ Mentzer et al. (2001) unterscheiden drei Typen nach der Reichweite vom fokalen U
 
 ## 5. Beispiel: Die "Bier Supply Chain"
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg007_Beispiel_Die_Bier_Supply_Chain.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg007_Beispiel_Die_Bier_Supply_Chain.webp]]
 
 <p class="image-caption">Die Bier Supply Chain in Anlehnung an Sucky (2022): die Brauerei im Zentrum, Rohstoff- und Verpackungslieferanten, Handelsstufen, Dienstleister, NGOs und Staat.</p>
 
@@ -90,7 +90,7 @@ Dazu kommen Akteure, die keine Ware liefern: ein Kontraktlogistikdienstleister �
 
 ## 6. Theorie der Supply Chain
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg008_Theorie_Der_Supply_Chain.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg008_Theorie_Der_Supply_Chain.webp]]
 
 <p class="image-caption">Sechs Thesen zur Theorie der Supply Chain nach Carter et al. (2015), mit physischer Lieferkette und unterstützender Kette aus Spediteuren und Finanzinstituten.</p>
 
@@ -109,7 +109,7 @@ Aus These 3 und 5 folgt, dass man immer über die Supply Chain eines bestimmten 
 
 ## 7. Modell der Supply Chain nach Sucky
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg009_Modell_Der_Supply_Chain_Nach_Sucky.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg009_Modell_Der_Supply_Chain_Nach_Sucky.webp]]
 
 <p class="image-caption">Das Modell der Supply Chain nach Sucky (2022): institutionelle Ebene, informatorische Ebene sowie Prozess- und Ressourcenebene als Partialnetze.</p>
 
@@ -123,7 +123,7 @@ Weil die Ebenen voneinander abhängen, zieht eine Änderung auf einer Ebene Änd
 
 ## 8. Supply Chain Management in der Praxis
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg010_Supply_Chain_Management_In_Der_Praxis.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg010_Supply_Chain_Management_In_Der_Praxis.webp]]
 
 <p class="image-caption">So beschreiben BASF, Walmart und Kühne+Nagel ihr Supply Chain Management.</p>
 
@@ -131,7 +131,7 @@ Drei Unternehmen beschreiben ihr SCM unterschiedlich. BASF will Effektivität un
 
 ## 9. Supply Chain Management in Wissenschaft und Praxis
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg011_Supply_Chain_Management_In_Wissenschaft_Und.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg011_Supply_Chain_Management_In_Wissenschaft_Und.webp]]
 
 <p class="image-caption">Drei Perspektiven auf SCM (Mentzer et al. 2001), die Denkschulen nach Groll (2004) und die Wahrnehmung in der Praxis nach Gibson et al. (2005).</p>
 
@@ -158,7 +158,7 @@ Für die Supply Chain kommen vier Orientierungen hinzu: Zielorientierung, Kunden
 
 ## 11. Arbeitsdefinition des Supply Chain Managements
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg013_Arbeitsdefinition_Des_Supply_Chain_Managements.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg013_Arbeitsdefinition_Des_Supply_Chain_Managements.webp]]
 
 <p class="image-caption">Die Arbeitsdefinition des SCM nach Sucky (2022): kundenorientierte, kooperative Planung, Steuerung und Implementierung und Kontrolle von Supply Chains.</p>
 
@@ -168,7 +168,7 @@ In der Definition stecken alle bisherigen Bausteine: die Supply Chain nach Mentz
 
 ## 12. Referenzmodell und Struktur der Vorlesung
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg014_Referenzmodell_Und_Struktur_Der_Vorlesung.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg014_Referenzmodell_Und_Struktur_Der_Vorlesung.webp]]
 
 <p class="image-caption">Das Referenzmodell für die Managementkomponenten im SCM: Planung, Steuerung und Implementierung und Kontrolle innerhalb der Supply Chain, überlagert von Nachhaltigkeit.</p>
 
@@ -176,7 +176,7 @@ Die Managementkomponenten aus der Definition bilden die Kapitel: Kapitel 1 ist d
 
 ## 13. Evolution des Supply Chain Managements
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg015_Evolution_Des_Supply_Chain_Managements.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg015_Evolution_Des_Supply_Chain_Managements.webp]]
 
 <p class="image-caption">SCM als Managementmode, die These vom Ende des SCM durch Technologie und die Entwicklung von Vergangenheit über Gegenwart zu Zukunft nach Min et al. (2019).</p>
 
@@ -196,7 +196,7 @@ Min et al. (2019) beschreiben die Entwicklung in drei Phasen:
 
 ## 14. Herausforderungen im Supply Chain Management
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg016_Herausforderungen_Im_Supply_Chain_Management.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg016_Herausforderungen_Im_Supply_Chain_Management.webp]]
 
 <p class="image-caption">Generelle Herausforderungen im SCM und die Wirtschaftstrends, die sie verschärfen, nach Simchi-Levi et al. (2023).</p>
 
@@ -211,7 +211,7 @@ Mehrere Wirtschaftstrends verschärfen diese Herausforderungen: globale Lieferke
 
 ### Erwartete Veränderungen in den nächsten zehn Jahren
 
-![[pictures/supplychainmanagement/01/Lecture01_Pg017_Erwartete_Ver_Nderungen_In_Den_N.png]]
+![[pictures/supplychainmanagement/01/Lecture01_Pg017_Erwartete_Ver_Nderungen_In_Den_N.webp]]
 
 <p class="image-caption">Gartner-Studie (2023): Anteil der Befragten, die in den nächsten zehn Jahren eine Zunahme, keine Veränderung oder eine Abnahme erwarten.</p>
 

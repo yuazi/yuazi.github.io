@@ -22,7 +22,7 @@ date: 2026-12-17
 
 ## 1. KI kann Werkzeug, Datengenerator oder Forschungsgegenstand sein
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg075_Drei_Rollen_Der_KI.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg075_Drei_Rollen_Der_KI.webp]]
 
 <p class="image-caption">Drei Rollen der KI, jeweils mit Beispiel und Prüfung.</p>
 
@@ -36,7 +36,7 @@ Der Prüfmaßstab folgt aus der Entscheidung, die auf das Material gestützt wir
 
 ## 2. KI-Entwürfe brauchen einen fachlichen Prüfmaßstab
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg076_KI_Entwuerfe_Pruefen.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg076_KI_Entwuerfe_Pruefen.webp]]
 
 <p class="image-caption">Vier KI-Vorschläge und die unabhängige Prüfung, die jeder braucht.</p>
 
@@ -51,7 +51,7 @@ Zur Rekrutierung merkt die Folie an: Ein Newsletter erreicht vor allem Personen,
 
 ## 3. Lauffähiger Code kann die falsche Frage beantworten
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg077_Code_Pruefen.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg077_Code_Pruefen.webp]]
 
 <p class="image-caption">Gruppierung nur nach Botschaft gegenüber Gruppierung nach Botschaft und Situation, dazu eine Prüfkette.</p>
 
@@ -61,7 +61,7 @@ Die Prüfkette für Codevorschläge lautet: Frage, Fälle und Werte, Vergleich, 
 
 ## 4. KI-Kritik gewinnt durch Abgleich mit den Quellen
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg078_KI_Kritik.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg078_KI_Kritik.webp]]
 
 <p class="image-caption">Ein KI-Vorschlag, der Abgleich mit der Messung und der überarbeitete Schluss (Vorjahresmaterial 2025/26, Folie 284).</p>
 
@@ -71,7 +71,7 @@ Eine Kritik kann man begründet übernehmen, als Grenze vermerken oder verwerfen
 
 ## 5. Synthetische Antworten können Tests unterstützen
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg079_Synthetische_Antworten.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg079_Synthetische_Antworten.webp]]
 
 <p class="image-caption">Persona, Prompt und Modellparameter erzeugen Modellantworten; Prüfanwendungen und Validierung (nach Sarstedt, Adler, Rau und Schmitt 2024).</p>
 
@@ -88,7 +88,7 @@ Für eine empirische Aussage über Personen reicht das nicht. Dafür braucht es 
 
 ## 6. Gleiche Gesamtmittelwerte können eine falsche Teilgruppenstruktur verdecken
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg080_Teilgruppenstruktur.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg080_Teilgruppenstruktur.webp]]
 
 <p class="image-caption">Vergleichsdaten und synthetische Antworten mit demselben Gesamtmittelwert 5, aber verschiedener Teilgruppenstruktur.</p>
 
@@ -105,7 +105,7 @@ Bei gleich großen Gruppen haben beide Datensätze den Gesamtmittelwert 5. Den s
 
 ## 7. Datenergänzung braucht ein dokumentiertes Verfahren
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg081_Datenergaenzung.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg081_Datenergaenzung.webp]]
 
 <p class="image-caption">Menschliche Daten und Modellantworten werden über eine geschätzte und validierte Abweichung gemeinsam ausgewertet (nach Wang, Zhang und Zhang 2026).</p>
 
@@ -118,7 +118,7 @@ Zu protokollieren sind Modell, Prompt, Persona, Version, Zeitpunkt und Validieru
 
 ## 8. Kennzeichnung und Inhalt lassen sich experimentell trennen
 
-![[pictures/appliedmarketresearch/08/Lecture08_Pg082_KI_Kennzeichnung.png]]
+![[pictures/appliedmarketresearch/08/Lecture08_Pg082_KI_Kennzeichnung.webp]]
 
 <p class="image-caption">Dasselbe Werk mit menschlicher oder KI-Kennzeichnung, Prozessmaße und Kaufpräferenz (Millet, Buehler, Du und Kokkoris 2023).</p>
 

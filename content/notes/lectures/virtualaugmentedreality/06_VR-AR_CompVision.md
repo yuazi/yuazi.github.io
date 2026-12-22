@@ -17,13 +17,13 @@ date: 2026-05-12
 - **Natural feature tracking is less intrusive but harder.** The system must detect, describe, match, and verify features from ordinary images.
 - **SLAM adds persistence.** Instead of only detecting a known target each frame, the system tracks camera motion and builds or maintains a map.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg002_Outline.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg002_Outline.webp]]
 
 <p class="image-caption">The lecture outline covers marker tracking, multiple-camera infrared tracking, natural feature tracking, SLAM, and outdoor tracking.</p>
 
 ## 1. Marker Tracking
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg005_Marker_Tracking.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg005_Marker_Tracking.webp]]
 
 <p class="image-caption">Marker tracking captures an image with a known camera, searches for quadrilaterals, normalizes marker content, identifies the marker, and estimates pose.</p>
 
@@ -39,7 +39,7 @@ Markers are useful because they intentionally create strong image evidence. The 
 
 ### Pinhole Camera Assumption
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg006_Pinhole_Camera.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg006_Pinhole_Camera.webp]]
 
 <p class="image-caption">The pinhole camera model projects a 3D point through a center of projection onto a 2D image point.</p>
 
@@ -47,7 +47,7 @@ The marker tracking section assumes a pinhole camera model: a 3D point projects 
 
 ## 2. Homography and Pose
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg009_Homography_Pose.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg009_Homography_Pose.webp]]
 
 <p class="image-caption">A planar marker allows pose estimation from a homography because the marker corners lie in one plane.</p>
 
@@ -62,7 +62,7 @@ Important idea:
 
 ## 3. Multiple-Camera Infrared Tracking
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg011_Multiple_Camera_IR.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg011_Multiple_Camera_IR.webp]]
 
 <p class="image-caption">Multiple-camera infrared tracking detects blobs, establishes correspondences, reconstructs 3D points, matches targets, and computes absolute orientation.</p>
 
@@ -76,7 +76,7 @@ The multiple-camera IR pipeline:
 
 The system often sees more candidate points than target points, so correspondence and target matching are central.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg013_Triangulation.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg013_Triangulation.webp]]
 
 <p class="image-caption">With two cameras, triangulation reconstructs a 3D point from matching image points and known camera geometry.</p>
 
@@ -84,7 +84,7 @@ Epipolar geometry narrows the correspondence search: if a point appears in one c
 
 ## 4. Natural Feature Tracking by Detection
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg019_Interest_Point_Detection.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg019_Interest_Point_Detection.webp]]
 
 <p class="image-caption">Interest point detection searches for salient image points such as Harris corners, where gradients vary strongly in more than one direction.</p>
 
@@ -101,7 +101,7 @@ FAST is a fast interest point detector. It searches a circle of 16 pixels around
 
 ## 5. Descriptors and SIFT
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg023_Sift.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg023_Sift.webp]]
 
 <p class="image-caption">SIFT builds a scale space, applies differences of Gaussians, and finds extrema for scale-invariant keypoints.</p>
 
@@ -115,7 +115,7 @@ SIFT workflow from the slides:
 - turn remaining keypoints into descriptors,
 - match descriptors against a tracking model.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg027_Descriptor_Matching.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg027_Descriptor_Matching.webp]]
 
 <p class="image-caption">Descriptor matching compares feature descriptors from the current image against descriptors from the tracking model.</p>
 
@@ -123,7 +123,7 @@ After descriptor matching, the system still needs consistency checks. The lectur
 
 ## 6. Pose From Matches
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg030_P3P.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg030_P3P.webp]]
 
 <p class="image-caption">The three-point pose problem estimates camera pose from known 3D points and their observed image directions.</p>
 
@@ -145,7 +145,7 @@ Incremental tracking:
 - can be fast,
 - can drift or fail under large motion, blur, tilt, lighting changes, or occlusion.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg040_Detection_And_Tracking.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg040_Detection_And_Tracking.webp]]
 
 <p class="image-caption">Combined detection and tracking uses detection for initialization and recovery, and tracking for fast frame-to-frame updates.</p>
 
@@ -155,7 +155,7 @@ The practical design is hybrid because detection and tracking have orthogonal st
 
 SLAM estimates camera motion while also building or maintaining a map. It is important when the system cannot assume a fully known target or environment.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg046_Keyframe_SLAM.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg046_Keyframe_SLAM.webp]]
 
 <p class="image-caption">Keyframe SLAM repeatedly extracts or tracks features, estimates pose, chooses keyframes, adds map points, and optimizes the map.</p>
 
@@ -173,7 +173,7 @@ Map optimization matters because it reduces drift over time.
 
 ## 9. Dense SLAM and KinectFusion
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg053_KinectFusion.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg053_KinectFusion.webp]]
 
 <p class="image-caption">KinectFusion is a dense SLAM approach using depth input for 3D scanning and model creation.</p>
 
@@ -189,7 +189,7 @@ This is still localization and mapping, but the map is denser than a sparse poin
 
 ## 10. Outdoor Tracking
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg061_Outdoor_Tracking.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg061_Outdoor_Tracking.webp]]
 
 <p class="image-caption">Outdoor tracking faces free roaming users, unusable textures, repetitive structures, changing lighting, and weather.</p>
 
@@ -202,7 +202,7 @@ Outdoor AR introduces new difficulties:
 - weather,
 - need for efficient search over large maps.
 
-![[pictures/virtualaugmentedreality/06/Lecture06_Pg063_Sensor_Priors.png]]
+![[pictures/virtualaugmentedreality/06/Lecture06_Pg063_Sensor_Priors.webp]]
 
 <p class="image-caption">Sensor priors such as GPS, viewing direction, gravity alignment, and GIS data prune the outdoor localization search space.</p>
 

@@ -26,7 +26,7 @@ date: 2026-10-23
 
 ## 1. SCM und traditionelle Funktionen in der Praxis
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg002_Scm_Und_Traditionelle_Funktionen_In_Der.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg002_Scm_Und_Traditionelle_Funktionen_In_Der.webp]]
 
 <p class="image-caption">Bosch vereint im SCM Einkauf und Logistik, Carlsbergs Integrated Supply Chain bündelt Beschaffung, Produktion, Logistik und Planung.</p>
 
@@ -41,7 +41,7 @@ Carlsbergs Integrated Supply Chain (ISC) in der Schweiz integriert Beschaffung, 
 
 ### Logistik
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg003_Logistik.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg003_Logistik.webp]]
 
 <p class="image-caption">Die Logistik nach Large (2012): Transport und Lagerung als primäre Hauptfunktionen und ihre fünf Teilfunktionen.</p>
 
@@ -49,7 +49,7 @@ Carlsbergs Integrated Supply Chain (ISC) in der Schweiz integriert Beschaffung, 
 
 ### Beschaffung
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg004_Beschaffung.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg004_Beschaffung.webp]]
 
 <p class="image-caption">Die Beschaffung nach Large (2013) und die Beschaffungsstrategien nach Pfohl und Large (2003).</p>
 
@@ -59,7 +59,7 @@ Die Beschaffungsstrategien nach Pfohl und Large (2003) teilen sich in zwei Grupp
 
 ### Marketing
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg005_Marketing.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg005_Marketing.webp]]
 
 <p class="image-caption">Die sieben Perspektiven des Marketings nach Homburg (2020), mit den vier Instrumenten der instrumentellen Perspektive.</p>
 
@@ -67,7 +67,7 @@ Homburg (2020) beschreibt sieben Perspektiven des Marketings: die theoretische, 
 
 ### Produktion
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg006_Produktion.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg006_Produktion.webp]]
 
 <p class="image-caption">Produktion als Transformation von Input- in Outputfaktoren (Schuh und Schmidt 2014) und die Einteilung der Fertigungsverfahren.</p>
 
@@ -75,7 +75,7 @@ Homburg (2020) beschreibt sieben Perspektiven des Marketings: die theoretische, 
 
 ## 3. Evolutionspfade des Supply Chain Managements
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg007_Evolutionspfade_Des_Supply_Chain_Managements.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg007_Evolutionspfade_Des_Supply_Chain_Managements.webp]]
 
 <p class="image-caption">Die Evolutionspfade nach Ballou (2007): von fragmentierten Aktivitäten über Materialwirtschaft, physische Distribution und Logistik zum Supply Chain Management.</p>
 
@@ -93,7 +93,7 @@ Die Lupen auf der Folie markieren die drei Bereiche, die die Lerneinheit danach 
 
 ### Aufgabenzuordnung
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg008_Aufgabenzuordnung.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg008_Aufgabenzuordnung.webp]]
 
 <p class="image-caption">Welche Aufgaben ordnen Befragte eher dem SCM, welche eher der Beschaffung zu? Ergebnisse nach Larson und Halldórsson (2002).</p>
 
@@ -114,7 +114,7 @@ Insgesamt landen 29 Aufgaben beim SCM, darunter viele traditionelle Logistikaspe
 
 ### Vier Perspektiven auf SCM und Beschaffung
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg009_Vier_Perspektiven_Auf_Scm_Und_Beschaffung.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg009_Vier_Perspektiven_Auf_Scm_Und_Beschaffung.webp]]
 
 <p class="image-caption">Vier Perspektiven auf das Verhältnis von SCM und Beschaffung: Re-labelling, Unionists, Traditionalists und Intersectionists.</p>
 
@@ -129,7 +129,7 @@ Larson und Halldórsson (2002) unterscheiden vier Sichtweisen:
 
 ### Aufgabenzuordnung
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg010_Aufgabenzuordnung.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg010_Aufgabenzuordnung.webp]]
 
 <p class="image-caption">Welche Aufgaben ordnen Befragte eher dem SCM, welche eher der Logistik zu? Ergebnisse nach Larson und Halldórsson (2004).</p>
 
@@ -150,7 +150,7 @@ Dieselbe Frage für die Logistik (Larson und Halldórsson 2004):
 
 ### Vier Perspektiven auf SCM und Logistik
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg011_Vier_Perspektiven_Auf_Scm_Und_Logistik.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg011_Vier_Perspektiven_Auf_Scm_Und_Logistik.webp]]
 
 <p class="image-caption">Dieselben vier Perspektiven für SCM und Logistik, mit den Anteilen der Befragten nach Larson et al. (2007).</p>
 
@@ -165,7 +165,7 @@ Die vier Sichtweisen gelten analog für die Logistik, und Larson et al. (2007) h
 
 ### Phasenkonzept der Logistikentwicklung
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg012_Phasenkonzept_Der_Logistikentwicklung.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg012_Phasenkonzept_Der_Logistikentwicklung.webp]]
 
 <p class="image-caption">Das Phasenkonzept nach Weber (2008): Logistik als funktionale Spezialisierung, als Koordinationsfunktion, als Durchsetzung des Flussprinzips und als Supply Chain Management.</p>
 
@@ -178,7 +178,7 @@ Weber (2008) beschreibt die Entwicklung der Logistik in vier Phasen:
 
 ## 6. SCM, Logistik, Beschaffung und Marketing: vier Koordinationsebenen
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg013_Scm_Logistik_Beschaffung_Und_Marketing_Vier.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg013_Scm_Logistik_Beschaffung_Und_Marketing_Vier.webp]]
 
 <p class="image-caption">Vier Ebenen der Koordination nach Large (2013, 2015): innerhalb von Teilfunktionen, intrafunktional, interfunktional und interorganisational.</p>
 
@@ -196,7 +196,7 @@ Large hält dazu fest, dass alle diese Ebenen schon vor dem SCM koordiniert wurd
 
 ## 7. Zusammenfassung als Supply Chain Management Map
 
-![[pictures/supplychainmanagement/02/Lecture02_Pg014_Zusammenfassung_Als_Supply_Chain_Management_Map.png]]
+![[pictures/supplychainmanagement/02/Lecture02_Pg014_Zusammenfassung_Als_Supply_Chain_Management_Map.webp]]
 
 <p class="image-caption">Die Supply Chain Management Map in Anlehnung an Mentzer et al. (2008): die betrieblichen Funktionen eines Unternehmens innerhalb der Supply Chain.</p>
 

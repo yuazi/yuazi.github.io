@@ -22,7 +22,7 @@ date: 2026-11-12
 
 ## 1. Die Bier-Supply-Chain
 
-![[pictures/supplychainmanagement/ue/UE02_Pg003_Bier_Supply_Chain.png]]
+![[pictures/supplychainmanagement/ue/UE02_Pg003_Bier_Supply_Chain.webp]]
 
 <p class="image-caption">Die Bier-Supply-Chain vom Zulieferer bis zum Kunden: Aufträge fließen stromaufwärts, Material stromabwärts.</p>
 
@@ -36,11 +36,11 @@ Das Spiel setzt bewusst enge Regeln:
 
 ## 2. Die Ergebnisse
 
-![[pictures/supplychainmanagement/ue/UE02_Pg004_Ergebnisse.png]]
+![[pictures/supplychainmanagement/ue/UE02_Pg004_Ergebnisse.webp]]
 
 <p class="image-caption">Auswertung der Spielrunde: Kundennachfrage, Lagerbestand und Aufträge je Stufe über die Perioden.</p>
 
-![[pictures/supplychainmanagement/ue/UE02_Pg005_Ergebnisse.png]]
+![[pictures/supplychainmanagement/ue/UE02_Pg005_Ergebnisse.webp]]
 
 <p class="image-caption">Fehlmengen und Kosten je Stufe über die Perioden.</p>
 
@@ -48,7 +48,7 @@ Ausgewertet wird pro Stufe über alle Perioden: die Kundennachfrage, der Lagerbe
 
 ## 3. Der Bullwhip-Effekt
 
-![[pictures/supplychainmanagement/ue/UE02_Pg006_Bullwhip_Effekt.png]]
+![[pictures/supplychainmanagement/ue/UE02_Pg006_Bullwhip_Effekt.webp]]
 
 <p class="image-caption">Bullwhip-Effekt: Verteilung der Bestellungen und Schwankung der Bestände je Stufe (vgl. Riemer 2008, S. 594f.).</p>
 
@@ -64,7 +64,7 @@ Die Folgen sind eine verzögerte Reaktion auf geänderte Kundenbedarfe, geringe 
 
 ## 4. Die vier Ursachen nach Lee, Padmanabhan und Whang
 
-![[pictures/supplychainmanagement/ue/UE02_Pg008_Ursachen_Bullwhip_Effekt.png]]
+![[pictures/supplychainmanagement/ue/UE02_Pg008_Ursachen_Bullwhip_Effekt.webp]]
 
 <p class="image-caption">Das Beer Distribution Game als Beispiel für mangelnde Abstimmung und die vier Ursachen des Bullwhip-Effekts (vgl. Lee/Padmanabhan/Whang 1997; Sterman 1989).</p>
 
@@ -90,7 +90,7 @@ Fallstudien sind simulierte Fälle aus der Praxis, an denen Lösungen erarbeitet
 
 ### BearCo
 
-![[pictures/supplychainmanagement/ue/UE05_Pg005_Fallstudie_BearCo.png]]
+![[pictures/supplychainmanagement/ue/UE05_Pg005_Fallstudie_BearCo.webp]]
 
 <p class="image-caption">BearCo: Zulieferer (Steel-Corp, ManSteel, WrapCo, Lubricanto), BearCo mit Manufacturing, Logistics und Sales, Kunden (Retailers, OEMs).</p>
 
@@ -104,7 +104,7 @@ Die drei Ebenen sind das Supply-Chain-Modell nach Sucky (2022) aus [[/notes/lect
 
 ### Netflix und Blockbuster
 
-![[pictures/supplychainmanagement/ue/UE05_Pg006_Fallstudie_Netflix_Blockbuster.png]]
+![[pictures/supplychainmanagement/ue/UE05_Pg006_Fallstudie_Netflix_Blockbuster.webp]]
 
 <p class="image-caption">Netflix und Blockbuster: drei Geschäftsmodelle im Vergleich, Blockbuster, Redbox und Netflix.</p>
 

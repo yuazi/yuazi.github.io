@@ -22,7 +22,7 @@ date: 2026-10-27
 
 ## 1. Starke und schwache KI
 
-![[pictures/ai4iot/01/Lecture01_Pg004_Starke_Und_Schwache_Ki.png]]
+![[pictures/ai4iot/01/Lecture01_Pg004_Starke_Und_Schwache_Ki.webp]]
 
 <p class="image-caption">Starke und schwache KI nach Searle, Lee und Flowers, dazu AGI, ASI und die Frage, ob heutige Sprachmodelle schon AGI sind.</p>
 
@@ -35,7 +35,7 @@ Ob starke KI überhaupt möglich ist, wird bis heute philosophisch diskutiert. A
 
 ## 2. Data Mining, Machine Learning und Generative AI
 
-![[pictures/ai4iot/01/Lecture01_Pg005_Data_Mining_Machine_Learning_Und_Generative.png]]
+![[pictures/ai4iot/01/Lecture01_Pg005_Data_Mining_Machine_Learning_Und_Generative.webp]]
 
 <p class="image-caption">Data Mining nach Decker und Focardi (1995) und Bissantz et al. (2000), mit Machine Learning und Statistik als Grundlagen.</p>
 
@@ -45,7 +45,7 @@ Machine Learning gibt Computern "the ability to learn without being explicitly p
 
 ### Generative AI im Schichtenmodell
 
-![[pictures/ai4iot/01/Lecture01_Pg007_Generative_Ai_Im_Schichtenmodell.png]]
+![[pictures/ai4iot/01/Lecture01_Pg007_Generative_Ai_Im_Schichtenmodell.webp]]
 
 <p class="image-caption">KI, Machine Learning, Deep Learning und Generative AI als ineinanderliegende Schichten (Banh und Strobel 2023).</p>
 
@@ -53,11 +53,11 @@ Banh und Strobel (2023) ordnen die Begriffe als Schichten: KI (etwa Expertensyst
 
 ### Lernen aus Regeln und Lernen aus Daten: Gesichtserkennung
 
-![[pictures/ai4iot/01/Lecture01_Pg008_Lernen_Aus_Regeln_Und_Lernen_Aus.png]]
+![[pictures/ai4iot/01/Lecture01_Pg008_Lernen_Aus_Regeln_Und_Lernen_Aus.webp]]
 
 <p class="image-caption">Gesichtserkennung früher: handkodierte mathematische Beschreibungen von Nase, Mund und Auge (Arca et al. 2006).</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg009_Lernen_Aus_Regeln_Und_Lernen_Aus.png]]
+![[pictures/ai4iot/01/Lecture01_Pg009_Lernen_Aus_Regeln_Und_Lernen_Aus.webp]]
 
 <p class="image-caption">Gesichtserkennung heute: Ein tiefes neuronales Netz lernt Features und ihre Zusammenfassung aus Beispielbildern.</p>
 
@@ -69,7 +69,7 @@ Heute bekommt ein tiefes künstliches neuronales Netz lediglich viele Beispielbi
 
 ### Überwachtes Lernen
 
-![[pictures/ai4iot/01/Lecture01_Pg010_Berwachtes_Lernen.png]]
+![[pictures/ai4iot/01/Lecture01_Pg010_Berwachtes_Lernen.webp]]
 
 <p class="image-caption">Überwachtes Lernen: gelabelte Äpfel und Birnen, Modelltraining und Prognose mit Konfidenz.</p>
 
@@ -77,7 +77,7 @@ Beim überwachten Lernen liegen Trainingsdaten mit dem gewünschten Ergebnis vor
 
 ### Unüberwachtes Lernen
 
-![[pictures/ai4iot/01/Lecture01_Pg011_Un_Berwachtes_Lernen.png]]
+![[pictures/ai4iot/01/Lecture01_Pg011_Un_Berwachtes_Lernen.webp]]
 
 <p class="image-caption">Unüberwachtes Lernen: Die Methode findet in ungelabelten Daten Gruppen und Ausreißer.</p>
 
@@ -85,7 +85,7 @@ Beim unüberwachten Lernen ist das gewünschte Ergebnis unbekannt, die Daten sin
 
 ### Bestärkendes Lernen
 
-![[pictures/ai4iot/01/Lecture01_Pg012_Best_Rkendes_Lernen.png]]
+![[pictures/ai4iot/01/Lecture01_Pg012_Best_Rkendes_Lernen.webp]]
 
 <p class="image-caption">Bestärkendes Lernen: Ein Aktor wählt Handlungen und lernt aus Belohnungen und Bestrafungen (Comi 2018).</p>
 
@@ -93,7 +93,7 @@ Beim Reinforcement Learning kann ein Programm (der "Aktor") zwischen Handlungen 
 
 ## 4. Gelabelte Trainingsdaten als Engpass
 
-![[pictures/ai4iot/01/Lecture01_Pg013_Gelabelte_Trainingsdaten_Als_Engpass.png]]
+![[pictures/ai4iot/01/Lecture01_Pg013_Gelabelte_Trainingsdaten_Als_Engpass.webp]]
 
 <p class="image-caption">Plantix erkennt kranke Pflanzen per Foto. Die gelabelten Trainingsdaten sind hier die strategische Ressource.</p>
 
@@ -101,7 +101,7 @@ Beim Reinforcement Learning kann ein Programm (der "Aktor") zwischen Handlungen 
 
 ### Strategien gegen Datenmangel
 
-![[pictures/ai4iot/01/Lecture01_Pg014_Strategien_Gegen_Datenmangel.png]]
+![[pictures/ai4iot/01/Lecture01_Pg014_Strategien_Gegen_Datenmangel.webp]]
 
 <p class="image-caption">Sieben Strategien gegen fehlende Trainingsdaten, von Self-supervised Learning bis zur ML-basierten Datengenerierung.</p>
 
@@ -121,7 +121,7 @@ Ein Grundbestand an fehlerfreien, gelabelten Daten ist trotzdem immer nötig, un
 
 ## 5. Diskriminative und generative KI
 
-![[pictures/ai4iot/01/Lecture01_Pg015_Diskriminative_Und_Generative_Ki.png]]
+![[pictures/ai4iot/01/Lecture01_Pg015_Diskriminative_Und_Generative_Ki.webp]]
 
 <p class="image-caption">Diskriminative und generative KI nach Weisz, Muller, He und Houde.</p>
 
@@ -129,7 +129,7 @@ Weisz, Muller, He und Houde unterscheiden zwei Arten von KI. Diskriminative KI b
 
 ## 6. Methoden der diskriminativen KI im Überblick
 
-![[pictures/ai4iot/01/Lecture01_Pg016_Methoden_Der_Diskriminativen_Ki_Im_Berblick.png]]
+![[pictures/ai4iot/01/Lecture01_Pg016_Methoden_Der_Diskriminativen_Ki_Im_Berblick.webp]]
 
 <p class="image-caption">Die fünf Aufgaben der diskriminativen KI mit ihren typischen Methoden.</p>
 
@@ -145,7 +145,7 @@ Dazu kommen Varianten und Kombinationen sowie Ansätze für spezielle Inhaltstyp
 
 ### Innovationsdynamik
 
-![[pictures/ai4iot/01/Lecture01_Pg017_Innovationsdynamik.png]]
+![[pictures/ai4iot/01/Lecture01_Pg017_Innovationsdynamik.webp]]
 
 <p class="image-caption">62.249 arXiv-Paper in einem Jahr, neue Datenquellen, Agenten und neue Regulierung.</p>
 
@@ -158,7 +158,7 @@ Data Mining und Machine Learning entwickeln sich sehr schnell. Auf der Pre-Publi
 
 ## 7. Abweichungsanalyse
 
-![[pictures/ai4iot/01/Lecture01_Pg018_Abweichungsanalyse.png]]
+![[pictures/ai4iot/01/Lecture01_Pg018_Abweichungsanalyse.webp]]
 
 <p class="image-caption">Abweichungsanalyse: Ausreißer nach Aggarwal (2017) und Anwendungen von der Störungserkennung bis zur Fraud Detection.</p>
 
@@ -166,7 +166,7 @@ Die Abweichungsanalyse identifiziert und analysiert Ausreißer (Outlier). Ein Au
 
 ### Ausreißer oder Anomalie?
 
-![[pictures/ai4iot/01/Lecture01_Pg019_Ausrei_Er_Oder_Anomalie.png]]
+![[pictures/ai4iot/01/Lecture01_Pg019_Ausrei_Er_Oder_Anomalie.webp]]
 
 <p class="image-caption">Links wahrscheinlich eine Anomalie, rechts unklar, ob Anomalie oder Rauschen (nach Aggarwal 2017).</p>
 
@@ -174,7 +174,7 @@ Teilweise wird zwischen Outlier und Anomalie unterschieden. Ein Outlier kann ein
 
 ## 8. Klassifikation
 
-![[pictures/ai4iot/01/Lecture01_Pg020_Klassifikation.png]]
+![[pictures/ai4iot/01/Lecture01_Pg020_Klassifikation.webp]]
 
 <p class="image-caption">Klassifikation nach Han und Kamber (2006) mit Anwendungen in Produktion und Prozessanalyse.</p>
 
@@ -187,11 +187,11 @@ Klassifikation ist "der Prozess, ein Modell zu finden, das Datenklassen beschrei
 
 ### Klassifikationsbaum und Methodenauswahl
 
-![[pictures/ai4iot/01/Lecture01_Pg021_Klassifikationsbaum_Und_Methodenauswahl.png]]
+![[pictures/ai4iot/01/Lecture01_Pg021_Klassifikationsbaum_Und_Methodenauswahl.webp]]
 
 <p class="image-caption">Ein Klassifikationsbaum sagt das Lieblingsgenre aus Alter, Verstädterung, Fitness und Geschlecht vorher.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg022_Klassifikationsbaum_Und_Methodenauswahl.png]]
+![[pictures/ai4iot/01/Lecture01_Pg022_Klassifikationsbaum_Und_Methodenauswahl.webp]]
 
 <p class="image-caption">Gängige Klassifikationsmethoden. In der Praxis werden mehrere parallel gerechnet und die beste gewählt.</p>
 
@@ -199,11 +199,11 @@ Das Folienbeispiel ist ein Klassifikationsbaum, der das Lieblingsgenre (Science 
 
 ## 9. Clustering
 
-![[pictures/ai4iot/01/Lecture01_Pg023_Clustering.png]]
+![[pictures/ai4iot/01/Lecture01_Pg023_Clustering.webp]]
 
 <p class="image-caption">Clustering nach Han und Kamber (2006) und typische Anwendungen.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg024_Clustering.png]]
+![[pictures/ai4iot/01/Lecture01_Pg024_Clustering.webp]]
 
 <p class="image-caption">Derselbe Datensatz mit agglomerativem Clustering (Average Linkage und Ward), k-Means und DBSCAN.</p>
 
@@ -213,7 +213,7 @@ Die Folie zeigt denselben Datensatz mit vier Verfahren geclustert: agglomerativ 
 
 ## 10. Wirkungsprognosen, Regression und Zeitreihenanalyse
 
-![[pictures/ai4iot/01/Lecture01_Pg025_Wirkungsprognosen_Regression_Und_Zeitreihenanalyse.png]]
+![[pictures/ai4iot/01/Lecture01_Pg025_Wirkungsprognosen_Regression_Und_Zeitreihenanalyse.webp]]
 
 <p class="image-caption">Regressionsanalyse und Beispiele für Wirkungsprognosen.</p>
 
@@ -226,11 +226,11 @@ Eine Regressionsanalyse deckt funktionale Abhängigkeiten ausgewählter (abhäng
 
 ### Zeitreihenanalyse
 
-![[pictures/ai4iot/01/Lecture01_Pg026_Zeitreihenanalyse.png]]
+![[pictures/ai4iot/01/Lecture01_Pg026_Zeitreihenanalyse.webp]]
 
 <p class="image-caption">Zeitreihenanalyse als Spezialfall: Abhängigkeit von der Zeit, oft mit Streaming-Daten.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg027_Zeitreihenanalyse.png]]
+![[pictures/ai4iot/01/Lecture01_Pg027_Zeitreihenanalyse.webp]]
 
 <p class="image-caption">Lineare Regression, Holt-Glättung, ein SARIMA-Modell für Helpdesk-Anfragen und ein Hidden-Markov-Modell.</p>
 
@@ -238,7 +238,7 @@ Der Spezialfall, bei dem die Abhängigkeit von der Zeit aufgedeckt wird, ist die
 
 ## 11. Assoziationsanalyse
 
-![[pictures/ai4iot/01/Lecture01_Pg028_Assoziationsanalyse.png]]
+![[pictures/ai4iot/01/Lecture01_Pg028_Assoziationsanalyse.webp]]
 
 <p class="image-caption">Assoziationsanalyse: Wenn-Dann-Regeln zwischen Items, bekannt aus der Warenkorbanalyse.</p>
 
@@ -246,7 +246,7 @@ Assoziationsanalysen (Association Rule Mining) decken Abhängigkeiten zwischen O
 
 ## 12. Künstliche Neuronale Netze
 
-![[pictures/ai4iot/01/Lecture01_Pg029_K_Nstliche_Neuronale_Netze.png]]
+![[pictures/ai4iot/01/Lecture01_Pg029_K_Nstliche_Neuronale_Netze.webp]]
 
 <p class="image-caption">Künstliche neuronale Netze nach Schmidhuber (2014), vom Perceptron bis zum Deep Learning.</p>
 
@@ -256,7 +256,7 @@ KNN werden für das gesamte ML-Spektrum eingesetzt, vor allem für Klassifikatio
 
 ### Das künstliche Neuron
 
-![[pictures/ai4iot/01/Lecture01_Pg030_Das_K_Nstliche_Neuron.png]]
+![[pictures/ai4iot/01/Lecture01_Pg030_Das_K_Nstliche_Neuron.webp]]
 
 <p class="image-caption">Ein künstliches Neuron: gewichtete Inputs, Netzeingabe, Aktivierungs- und Ausgabefunktion.</p>
 
@@ -264,7 +264,7 @@ Ein künstliches Neuron gewichtet seine Inputs 1 bis n mit den Gewichten w1 bis 
 
 ### Typen von KNN
 
-![[pictures/ai4iot/01/Lecture01_Pg031_Typen_Von_Knn.png]]
+![[pictures/ai4iot/01/Lecture01_Pg031_Typen_Von_Knn.webp]]
 
 <p class="image-caption">KNN unterscheiden sich nach Architektur, Aktivierungsfunktion, Ausgabefunktion und Lernregel.</p>
 
@@ -279,7 +279,7 @@ Der Klassiker ist ein Feed-Forward-Netz mit Backpropagation als Lernverfahren un
 
 ### Feed-Forward-Netz mit Hidden Layer
 
-![[pictures/ai4iot/01/Lecture01_Pg032_Feed_Forward_Netz_Mit_Hidden_Layer.png]]
+![[pictures/ai4iot/01/Lecture01_Pg032_Feed_Forward_Netz_Mit_Hidden_Layer.webp]]
 
 <p class="image-caption">Ein Feed-Forward-Netz mit Eingabe-, Hidden- und Ausgabeschicht und Bias-Unit.</p>
 
@@ -287,7 +287,7 @@ Ein Feed-Forward-Netz mit drei Schichten hat eine Eingabeschicht, eine verdeckte
 
 ### Ausgewählte Architekturen
 
-![[pictures/ai4iot/01/Lecture01_Pg033_Ausgew_Hlte_Architekturen.png]]
+![[pictures/ai4iot/01/Lecture01_Pg033_Ausgew_Hlte_Architekturen.webp]]
 
 <p class="image-caption">FFNN, RNN, Autoencoder, CNN, LSTM, GAN, Diffusion Models und Transformer im Überblick.</p>
 
@@ -304,7 +304,7 @@ Dazu kommen viele weitere Architekturen und beliebige Kombinationen.
 
 ### Woher kommt der Deep-Learning-Boom?
 
-![[pictures/ai4iot/01/Lecture01_Pg034_Woher_Kommt_Der_Deep_Learning_Boom.png]]
+![[pictures/ai4iot/01/Lecture01_Pg034_Woher_Kommt_Der_Deep_Learning_Boom.webp]]
 
 <p class="image-caption">Vier Gründe für den Deep-Learning-Boom: Daten, GPUs, ReLU und neue Architekturen.</p>
 
@@ -315,7 +315,7 @@ Dazu kommen viele weitere Architekturen und beliebige Kombinationen.
 
 ## 13. Convolutional Neural Networks
 
-![[pictures/ai4iot/01/Lecture01_Pg035_Convolutional_Neural_Networks.png]]
+![[pictures/ai4iot/01/Lecture01_Pg035_Convolutional_Neural_Networks.webp]]
 
 <p class="image-caption">Convolutional Neural Networks: Geschichte von Fukushima bis AlexNet und das Funktionsprinzip.</p>
 
@@ -325,7 +325,7 @@ Das Funktionsprinzip: Ein Filter (Convolutional Map) fährt über die Ausgangsda
 
 ### Ein Filter auf einem Bildausschnitt
 
-![[pictures/ai4iot/01/Lecture01_Pg038_Ein_Filter_Auf_Einem_Bildausschnitt.png]]
+![[pictures/ai4iot/01/Lecture01_Pg038_Ein_Filter_Auf_Einem_Bildausschnitt.webp]]
 
 <p class="image-caption">Ein Filter für eine Kurve wird auf einen Bildausschnitt gelegt und liefert ReLU(5862) = 5862.</p>
 
@@ -333,11 +333,11 @@ Ein Filter ist eine Gruppe künstlicher Neuronen, die ein Feature in einem Bilda
 
 ### Activation Map und Pooling
 
-![[pictures/ai4iot/01/Lecture01_Pg039_Activation_Map_Und_Pooling.png]]
+![[pictures/ai4iot/01/Lecture01_Pg039_Activation_Map_Und_Pooling.webp]]
 
 <p class="image-caption">Der Filter läuft über jeden Ausschnitt und erzeugt die Activation Map.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg040_Activation_Map_Und_Pooling.png]]
+![[pictures/ai4iot/01/Lecture01_Pg040_Activation_Map_Und_Pooling.webp]]
 
 <p class="image-caption">Max-Pooling verdichtet die Activation Map, eine vollvernetzte Schicht klassifiziert am Ende.</p>
 
@@ -347,7 +347,7 @@ Damit das handhabbar bleibt, verdichtet ein Max-Pool-Layer die Activation Map, i
 
 ### Gesamtarchitektur eines CNN
 
-![[pictures/ai4iot/01/Lecture01_Pg041_Gesamtarchitektur_Eines_Cnn.png]]
+![[pictures/ai4iot/01/Lecture01_Pg041_Gesamtarchitektur_Eines_Cnn.webp]]
 
 <p class="image-caption">Ein CNN unterscheidet Mitarbeiter und Einbrecher über Convolution, Pooling und einen Fully Connected Layer.</p>
 
@@ -355,15 +355,15 @@ Das Folienbeispiel klassifiziert ein Foto als "Mitarbeiter" oder "Einbrecher": E
 
 ### Beispiele: Tablettenerkennung und AlexNet
 
-![[pictures/ai4iot/01/Lecture01_Pg042_Beispiele_Tablettenerkennung_Und_Alexnet.png]]
+![[pictures/ai4iot/01/Lecture01_Pg042_Beispiele_Tablettenerkennung_Und_Alexnet.webp]]
 
 <p class="image-caption">Tablettenzählen für Pflegeprozesse mit einem anpassbaren neuronalen Netz (Dang 2022).</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg043_Beispiele_Tablettenerkennung_Und_Alexnet.png]]
+![[pictures/ai4iot/01/Lecture01_Pg043_Beispiele_Tablettenerkennung_Und_Alexnet.webp]]
 
 <p class="image-caption">Real gelernte Filter von AlexNet (Krizhevsky et al. 2012).</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg044_Beispiele_Tablettenerkennung_Und_Alexnet.png]]
+![[pictures/ai4iot/01/Lecture01_Pg044_Beispiele_Tablettenerkennung_Und_Alexnet.webp]]
 
 <p class="image-caption">AlexNet-Klassifikationen mit den fünf wahrscheinlichsten Klassen pro Bild.</p>
 
@@ -373,7 +373,7 @@ Krizhevsky et al. (2012) zeigen in ihrem AlexNet-Paper die real gelernten Filter
 
 ### Transfer Learning
 
-![[pictures/ai4iot/01/Lecture01_Pg045_Transfer_Learning.png]]
+![[pictures/ai4iot/01/Lecture01_Pg045_Transfer_Learning.webp]]
 
 <p class="image-caption">Transfer Learning: tiefe Schichten einfrieren, höhere anpassen oder ersetzen.</p>
 
@@ -381,7 +381,7 @@ Tiefe Netze brauchen sehr viele gelabelte Trainingsbeispiele, in der Bilderkennu
 
 ## 14. Generative Deep-Learning-Modelle
 
-![[pictures/ai4iot/01/Lecture01_Pg046_Generative_Deep_Learning_Modelle.png]]
+![[pictures/ai4iot/01/Lecture01_Pg046_Generative_Deep_Learning_Modelle.webp]]
 
 <p class="image-caption">GANs, Variational Autoencoder, Latent Diffusion Models und Transformer als Vertreter der GenAI.</p>
 
@@ -394,11 +394,11 @@ Generative AI zielt auf die Erstellung digitaler Inhalte (Text, Audio, Video) un
 
 ### Generative Adversarial Networks
 
-![[pictures/ai4iot/01/Lecture01_Pg047_Generative_Adversarial_Networks.png]]
+![[pictures/ai4iot/01/Lecture01_Pg047_Generative_Adversarial_Networks.webp]]
 
 <p class="image-caption">Ein GAN: Generator und Discriminator trainieren gegeneinander.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg049_Generative_Adversarial_Networks.png]]
+![[pictures/ai4iot/01/Lecture01_Pg049_Generative_Adversarial_Networks.webp]]
 
 <p class="image-caption">Die Netze wurden schnell besser: drei generierte Gesichter von thispersondoesnotexist.com.</p>
 
@@ -406,11 +406,11 @@ Ein GAN besteht aus zwei Netzen. Das Generator-Netz (etwa ein De-Convolutional N
 
 ### Deep Autoencoder
 
-![[pictures/ai4iot/01/Lecture01_Pg050_Deep_Autoencoder.png]]
+![[pictures/ai4iot/01/Lecture01_Pg050_Deep_Autoencoder.webp]]
 
 <p class="image-caption">Ein Deep Autoencoder komprimiert den Input auf einen Code und rekonstruiert ihn daraus.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg051_Deep_Autoencoder.png]]
+![[pictures/ai4iot/01/Lecture01_Pg051_Deep_Autoencoder.webp]]
 
 <p class="image-caption">Variational, Denoising und Anomalie-Autoencoder, mit generierten Gesichtern als Beispiel.</p>
 
@@ -422,7 +422,7 @@ Ein Deep Autoencoder verdichtet unstrukturierte Daten. Der Encoder komprimiert d
 
 ### Latent Diffusion Models
 
-![[pictures/ai4iot/01/Lecture01_Pg052_Latent_Diffusion_Models.png]]
+![[pictures/ai4iot/01/Lecture01_Pg052_Latent_Diffusion_Models.webp]]
 
 <p class="image-caption">Latent Diffusion: Ein Bild wird schrittweise verrauscht, und das Netz lernt das Entrauschen (Rombach et al. 2022).</p>
 
@@ -430,11 +430,11 @@ Ein Ausgangsbild wird schrittweise verrauscht. Ein neuronales Netz lernt, das Or
 
 ## 15. Recurrent Neural Networks und LSTMs
 
-![[pictures/ai4iot/01/Lecture01_Pg053_Recurrent_Neural_Networks_Und_Lstms.png]]
+![[pictures/ai4iot/01/Lecture01_Pg053_Recurrent_Neural_Networks_Und_Lstms.webp]]
 
 <p class="image-caption">Ein RNN prognostiziert den Zustand einer Reinigungsmaschine und gibt einen Statuswert an den nächsten Zeitpunkt weiter.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg055_Recurrent_Neural_Networks_Und_Lstms.png]]
+![[pictures/ai4iot/01/Lecture01_Pg055_Recurrent_Neural_Networks_Und_Lstms.webp]]
 
 <p class="image-caption">LSTMs entscheiden mit Gates, was behalten und was vergessen wird.</p>
 
@@ -444,7 +444,7 @@ LSTMs setzen Gates (Subnetze) ein, die entscheiden, was behalten und was vergess
 
 ## 16. Transformer-Netze
 
-![[pictures/ai4iot/01/Lecture01_Pg056_Transformer_Netze.png]]
+![[pictures/ai4iot/01/Lecture01_Pg056_Transformer_Netze.webp]]
 
 <p class="image-caption">Transformer: Sequence-to-Sequence Learning, die ganze Sequenz auf einmal und Attention.</p>
 
@@ -455,11 +455,11 @@ Transformer sind für Sequenzen von Daten gemacht, etwa Sätze, die übersetzt o
 
 ### Embeddings und Tokens
 
-![[pictures/ai4iot/01/Lecture01_Pg057_Embeddings_Und_Tokens.png]]
+![[pictures/ai4iot/01/Lecture01_Pg057_Embeddings_Und_Tokens.webp]]
 
 <p class="image-caption">Embeddings sind Vektoren, deren Richtung Bedeutung kodiert. Tokens sind häufige Zeichenfolgen.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg059_Embeddings_Und_Tokens.png]]
+![[pictures/ai4iot/01/Lecture01_Pg059_Embeddings_Und_Tokens.webp]]
 
 <p class="image-caption">Tokens sind alles, was ein GPT-Modell sieht. Deshalb wird aus dem umgedrehten Lollipop pillopol.</p>
 
@@ -474,7 +474,7 @@ Tokens sind das "Alphabet" der GPT-Modelle, und der Tokenizer ist sichtbar nicht
 
 ### Die Transformer-Architektur
 
-![[pictures/ai4iot/01/Lecture01_Pg061_Die_Transformer_Architektur.png]]
+![[pictures/ai4iot/01/Lecture01_Pg061_Die_Transformer_Architektur.webp]]
 
 <p class="image-caption">Die Transformer-Architektur nach Vaswani et al. (2017).</p>
 
@@ -488,7 +488,7 @@ Die Folien gehen das Architekturdiagramm von Vaswani et al. (2017) Schritt für 
 
 ### GPT
 
-![[pictures/ai4iot/01/Lecture01_Pg066_Gpt.png]]
+![[pictures/ai4iot/01/Lecture01_Pg066_Gpt.webp]]
 
 <p class="image-caption">Generative, Pre-Trained, Transformer.</p>
 
@@ -500,7 +500,7 @@ GPT steht für drei Eigenschaften:
 
 ## 17. LLMs nutzen: Optionen und RAG
 
-![[pictures/ai4iot/01/Lecture01_Pg067_Llms_Nutzen_Optionen_Und_Rag.png]]
+![[pictures/ai4iot/01/Lecture01_Pg067_Llms_Nutzen_Optionen_Und_Rag.webp]]
 
 <p class="image-caption">Optionen für den Einsatz von Transformer-Modellen, von der Eigenentwicklung bis zum direkten Prompt.</p>
 
@@ -516,7 +516,7 @@ Alle Varianten sind auch über Cloud-Angebote nutzbar (etwa Microsoft Azure), mi
 
 ### Halluzinationen am Beispiel Literaturrecherche
 
-![[pictures/ai4iot/01/Lecture01_Pg068_Halluzinationen_Am_Beispiel_Literaturrecherche.png]]
+![[pictures/ai4iot/01/Lecture01_Pg068_Halluzinationen_Am_Beispiel_Literaturrecherche.webp]]
 
 <p class="image-caption">Eine Literaturrecherche mit ChatGPT: erfundene Artikel, falsche Jahre und echte, aber irrelevante Quellen (Herbst und Baars 2023).</p>
 
@@ -524,11 +524,11 @@ Der direkte Einsatz von LLMs ist oft noch problematisch. Paul Herbst und Henning
 
 ### Retrieval Augmented Generation
 
-![[pictures/ai4iot/01/Lecture01_Pg069_Retrieval_Augmented_Generation.png]]
+![[pictures/ai4iot/01/Lecture01_Pg069_Retrieval_Augmented_Generation.webp]]
 
 <p class="image-caption">RAG auf den ersten Blick: Embeddings in eine Vektordatenbank, Suche und Antwort durch ein LLM.</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg077_Retrieval_Augmented_Generation.png]]
+![[pictures/ai4iot/01/Lecture01_Pg077_Retrieval_Augmented_Generation.webp]]
 
 <p class="image-caption">RAG bei näherem Hinsehen: Infrastruktur, Personal, laufender Betrieb und Sicherheit (Do Rosaria 2024).</p>
 
@@ -538,7 +538,7 @@ Bei näherem Hinsehen ist RAG weder trivial noch billig (Do Rosaria 2024). Dazu 
 
 ## 18. Scaling Laws und Test-Time Compute
 
-![[pictures/ai4iot/01/Lecture01_Pg070_Scaling_Laws_Und_Test_Time_Compute.png]]
+![[pictures/ai4iot/01/Lecture01_Pg070_Scaling_Laws_Und_Test_Time_Compute.webp]]
 
 <p class="image-caption">Neural Scaling Laws: MMLU-Performance gegen Trainings-Compute, und was das für Strom und Rechenzentren bedeutet.</p>
 
@@ -546,7 +546,7 @@ Neural Scaling Laws beschreiben den Zusammenhang zwischen Inputgrößen und Mode
 
 ### Skalierungsgrenzen und Test-Time Compute
 
-![[pictures/ai4iot/01/Lecture01_Pg071_Skalierungsgrenzen_Und_Test_Time_Compute.png]]
+![[pictures/ai4iot/01/Lecture01_Pg071_Skalierungsgrenzen_Und_Test_Time_Compute.webp]]
 
 <p class="image-caption">Skalierungsgrenzen, neue Architekturen und Test-Time Compute mit Best-of-N, Beam Search und Lookahead Search (Snell et al. 2024).</p>
 
@@ -558,7 +558,7 @@ Ob die Scaling Laws weiter gelten, ist unklar. Es gibt kaum neue Trainingsdaten,
 
 ## 19. Kleine Modelle für das IoT: TinyML und TinyLLMs
 
-![[pictures/ai4iot/01/Lecture01_Pg072_Kleine_Modelle_F_R_Das_Iot.png]]
+![[pictures/ai4iot/01/Lecture01_Pg072_Kleine_Modelle_F_R_Das_Iot.webp]]
 
 <p class="image-caption">TinyML und TinyLLMs: Quantisierung, Knowledge Distillation, Pruning und Finetuning.</p>
 
@@ -573,11 +573,11 @@ Beispiele sind Gemma 3.x, Llama 3.x, Qwen 3.x, Microsoft Phi-4 und Mistral Small
 
 ### Edge, Fog und Cloud
 
-![[pictures/ai4iot/01/Lecture01_Pg073_Edge_Fog_Und_Cloud.png]]
+![[pictures/ai4iot/01/Lecture01_Pg073_Edge_Fog_Und_Cloud.webp]]
 
 <p class="image-caption">Cloud, Fog und Edge Layer im IoT (Golec et al. 2026).</p>
 
-![[pictures/ai4iot/01/Lecture01_Pg074_Edge_Fog_Und_Cloud.png]]
+![[pictures/ai4iot/01/Lecture01_Pg074_Edge_Fog_Und_Cloud.webp]]
 
 <p class="image-caption">Eine Taxonomie der TinyLLMs nach Anwendungsdomäne, Einsatzkontext, Optimierungstechnik und Architektur.</p>
 
@@ -585,7 +585,7 @@ Golec et al. (2026) ordnen TinyLLMs in eine IoT-Pyramide ein. Der Cloud Layer ha
 
 ## 20. Aktuelle Entwicklungen: Physical AI und Agentic AI
 
-![[pictures/ai4iot/01/Lecture01_Pg075_Aktuelle_Entwicklungen_Physical_Ai_Und_Agentic.png]]
+![[pictures/ai4iot/01/Lecture01_Pg075_Aktuelle_Entwicklungen_Physical_Ai_Und_Agentic.webp]]
 
 <p class="image-caption">Physical AI und Agentic AI als aktuelle Entwicklungen.</p>
 
@@ -594,7 +594,7 @@ Golec et al. (2026) ordnen TinyLLMs in eine IoT-Pyramide ein. Der Cloud Layer ha
 
 ## 21. Grenzen des LLM-Einsatzes
 
-![[pictures/ai4iot/01/Lecture01_Pg076_Grenzen_Des_Llm_Einsatzes.png]]
+![[pictures/ai4iot/01/Lecture01_Pg076_Grenzen_Des_Llm_Einsatzes.webp]]
 
 <p class="image-caption">Auch die besten LLMs können nicht zaubern: Halluzinationen, Daten-Leaks, Rechtsfragen und weitere Grenzen.</p>
 

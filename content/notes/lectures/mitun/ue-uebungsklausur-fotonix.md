@@ -40,7 +40,7 @@ Ihr Sohn Franz Fotonix studiert Management von IT-Unternehmen und findet, Fotoni
 
 ### a) Quellen unternehmerischer Gelegenheit (6 Punkte)
 
-![[pictures/mitun/02/Lecture02_Pg011_Quellen_Unternehmerischer_M_Glichkeiten.png]]
+![[pictures/mitun/02/Lecture02_Pg011_Quellen_Unternehmerischer_M_Glichkeiten.webp]]
 
 <p class="image-caption">Die sechs Quellen unternehmerischer Möglichkeiten nach Frank und Mitterer (2009).</p>
 
@@ -57,7 +57,7 @@ Gefragt sind alle sechs Quellen nach Frank und Mitterer (2009) und drei davon am
 
 ### b) Die Entscheidungslogik des Effectuation-Ansatzes (9 Punkte)
 
-![[pictures/mitun/02/Lecture02_Pg016_Der_Effectuation_Ansatz.png]]
+![[pictures/mitun/02/Lecture02_Pg016_Der_Effectuation_Ansatz.webp]]
 
 <p class="image-caption">Der Effectuation-Prozess (Fisher 2012, nach Sarasvathy und Dew 2005). Die Abbildung im Aufgabenblatt ist dieselbe, nur mit den Schritten 1 bis 9 statt der Beschriftungen.</p>
 
@@ -76,7 +76,7 @@ Die Abbildung im Aufgabenblatt nummeriert den Effectuation-Prozess durch: 1 vorh
 
 ### a) Der Value Proposition Canvas (7 Punkte)
 
-![[pictures/mitun/02/Lecture02_Pg033_Value_Proposition_Canvas.png]]
+![[pictures/mitun/02/Lecture02_Pg033_Value_Proposition_Canvas.webp]]
 
 <p class="image-caption">Der Value Proposition Canvas mit Value Map und Kundenprofil (Osterwalder u. a. 2015).</p>
 
@@ -92,7 +92,7 @@ Am Fall, für das Segment "Bürger, die kurzfristig ein Passbild brauchen":
 
 ### b) Vier Komponenten des Business Model Canvas optimieren (8 Punkte)
 
-![[pictures/mitun/03/Lecture03_Pg013_Business_Model_Canvas.png]]
+![[pictures/mitun/03/Lecture03_Pg013_Business_Model_Canvas.webp]]
 
 <p class="image-caption">Die neun Bausteine des Business Model Canvas (Osterwalder und Pigneur 2010).</p>
 
@@ -109,7 +109,7 @@ Ebenso begründbar sind die Schlüsselpartner, etwa eine Kooperation mit dem Amt
 
 ### c) Eine Schwäche des Business Model Canvas (3 Punkte)
 
-![[pictures/mitun/03/Lecture03_Pg024_Bewertung_Des_Business_Model_Canvas.png]]
+![[pictures/mitun/03/Lecture03_Pg024_Bewertung_Des_Business_Model_Canvas.webp]]
 
 <p class="image-caption">Vorteile und Kritik des Business Model Canvas (Schulz 2020, Becker und Priestaff 2018).</p>
 
@@ -123,7 +123,7 @@ Gefragt ist eine Schwäche mit Bezug zum Fall und ein ergänzendes Instrument. D
 
 ## 4. Aufgabe 3: Team und Führung (7 Punkte)
 
-![[pictures/mitun/04/Lecture04_Pg028_Ambidextrous_Leadership.png]]
+![[pictures/mitun/04/Lecture04_Pg028_Ambidextrous_Leadership.webp]]
 
 <p class="image-caption">Ambidextrous Leadership zwischen öffnendem und schließendem Führungsverhalten (nach Rosing u. a. 2011).</p>
 
@@ -146,7 +146,7 @@ Fotonix steigt nach der Lockerung der Vorschriften aus, und das Gründerteam aus
 
 ### a) Ist ein Venture Capitalist geeignet? (8 Punkte)
 
-![[pictures/mitun/05/Lecture05_Pg021_VC_Und_Business_Angel.png]]
+![[pictures/mitun/05/Lecture05_Pg021_VC_Und_Business_Angel.webp]]
 
 <p class="image-caption">Venture-Capital-Gesellschaften und Business Angels im Vergleich (Bell 1999).</p>
 
@@ -175,7 +175,7 @@ Nach Gesprächen mit potenziellen Kunden gibt das Team die ursprüngliche Idee a
 
 ### a) Das Softwareökosystem am Fall (6 Punkte)
 
-![[pictures/mitun/01/Lecture01_Pg042_Idealtypische_Rollen_In_Software_Kosystemen.png]]
+![[pictures/mitun/01/Lecture01_Pg042_Idealtypische_Rollen_In_Software_Kosystemen.webp]]
 
 <p class="image-caption">Idealtypische Rollen in Softwareökosystemen (Mautsch 2015).</p>
 
@@ -193,7 +193,7 @@ Auswirkungen auf das Ökosystem: Es wirken indirekte Netzeffekte. Je mehr Kunden
 
 ### b) Vier Mittel für Skalierung über externe Innovationsleistung (2 Punkte)
 
-![[pictures/mitun/06/Lecture06_Pg017_Boundary_Resources.png]]
+![[pictures/mitun/06/Lecture06_Pg017_Boundary_Resources.webp]]
 
 <p class="image-caption">Technische und soziale Boundary Resources (Ghazawneh und Henfridsson 2013, Mautsch 2015).</p>
 

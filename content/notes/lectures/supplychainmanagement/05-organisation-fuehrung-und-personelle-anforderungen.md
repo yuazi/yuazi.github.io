@@ -27,7 +27,7 @@ date: 2026-11-07
 
 ## 1. Supply Chain Organisation
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg002_Supply_Chain_Organisation.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg002_Supply_Chain_Organisation.webp]]
 
 <p class="image-caption">Supply Chain Organisation: Substitutionsgesetz, Ablauf- und Aufbauorganisation, die fünf Dimensionen der formalen Organisationsstruktur und die Definition.</p>
 
@@ -46,7 +46,7 @@ Die formale Organisationsstruktur beschreiben fünf Dimensionen: Spezialisierung
 
 ### Determinanten
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg003_Determinanten_Einer_Scm_Aufbauorganisation.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg003_Determinanten_Einer_Scm_Aufbauorganisation.webp]]
 
 <p class="image-caption">Die drei Determinanten einer SCM-Aufbauorganisation nach Kim (2007): Formalisierung, Zentralisierung und hierarchische Beziehung.</p>
 
@@ -62,23 +62,23 @@ Aus den Ausprägungen ergeben sich fünf Typen.
 
 ### Die fünf Typen nach Kim (2007)
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg004_Keine_Aufbauorganisatorische_Verankerung.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg004_Keine_Aufbauorganisatorische_Verankerung.webp]]
 
 <p class="image-caption">Typ 1: keine aufbauorganisatorische Verankerung. Die SCM-Aufgaben liegen verstreut in den Funktionsbereichen.</p>
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg005_Scm_Als_Funktionsbereich.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg005_Scm_Als_Funktionsbereich.webp]]
 
 <p class="image-caption">Typ 2: SCM als eigener Funktionsbereich neben IS/Engineering, Finance, Manufacturing und Marketing/Sales.</p>
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg006_Scm_Als_Querschnittsfunktion.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg006_Scm_Als_Querschnittsfunktion.webp]]
 
 <p class="image-caption">Typ 3: SCM als Querschnittsfunktion, die quer über die Funktionsbereiche koordiniert und den Kontakt zu externen Kanalpartnern hält.</p>
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg007_Scm_Als_Stab.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg007_Scm_Als_Stab.webp]]
 
 <p class="image-caption">Typ 4: SCM als Stab direkt beim Präsidenten, mit Koordinations- und Interventionsmöglichkeit.</p>
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg008_Scm_Als_Hauptfunktion.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg008_Scm_Als_Hauptfunktion.webp]]
 
 <p class="image-caption">Typ 5: SCM als Hauptfunktion, die über den anderen Funktionsbereichen steht und sie steuert.</p>
 
@@ -98,7 +98,7 @@ Von Typ 1 bis Typ 5 steigt die hierarchische Ebene der SCM-Einheit. Typ 2 übern
 
 ### Grundlagen der Führungstheorie
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg009_Grundlagen_Zur_Fuehrungstheorie.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg009_Grundlagen_Zur_Fuehrungstheorie.webp]]
 
 <p class="image-caption">Grundlagen der Führung: Einflussfaktoren, die Entwicklung der Führungstheorien, persönliche und maschinelle Weisungen und die Media-Richness-Theorie.</p>
 
@@ -108,7 +108,7 @@ Die grundlegendste und unmittelbarste Form der Einflussnahme ist die persönlich
 
 ### Supply Chain Leadership
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg010_Supply_Chain_Leadership.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg010_Supply_Chain_Leadership.webp]]
 
 <p class="image-caption">Supply Chain Leadership: Merkmale des Leaders, Wirkungen, die Definition nach Defee et al. (2010) und transaktionale und transformationale Führung.</p>
 
@@ -127,7 +127,7 @@ Transaktionale Führung tauscht Leistung gegen Belohnung und greift ein, wenn et
 
 ### Empirische Untersuchung von Defee et al. (2010)
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg011_Supply_Chain_Leadership_Empirische_Untersuchung.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg011_Supply_Chain_Leadership_Empirische_Untersuchung.webp]]
 
 <p class="image-caption">Das Pfadmodell von Defee et al. (2010): SC Leadership und SC Followership wirken über Informationsverfügbarkeit, Kommunikation und Belohnungen auf SC Efficiency und SC Effectiveness.</p>
 
@@ -143,7 +143,7 @@ Die Folie zieht zwei Schlüsse. Follower können die Ergebnisse der Lieferkette 
 
 ### Stellenanzeigen
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg012_Faehigkeiten_Und_Kenntnisse_Stellenanzeigen.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg012_Faehigkeiten_Und_Kenntnisse_Stellenanzeigen.webp]]
 
 <p class="image-caption">Zwei Stellenanzeigen (Supply Chain Planner, Head of Supply Chain Strategy and Projects) und die Definition des Berufsbilds nach Large (2013).</p>
 
@@ -153,7 +153,7 @@ Die beiden Anzeigen zeigen die Spanne. Der Supply Chain Planner plant Bestellung
 
 ### Supply Chain Manager mit starker Logistikprägung
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg013_Supply_Chain_Manager_Mit_Logistikpraegung.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg013_Supply_Chain_Manager_Mit_Logistikpraegung.webp]]
 
 <p class="image-caption">Livolsi (2011): Stellenanzeigen für Supply Chain Manager in französischen Tageszeitungen 2001 bis 2008, mit Reporting Lines, Zielen und Aufgaben.</p>
 
@@ -169,11 +169,11 @@ Die Logistikoptimierung verliert an Anteil, die Koordination gewinnt. Rossetti u
 
 ### Fähigkeiten der Supply Chain Manager nach Thai et al. (2012)
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg014_Faehigkeiten_Der_Supply_Chain_Manager.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg014_Faehigkeiten_Der_Supply_Chain_Manager.webp]]
 
 <p class="image-caption">Thai et al. (2012): welche Fähigkeiten Logistikmanager unter dem Einfluss des SCM brauchen, in drei Gruppen.</p>
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg015_Faehigkeiten_Der_Supply_Chain_Manager_Ergebnisse.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg015_Faehigkeiten_Der_Supply_Chain_Manager_Ergebnisse.webp]]
 
 <p class="image-caption">Die Rangliste der Fähigkeiten nach aktueller und zukünftiger Bedeutung: Management- und Business-Skills oben, Logistics Skills unten.</p>
 
@@ -191,7 +191,7 @@ Die Folgerung der Studie: Allgemeinem Management und Business Skills wird heute 
 
 ### Beurteilung von SCM-Graduates nach Wagner et al. (2020)
 
-![[pictures/supplychainmanagement/05/Lecture05_Pg016_Beurteilung_Von_Scm_Graduates.png]]
+![[pictures/supplychainmanagement/05/Lecture05_Pg016_Beurteilung_Von_Scm_Graduates.webp]]
 
 <p class="image-caption">Wagner et al. (2020): Wichtigkeit, Performance und Skill Gap von SCM-Absolventen bei generischen, funktionalen sowie analytischen, Umwelt- und Sicherheitsfähigkeiten.</p>
 

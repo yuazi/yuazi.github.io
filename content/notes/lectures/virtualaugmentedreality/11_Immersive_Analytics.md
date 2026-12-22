@@ -22,7 +22,7 @@ date: 2026-06-25
 
 ## 1. What Is Immersive Analytics
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg003_What_Is_Immersive_Analytics.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg003_What_Is_Immersive_Analytics.webp]]
 
 <p class="image-caption">Immersive analytics builds on data visualization, visual analytics, virtual reality, computer graphics, and HCI. Its goal is to remove barriers between people, their data, and their analysis tools, supporting understanding and decision making everywhere and by everyone (Marriott et al.; Dwyer et al. 2018).</p>
 
@@ -33,7 +33,7 @@ The two goals that motivate the field:
 - **Remove barriers** between people, their data, and the tools they use for analysis.
 - **Support understanding and decision making everywhere and by everyone**, whether working individually or collaboratively.
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg004_Technologies_Used.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg004_Technologies_Used.webp]]
 
 <p class="image-caption">The technologies of immersive analytics span large display walls (e.g. CAVE2), VR headsets, AR headsets, and mobile AR. Each offers a different balance of immersion, field of regard, and connection to the real world.</p>
 
@@ -41,7 +41,7 @@ IA is not tied to a single device. It runs on **display walls** such as CAVE2, *
 
 ## 2. Two Purposes: Analysis and Storytelling
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg005_Purposes_Analytics_Vs_Storytelling.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg005_Purposes_Analytics_Vs_Storytelling.webp]]
 
 <p class="image-caption">Immersive analytics serves two distinct objectives: visual analytics (analytical reasoning through interactive visual interfaces) and data-driven storytelling (communicating insights and telling stories to an audience).</p>
 
@@ -54,7 +54,7 @@ Keeping these two apart matters, because a design that is good for one is not au
 
 ## 3. A Brief History
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg009_History_Coining_The_Term.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg009_History_Coining_The_Term.webp]]
 
 <p class="image-caption">As data grew into Big Data, tools had to keep pace. Chandler et al. coined "immersive analytics" in 2015, aligned with the release of the Oculus Rift and HTC Vive that commoditized VR.</p>
 
@@ -64,7 +64,7 @@ Because scientific data is typically three-dimensional in nature, VR and AR were
 
 ## 4. Why VR/AR over the Desktop?
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg010_Additional_Visual_Channel.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg010_Additional_Visual_Channel.webp]]
 
 <p class="image-caption">The first advantage: a third spatial dimension gives an additional visual channel for encoding data beyond what a 2D display offers.</p>
 
@@ -79,7 +79,7 @@ The lecture lists eight advantages of immersive analytics over a conventional de
 7. **Hybrid user interfaces**: AR extends familiar desktop and tablet tools with a virtual 3D space, getting the best of both.
 8. **Situated visualization and analytics**: data is visualized in-situ with AR, aiding decisions within the data's physical context.
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg013_Effective_Collaboration.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg013_Effective_Collaboration.webp]]
 
 <p class="image-caption">Effective collaboration: systems like FIESTA let groups work together in a shared virtual workspace with enhanced tools, something a single desktop monitor cannot easily support.</p>
 
@@ -89,7 +89,7 @@ Each advantage corresponds to a property of immersive systems that a desktop lac
 
 ## 5. Situated Visualization as an Advantage
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg017_Situated_Visualization_And_Analytics.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg017_Situated_Visualization_And_Analytics.webp]]
 
 <p class="image-caption">Situated visualization (e.g. RagRug) shows data in-situ with AR, so decisions can be made within the data's real physical context rather than on a separate screen.</p>
 
@@ -97,7 +97,7 @@ The eighth advantage, **situated visualization**, is important enough that the s
 
 ## 6. Is It Actually Useful? Evaluation
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg018_Evaluating_Is_It_Useful.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg018_Evaluating_Is_It_Useful.webp]]
 
 <p class="image-caption">Comparing immersive tools to desktops is hard: the more VR/AR characteristics a system leverages, the further it is from a desktop baseline. Hybrid interfaces sidestep the comparison by using both together.</p>
 
@@ -112,7 +112,7 @@ Evaluation also needs to broaden. Visualization research has traditionally focus
 
 ## 7. Reconsidering 3D for Information Visualization
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg020_Reconsidering_3D_For_Infovis.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg020_Reconsidering_3D_For_Infovis.webp]]
 
 <p class="image-caption">Infovis researchers grew skeptical of 3D for abstract data after the "unbridled enthusiasm" of the late 1980s and 1990s (think 3D pie and bar charts) failed to beat 2D in user studies.</p>
 
@@ -126,7 +126,7 @@ Scientific data such as a CT scan or an airflow field already lives in three dim
 
 ## 8. What Is Situated Visualization?
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg024_What_Is_Situated_Visualization.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg024_What_Is_Situated_Visualization.webp]]
 
 <p class="image-caption">A situated visualization is "a visualization that is related to and displayed in its environment" (White and Feiner). It needs a semantic relationship between the data and the place it is shown, like signs and displays already do in the everyday world.</p>
 
@@ -136,7 +136,7 @@ The notion already exists in the everyday world: signs and displays showing situ
 
 ## 9. Situated Visualization vs. Situated Analytics
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg027_Situated_Visualization_Vs_Analytics.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg027_Situated_Visualization_Vs_Analytics.webp]]
 
 <p class="image-caption">Situated visualization is the visualization itself; situated analytics is the whole interactive reasoning process tied to the physical environment, such as choosing groceries by nutritional criteria in the store.</p>
 
@@ -149,7 +149,7 @@ A note on scope: the term situated visualization has expanded beyond abstract mu
 
 ## 10. Non-Situated vs. Situated vs. Embedded
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg030_Non_Situated_Situated_Embedded.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg030_Non_Situated_Situated_Embedded.webp]]
 
 <p class="image-caption">Three classes by spatial proximity to the referent: non-situated (not near the referent), situated (near the referent but viewed separately), and embedded (so close that visualization and referent are seen together).</p>
 
@@ -161,7 +161,7 @@ A visualization relates to its **physical referent**, the physical space, object
 
 ## 11. Forms and Examples of Situated Visualization
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg032_Examples_Labels.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg032_Examples_Labels.webp]]
 
 <p class="image-caption">Labels are one of the simplest situated visualizations: techniques like Hedgehog Labeling and image-driven view management place text annotations on real-world objects without clutter.</p>
 
@@ -176,7 +176,7 @@ The lecture catalogues recurring forms of situated visualization, each with exam
 
 ## 12. Enabling Technologies and Constraints
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg038_Enabling_Technologies.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg038_Enabling_Technologies.webp]]
 
 <p class="image-caption">Situated visualization rests on four technologies: AR displays (HoloLens 2, Magic Leap 2), 3D game engines (Unity, Unreal), computer vision (sensing scene geometry and registering objects), and the Internet of Things (data about physical referents).</p>
 
@@ -189,7 +189,7 @@ Four enabling technologies make situated visualization possible:
 
 Toolkits such as **RagRug** (Fleck et al.) now make building these applications easier.
 
-![[pictures/virtualaugmentedreality/11/Lecture11_Pg039_Constraints.png]]
+![[pictures/virtualaugmentedreality/11/Lecture11_Pg039_Constraints.webp]]
 
 <p class="image-caption">Four design constraints shape any situated visualization system: extent of world knowledge, location awareness, referent size and density, and navigational requirements.</p>
 

@@ -9,7 +9,7 @@ date: 2026-11-05
 
 Training a model means minimizing a loss $L(\boldsymbol\theta)$ over parameters, and almost every method in use is some variant of "step downhill using the gradient". The variants differ in how much data goes into each gradient, how past gradients are remembered, and how the step size is chosen. I find the clearest way to understand them is a two-dimensional quadratic with a long narrow valley, where each trick has a visible job to do.
 
-![[pictures/topics/ml/gradient-descent-and-optimizers.png]]
+![[pictures/topics/ml/gradient-descent-and-optimizers.webp]]
 
 <p class="image-caption">Walk downhill one small step at a time until you reach the bottom of the valley. Image: Babayaga94, CC0, via <a href="https://commons.wikimedia.org/wiki/File:Gradient_descent_with_momentum.svg">Wikimedia Commons</a>.</p>
 

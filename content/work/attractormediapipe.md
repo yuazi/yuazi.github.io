@@ -65,11 +65,11 @@ The project's steppers are Numba-compiled, but the math is the same.
 
 For the math behind these systems, see my note on [[notes/random/lorenz-attractor|The Lorenz Attractor]].
 
-![[pictures/attractor_aizawa.png]]
+![[pictures/attractor_aizawa.webp]]
 
 <p class="image-caption">Aizawa attractor with grain-texture background</p>
 
-![[pictures/lorenz_8k_textured.png]]
+![[pictures/lorenz_8k_textured.webp]]
 
 <p class="image-caption">8K Lorenz attractor export with density-based coloring</p>
 

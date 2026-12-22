@@ -29,7 +29,7 @@ Anmeldung und Kursbeitritt laufen über C@MPUS. Kurzfristige Ankündigungen komm
 
 ## 2. Didaktisches Konzept
 
-![[pictures/supplychainmanagement/00/Lecture00_Pg005_Didaktisches_Konzept.png]]
+![[pictures/supplychainmanagement/00/Lecture00_Pg005_Didaktisches_Konzept.webp]]
 
 <p class="image-caption">Das didaktische Konzept: klassische, paper-basierte Vorlesung mit Praxisbeispielen und eine Übung mit Rollenspielen und Fallstudien.</p>
 
@@ -47,7 +47,7 @@ Die Übung arbeitet mit Rollenspielen, die Wissen aus der Vorlesung durch impliz
 
 ## 4. Agenda der Vorlesung
 
-![[pictures/supplychainmanagement/00/Lecture00_Pg007_Agenda_Der_Vorlesung.png]]
+![[pictures/supplychainmanagement/00/Lecture00_Pg007_Agenda_Der_Vorlesung.webp]]
 
 <p class="image-caption">Die Agenda der Vorlesung: fünf Kapitel in 14 Einheiten, verteilt auf fünf Samstagstermine vom 24.10.2026 bis zum 16.01.2027.</p>
 
@@ -68,7 +68,7 @@ Die Übung vertieft die Vorlesung und überträgt das Wissen auf Probleme. Beer 
 
 ### Agenda der Übung
 
-![[pictures/supplychainmanagement/00/Lecture00_Pg009_Agenda_Der_Bung.png]]
+![[pictures/supplychainmanagement/00/Lecture00_Pg009_Agenda_Der_Bung.webp]]
 
 <p class="image-caption">Die Agenda der Übung: 16 Termine, beginnend mit drei Beer-Game-Sitzungen und endend mit der Klausurvorbesprechung am 09.02.2027.</p>
 
@@ -95,7 +95,7 @@ Die Übung findet dienstags von 15:45 bis 17:15 Uhr in M17.74 statt.
 
 ## 6. Hinweise zur Prüfung
 
-![[pictures/supplychainmanagement/00/Lecture00_Pg010_Hinweise_Zur_Pr_Fung.png]]
+![[pictures/supplychainmanagement/00/Lecture00_Pg010_Hinweise_Zur_Pr_Fung.webp]]
 
 <p class="image-caption">Die Klausur: 90 Minuten, 90 Punkte, keine Hilfsmittel. Folien mit den Stickern "Rekapitulation" und "Praxisbeispiele" sind nicht klausurrelevant.</p>
 

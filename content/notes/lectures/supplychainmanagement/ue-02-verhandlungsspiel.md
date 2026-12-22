@@ -24,7 +24,7 @@ date: 2026-11-24
 
 ## 1. Was eine Verhandlung ist
 
-![[pictures/supplychainmanagement/ue/UE07_Pg003_Verhandlungen.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg003_Verhandlungen.webp]]
 
 <p class="image-caption">Definition nach Carnevale/Isen (1986) und die fünf Merkmale einer Verhandlung.</p>
 
@@ -40,7 +40,7 @@ Carnevale und Isen (1986, S. 1) definieren eine Verhandlung als Prozess, bei dem
 
 ## 2. Verhandlungsformen
 
-![[pictures/supplychainmanagement/ue/UE07_Pg004_Verhandlungsformen.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg004_Verhandlungsformen.webp]]
 
 <p class="image-caption">Sieben Kriterien, nach denen sich Verhandlungen unterscheiden lassen.</p>
 
@@ -48,7 +48,7 @@ Verhandlungen lassen sich nach sieben Kriterien unterscheiden: Häufigkeitsgrad,
 
 ## 3. Die Ablaufschritte einer Verhandlung
 
-![[pictures/supplychainmanagement/ue/UE07_Pg005_Ablaufschritte.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg005_Ablaufschritte.webp]]
 
 <p class="image-caption">Fünf Ablaufschritte von der Analyse bis zum Controlling.</p>
 
@@ -64,7 +64,7 @@ Zu den Schritten 4 und 5 gibt es in dieser Übung keine eigenen Folien. Die Verh
 
 ### Negotiation Check
 
-![[pictures/supplychainmanagement/ue/UE07_Pg006_Negotiation_Check.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg006_Negotiation_Check.webp]]
 
 <p class="image-caption">Negotiation Check: Bedeutung des Ergebnisses gegen Schwierigkeit des Verhandlungsprozesses ergibt die Bedeutung des Verhandlungsmanagements (VHM).</p>
 
@@ -79,7 +79,7 @@ Viel Aufwand ins Verhandlungsmanagement lohnt sich also vor allem, wenn viel auf
 
 ### Relevante Informationsbereiche
 
-![[pictures/supplychainmanagement/ue/UE07_Pg007_Informationsbereiche.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg007_Informationsbereiche.webp]]
 
 <p class="image-caption">Vier Informationsbereiche, die vor einer Verhandlung zu klären sind.</p>
 
@@ -94,7 +94,7 @@ Das Verhandlungsobjekt ist das, worum es insgesamt geht, etwa ein Akku. Die Verh
 
 ### Machtmatrix
 
-![[pictures/supplychainmanagement/ue/UE07_Pg008_Machtmatrix.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg008_Machtmatrix.webp]]
 
 <p class="image-caption">Machtmatrix: eigene Abhängigkeit gegen Abhängigkeit des Partners ergibt vier Positionen.</p>
 
@@ -115,7 +115,7 @@ Der Battle Plan hat zwei Ebenen. Der Makro-Battle-Plan ist die übergeordnete St
 
 ### Verhandlungsverhalten
 
-![[pictures/supplychainmanagement/ue/UE07_Pg010_Verhandlungsverhalten.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg010_Verhandlungsverhalten.webp]]
 
 <p class="image-caption">Erwartetes Verhandlungsverhalten aus Persönlichkeit (Big 5) und Verhandlungsstil, authentisch oder antrainiert.</p>
 
@@ -133,7 +133,7 @@ In der Vorlesung kommt als fünfter Stil der kompromissbereite in der Mitte des 
 
 ### Verhandlungsteam
 
-![[pictures/supplychainmanagement/ue/UE07_Pg011_Verhandlungsteam.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg011_Verhandlungsteam.webp]]
 
 <p class="image-caption">Zwei Teamkonzepte: FBI-Konzept und Co-Negotiating-Konzept.</p>
 
@@ -146,7 +146,7 @@ In der Vorlesung kommt als fünfter Stil der kompromissbereite in der Mitte des 
 
 ### Ziele und ZOPA
 
-![[pictures/supplychainmanagement/ue/UE07_Pg013_Verhandlungsziele_ZOPA.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg013_Verhandlungsziele_ZOPA.webp]]
 
 <p class="image-caption">Verhandlungsziele nach SMART, die ZOPA und ihre Grenzen: Reservations- und Aspirationslösung.</p>
 
@@ -161,7 +161,7 @@ Die Folie nennt die ZOPA (Zone of Possible Agreement) nur. Gemeint ist üblicher
 
 ### Grundstrategien
 
-![[pictures/supplychainmanagement/ue/UE07_Pg014_Grundstrategien.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg014_Grundstrategien.webp]]
 
 <p class="image-caption">Power Based Negotiating gegen Value Based Negotiating.</p>
 
@@ -190,7 +190,7 @@ Vor dem Spiel beantwortet jede Rolle fünf Fragen:
 
 ## 7. Das Verhandlungsspiel
 
-![[pictures/supplychainmanagement/ue/UE07_Pg017_Verhandlungsspiel_Supply_Chain.png]]
+![[pictures/supplychainmanagement/ue/UE07_Pg017_Verhandlungsspiel_Supply_Chain.webp]]
 
 <p class="image-caption">Die Supply Chain im Spiel: AKKU AG, ElektroTec Ltd., HandyHip AG und Transfracht GmbH, aufgeteilt in Fall 1 und Fall 2.</p>
 

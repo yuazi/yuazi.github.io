@@ -18,13 +18,13 @@ date: 2026-05-22
 - Two coarse categories: camera calibration (internal optics) and display calibration (eye relative to display).
 - Even with perfect tracking, error propagation and end-to-end latency still ruin registration if they are not addressed.
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg002_What_To_Calibrate.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg002_What_To_Calibrate.webp]]
 
 <p class="image-caption">The lecture splits calibration into camera calibration and display (to eye) calibration, both serving the goal of registration.</p>
 
 ## 1. Camera Calibration
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg003_Camera_Calibration.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg003_Camera_Calibration.webp]]
 
 <p class="image-caption">Camera calibration adjusts internal camera parameters and the nonlinearities introduced by lens distortion.</p>
 
@@ -32,7 +32,7 @@ The intrinsics describe how a 3D ray hitting the sensor maps to a pixel. Lens di
 
 ### Lens Distortion
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg004_Lens_Distortion.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg004_Lens_Distortion.webp]]
 
 <p class="image-caption">Pincushion distortion bends grid lines inward; barrel distortion bends them outward.</p>
 
@@ -45,7 +45,7 @@ Both effects grow toward the image edge and are typically modeled with a low-ord
 
 ### Video Undistortion
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg005_Video_Undistortion.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg005_Video_Undistortion.webp]]
 
 <p class="image-caption">A raw video frame with a visibly curved door (left) and the same frame rectified using parameters from lens distortion calibration (right).</p>
 
@@ -53,7 +53,7 @@ Once distortion parameters are known, the camera image can be rectified. In prac
 
 ### Calibration Target
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg006_Calibration_Target.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg006_Calibration_Target.webp]]
 
 <p class="image-caption">A regular grid of dots with known dimensions. Two or more views of this pattern suffice to recover internal camera parameters.</p>
 
@@ -61,7 +61,7 @@ The target gives the system a known geometry to match against the observed pixel
 
 ## 2. Display Calibration
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg007_Display_Calibration.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg007_Display_Calibration.webp]]
 
 <p class="image-caption">Display calibration finds the eye to display relation. Assumed static, done once, human-in-the-loop, with several setups varying user freedom.</p>
 
@@ -73,7 +73,7 @@ For a head-mounted display the system needs to know where the user's eye sits re
 
 ### Shooting Gallery
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg008_Shooting_Gallery.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg008_Shooting_Gallery.webp]]
 
 <p class="image-caption">The user's head is fixed on a chin rest and a joystick aims at targets shown at varying distances.</p>
 
@@ -81,7 +81,7 @@ The chin rest removes head motion as a variable; the joystick records where the 
 
 ### Boresight
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg009_Boresight.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg009_Boresight.webp]]
 
 <p class="image-caption">Boresight calibration asks the user to align the HMD view with an edge of a physical box. Drawback: must be done manually by the user.</p>
 
@@ -89,7 +89,7 @@ Conceptually simple, but it inherits the same drawback as the shooting gallery: 
 
 ### Calibration by Eye Tracking
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg010_Calibration_By_Eye_Tracking.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg010_Calibration_By_Eye_Tracking.webp]]
 
 <p class="image-caption">An inward-facing camera inside the HMD detects a projected checkerboard pattern on the eye and recovers the eye's position and orientation relative to the display.</p>
 
@@ -97,7 +97,7 @@ A less intrusive approach: instead of asking the user to perform alignment, an i
 
 ### SPAAM
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg011_Spaam.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg011_Spaam.webp]]
 
 <p class="image-caption">SPAAM presents a sequence of crosshair targets in the display and asks the user to align each one with a tracked real-world point. Six or more samples suffice for calibration.</p>
 
@@ -105,7 +105,7 @@ The single point active alignment method needs both the HMD and a 3D object to b
 
 ### Calibration with Input Device
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg012_Calibration_With_Input_Device.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg012_Calibration_With_Input_Device.webp]]
 
 <p class="image-caption">A tracked pen replaces the fixed real-world point of SPAAM. The user stretches the arm to select the depth of each sample point.</p>
 
@@ -113,7 +113,7 @@ If a pointing device is available it can stand in for the fixed real-world point
 
 ## 3. Hand-Eye Calibration
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg013_Hand_Eye_Calibration.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg013_Hand_Eye_Calibration.webp]]
 
 <p class="image-caption">Hand-eye calibration solves for the unknown static transformation X between two tracking systems with no common reference point.</p>
 
@@ -127,7 +127,7 @@ The classical formulation is the AX = XB problem, originally stated in robotics 
 
 ## 4. Built-In Eye Trackers in Modern HMDs
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg014_Built_In_Eye_Trackers.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg014_Built_In_Eye_Trackers.webp]]
 
 <p class="image-caption">Modern HMDs such as the HoloLens 2 ship with pre-installed eye trackers. A gaze calibration is enough for eye-to-display calibration because two tracking systems are available again.</p>
 
@@ -135,7 +135,7 @@ With an eye tracker already inside the device, the gaze calibration step provide
 
 ### HoloLens Eye Calibration Example
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg015_Hololens_Eye_Calibration_Example.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg015_Hololens_Eye_Calibration_Example.webp]]
 
 <p class="image-caption">The HoloLens calibration screen asks the user to push the visor fully down so all four corner markers are visible, then walks the user through gaze calibration.</p>
 
@@ -147,7 +147,7 @@ Even with calibration done, two effects keep degrading registration quality: err
 
 ### Error Propagation
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg016_Error_Propagation.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg016_Error_Propagation.webp]]
 
 <p class="image-caption">Small angular errors in the external tracking system propagate into large positional misregistration. The red virtual cube no longer sits on its real counterpart.</p>
 
@@ -155,7 +155,7 @@ Long lever arms amplify angular uncertainty: a tiny rotation error at the head p
 
 ### Latency Compensation
 
-![[pictures/virtualaugmentedreality/07/Lecture07_Pg017_Latency_Compensation.png]]
+![[pictures/virtualaugmentedreality/07/Lecture07_Pg017_Latency_Compensation.webp]]
 
 <p class="image-caption">Given a fast enough tracking update rate, prediction hides latency: predict a pose, render, predict again from fresher data, adjust the image, then display.</p>
 

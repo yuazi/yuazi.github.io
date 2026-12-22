@@ -14,7 +14,7 @@ date: 2026-05-05
 
 3D interaction is hard because it removes many helpful 2D constraints. The user must select, manipulate, navigate, and control systems in a space where precision, fatigue, depth, occlusion, and feedback all matter.
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg005_Typical_Tasks.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg005_Typical_Tasks.webp]]
 
 <p class="image-caption">Typical 3D interaction tasks include object interaction, navigation, and system control.</p>
 
@@ -34,7 +34,7 @@ Good interaction techniques add constraints where the real world no longer provi
 
 ## 2. Selection
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg007_Selection.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg007_Selection.webp]]
 
 <p class="image-caption">Selection is the basis for manipulation and can overcome real-world limits of reachability and visibility.</p>
 
@@ -49,7 +49,7 @@ Selection with the hands can use pinch gloves, which detect fingertips pressed t
 
 ## 3. Manipulation
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg013_Manipulation.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg013_Manipulation.webp]]
 
 <p class="image-caption">Manipulation modifies object properties such as translation, rotation, scale, or more complex attributes.</p>
 
@@ -64,7 +64,7 @@ Useful principles:
 
 ## 4. Navigation
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg017_Navigation.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg017_Navigation.webp]]
 
 <p class="image-caption">Navigation combines travel, the motor component of movement, with wayfinding, the cognitive component of deciding where to go.</p>
 
@@ -77,7 +77,7 @@ The lecture explicitly contrasts redirected walking and teleportation as VR navi
 
 ## 5. System Control and Complex Tasks
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg021_System_Control.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg021_System_Control.webp]]
 
 <p class="image-caption">System control includes menus, commands, mode changes, and complex tasks such as 3D data exploration.</p>
 
@@ -92,11 +92,11 @@ Complex tasks include exploring 3D data with cutting planes (for example through
 
 ## 6. AR-Specific Interaction
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg025_VR_AR_Interaction.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg025_VR_AR_Interaction.webp]]
 
 <p class="image-caption">VR often interacts with virtual objects; AR must coordinate virtual objects, real objects, real surfaces, and shared physical space.</p>
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg043_World_In_Miniature.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg043_World_In_Miniature.webp]]
 
 <p class="image-caption">World-in-miniature gives users an overview model that can be manipulated to affect the larger scene.</p>
 
@@ -106,7 +106,7 @@ Examples: IBM's EverywhereDisplay (2001) turns an ordinary surface into a touchs
 
 ## 7. Design Guidelines
 
-![[pictures/virtualaugmentedreality/04/Lecture04_Pg024_Design_Guidelines.png]]
+![[pictures/virtualaugmentedreality/04/Lecture04_Pg024_Design_Guidelines.webp]]
 
 <p class="image-caption">Design guidelines emphasize device mapping, reducing degrees of freedom, and choosing techniques that lower error.</p>
 

@@ -21,7 +21,7 @@ date: 2026-10-20
 
 ## 1. Die Wahlmodule im Marketing
 
-![[pictures/markstrat/00/Lecture00_Pg004_Die_Wahlmodule_Im_Marketing.png]]
+![[pictures/markstrat/00/Lecture00_Pg004_Die_Wahlmodule_Im_Marketing.webp]]
 
 <p class="image-caption">Das Teilmodul Digital Markstrat: Inhalte, Lernziele, Lehrform, Prüfungsleistung und Empfehlung.</p>
 
@@ -41,7 +41,7 @@ Weil Digital Markstrat nur begrenzt Plätze hat, war eine verbindliche Anmeldung
 
 ## 2. Was ein Simulationsspiel ist
 
-![[pictures/markstrat/00/Lecture00_Pg007_Was_Ein_Simulationsspiel_Ist.png]]
+![[pictures/markstrat/00/Lecture00_Pg007_Was_Ein_Simulationsspiel_Ist.webp]]
 
 <p class="image-caption">Was ein Simulationsspiel ist: unternehmerische Verantwortung für ein fiktives Unternehmen, wöchentliche Runden in Teams von 3 bis 5.</p>
 
@@ -53,7 +53,7 @@ In einer Business Simulation übernehmen Sie die unternehmerische Verantwortung 
 
 ## 3. Die Ausgangslage
 
-![[pictures/markstrat/00/Lecture00_Pg008_Die_Ausgangslage.png]]
+![[pictures/markstrat/00/Lecture00_Pg008_Die_Ausgangslage.webp]]
 
 <p class="image-caption">Die Ausgangslage: Sie leiten das Marketing der Elektroniksparte und konkurrieren mit Sonites und Vodites. Die Leistung misst der Share Price Index.</p>
 
@@ -61,7 +61,7 @@ Sie wurden eingestellt, um die Marketingabteilung der Elektroniksparte eines gro
 
 ## 4. Ihre Rolle für die nächsten 8 Jahre
 
-![[pictures/markstrat/00/Lecture00_Pg009_Ihre_Rolle_F_R_Die_N.png]]
+![[pictures/markstrat/00/Lecture00_Pg009_Ihre_Rolle_F_R_Die_N.webp]]
 
 <p class="image-caption">Ihre Rolle für die nächsten 8 Jahre: Segmente, Positionierung, F&E, Produktion, Marketing-Mix, Marketingteam, Initiativen und Marktforschung.</p>
 
@@ -77,7 +77,7 @@ Sie wurden eingestellt, um die Marketingabteilung der Elektroniksparte eines gro
 
 ## 5. Die Markstrat-Welt
 
-![[pictures/markstrat/00/Lecture00_Pg010_Die_Markstrat_Welt.png]]
+![[pictures/markstrat/00/Lecture00_Pg010_Die_Markstrat_Welt.webp]]
 
 <p class="image-caption">Die Markstrat-Welt: 80 Millionen Einwohner, stabile Wirtschaft, unterschiedliche Startpositionen der Teams und ein Budget abhängig vom Vorjahres-EBT.</p>
 
@@ -88,7 +88,7 @@ Sie wurden eingestellt, um die Marketingabteilung der Elektroniksparte eines gro
 
 ## 6. Die Produktkategorien: Sonites und Vodites
 
-![[pictures/markstrat/00/Lecture00_Pg011_Die_Produktkategorien_Sonites_Und_Vodites.png]]
+![[pictures/markstrat/00/Lecture00_Pg011_Die_Produktkategorien_Sonites_Und_Vodites.webp]]
 
 <p class="image-caption">Sonites und Vodites sind unabhängige Märkte, weder Substitute noch Komplemente.</p>
 
@@ -96,7 +96,7 @@ Es gibt zwei Gebrauchsgütermärkte. Sie sind unabhängig voneinander: Die Produ
 
 ### Sonite: Produktspezifikationen
 
-![[pictures/markstrat/00/Lecture00_Pg012_Sonite_Produktspezifikationen.png]]
+![[pictures/markstrat/00/Lecture00_Pg012_Sonite_Produktspezifikationen.webp]]
 
 <p class="image-caption">Die Sonite-Produktspezifikationen: Merkmale, Design-Index, Akkulaufzeit, Displaygröße, Prozessor und Basiskosten ab $25.</p>
 
@@ -111,7 +111,7 @@ Es gibt zwei Gebrauchsgütermärkte. Sie sind unabhängig voneinander: Die Produ
 
 ### Vodite: Produktspezifikationen
 
-![[pictures/markstrat/00/Lecture00_Pg013_Vodite_Produktspezifikationen.png]]
+![[pictures/markstrat/00/Lecture00_Pg013_Vodite_Produktspezifikationen.webp]]
 
 <p class="image-caption">Die Vodite-Produktspezifikationen: Auflösung, Energie-Effizienz, CO2-Fußabdruck, Konnektivität, Anzahl der Apps und Basiskosten ab $30.</p>
 
@@ -126,7 +126,7 @@ Es gibt zwei Gebrauchsgütermärkte. Sie sind unabhängig voneinander: Die Produ
 
 ### Konventionen für Markennamen
 
-![[pictures/markstrat/00/Lecture00_Pg014_Konventionen_F_R_Markennamen.png]]
+![[pictures/markstrat/00/Lecture00_Pg014_Konventionen_F_R_Markennamen.webp]]
 
 <p class="image-caption">Markennamen: Unternehmensbuchstabe, dann O für Sonite oder E für Vodite, dann frei wählbare Zeichen (TONIC, MELODY).</p>
 
@@ -136,7 +136,7 @@ Markennamen folgen einem festen Schema. Der erste Buchstabe nennt das Unternehme
 
 ### Sonite-Kundengruppen
 
-![[pictures/markstrat/00/Lecture00_Pg015_Sonite_Kundengruppen.png]]
+![[pictures/markstrat/00/Lecture00_Pg015_Sonite_Kundengruppen.webp]]
 
 <p class="image-caption">Die fünf Sonite-Kundengruppen: Professionals, Baby Boomers, Gen-X, Millennials und Gen-Z.</p>
 
@@ -150,7 +150,7 @@ Markennamen folgen einem festen Schema. Der erste Buchstabe nennt das Unternehme
 
 ### Segmentierungsschema für Vodites
 
-![[pictures/markstrat/00/Lecture00_Pg016_Segmentierungsschema_F_R_Vodites.png]]
+![[pictures/markstrat/00/Lecture00_Pg016_Segmentierungsschema_F_R_Vodites.webp]]
 
 <p class="image-caption">Die typische Entwicklung der Vodite-Segmente über die Zeit: Innovators, Early Adopters, Followers.</p>
 
@@ -158,7 +158,7 @@ Bei Vodites entwickeln sich die Segmente über die Zeit wie im Adoptionsprozess 
 
 ## 8. Media-Kategorien
 
-![[pictures/markstrat/00/Lecture00_Pg017_Media_Kategorien.png]]
+![[pictures/markstrat/00/Lecture00_Pg017_Media_Kategorien.webp]]
 
 <p class="image-caption">Die Media-Kategorien: Digital Owned, Digital Paid, Digital Earned, Traditionell und Outdoor.</p>
 
@@ -172,7 +172,7 @@ Bei Vodites entwickeln sich die Segmente über die Zeit wie im Adoptionsprozess 
 
 ## 9. Vertriebskanäle
 
-![[pictures/markstrat/00/Lecture00_Pg018_Vertriebskan_Le.png]]
+![[pictures/markstrat/00/Lecture00_Pg018_Vertriebskan_Le.webp]]
 
 <p class="image-caption">Die Vertriebskanäle: Specialty Stores, Mass Merchandisers, eCommerce und eStore.</p>
 
@@ -185,7 +185,7 @@ Bei Vodites entwickeln sich die Segmente über die Zeit wie im Adoptionsprozess 
 
 ## 10. Zielsetzung: Den Share Price Index maximieren
 
-![[pictures/markstrat/00/Lecture00_Pg019_Zielsetzung_Den_Share_Price_Index_Maximieren.png]]
+![[pictures/markstrat/00/Lecture00_Pg019_Zielsetzung_Den_Share_Price_Index_Maximieren.webp]]
 
 <p class="image-caption">Den Share Price Index maximieren: Marktanteil, Umsatzwachstum, Nettobeitrag und F&E, aber das Hauptziel ist zu lernen.</p>
 
@@ -193,7 +193,7 @@ Um den SPI zu maximieren, müssen Sie Marktanteil, Umsatzwachstum, Nettobeitrag,
 
 ### Von Daten zur Strategie
 
-![[pictures/markstrat/00/Lecture00_Pg020_Von_Daten_Zur_Strategie.png]]
+![[pictures/markstrat/00/Lecture00_Pg020_Von_Daten_Zur_Strategie.webp]]
 
 <p class="image-caption">Von Daten über Information zur Strategie: die elf verfügbaren Marktforschungsstudien.</p>
 
@@ -201,7 +201,7 @@ Die Arbeit im Spiel folgt dem Weg von Daten über Information zur Strategie: Sie
 
 ## 11. Taktische Entscheidungen in Periode 1
 
-![[pictures/markstrat/00/Lecture00_Pg021_Taktische_Entscheidungen_In_Periode_1.png]]
+![[pictures/markstrat/00/Lecture00_Pg021_Taktische_Entscheidungen_In_Periode_1.webp]]
 
 <p class="image-caption">Die taktischen Entscheidungen in Periode 1: Marketing Powerhouse, Marketing-Mix, Digital Marketing, Salesforce und Commercial, Marktstudien.</p>
 
@@ -215,7 +215,7 @@ Jede Periode umfasst Entscheidungen in fünf Bereichen:
 
 ## 12. Produktionsplanung
 
-![[pictures/markstrat/00/Lecture00_Pg022_Produktionsplanung.png]]
+![[pictures/markstrat/00/Lecture00_Pg022_Produktionsplanung.webp]]
 
 <p class="image-caption">Die Produktionsplanung pro Marke. Die tatsächliche Produktion passt sich um höchstens 20% an die Nachfrage an.</p>
 
@@ -223,7 +223,7 @@ Für jede Marke muss in jeder Periode ein Produktionsplan vorgelegt werden. Er b
 
 ### Beispielhafte Produktionsplanung
 
-![[pictures/markstrat/00/Lecture00_Pg023_Beispielhafte_Produktionsplanung.png]]
+![[pictures/markstrat/00/Lecture00_Pg023_Beispielhafte_Produktionsplanung.webp]]
 
 <p class="image-caption">Drei Produktionspläne bei 154.000 Einheiten Nachfrage: ideal, pessimistisch (28.000 verlorene Verkäufe) und optimistisch (36.000 Endbestand).</p>
 
@@ -239,7 +239,7 @@ Im pessimistischen Fall reicht die Anpassung um +20% nicht: 30.000 + 96.000 = 12
 
 ## 13. Preisstrategie
 
-![[pictures/markstrat/00/Lecture00_Pg024_Preisstrategie.png]]
+![[pictures/markstrat/00/Lecture00_Pg024_Preisstrategie.webp]]
 
 <p class="image-caption">Die Preisstrategie: Händlermarge, Rabatte, Erwartungen der Verbraucher und Wettbewerbspreise.</p>
 
@@ -247,7 +247,7 @@ Sie legen jedes Jahr den empfohlenen Verkaufspreis in US-Dollar fest. Dafür sol
 
 ## 14. Werbung
 
-![[pictures/markstrat/00/Lecture00_Pg025_Werbung.png]]
+![[pictures/markstrat/00/Lecture00_Pg025_Werbung.webp]]
 
 <p class="image-caption">Werbung: Media-Budget, Research-Budget und Segmentierungsstrategie, die auf 100% normalisiert wird.</p>
 
@@ -259,7 +259,7 @@ Werbung hat mehrere Ziele: Markenbekanntheit aufbauen, Verbraucher mit Produktei
 
 ## 15. Salesforce und Commercial
 
-![[pictures/markstrat/00/Lecture00_Pg026_Salesforce_Und_Commercial.png]]
+![[pictures/markstrat/00/Lecture00_Pg026_Salesforce_Und_Commercial.webp]]
 
 <p class="image-caption">Salesforce und Commercial: Vollzeitkräfte in traditionellen Kanälen und kommerzielles Budget in digitalen Kanälen.</p>
 
@@ -267,7 +267,7 @@ Sie entscheiden für jeden Kanal und jedes Produkt über die Vertriebs- und komm
 
 ## 16. Marketing Powerhouse
 
-![[pictures/markstrat/00/Lecture00_Pg027_Marketing_Powerhouse.png]]
+![[pictures/markstrat/00/Lecture00_Pg027_Marketing_Powerhouse.webp]]
 
 <p class="image-caption">Das Marketing Powerhouse: bis zu drei Marketing- oder Digitalinitiativen pro Jahr.</p>
 
@@ -278,7 +278,7 @@ Mit Initiativen verstärken Sie die gesamten Marketingbemühungen. Einige Initia
 
 ## 17. Marketingbudget für die kommende Periode
 
-![[pictures/markstrat/00/Lecture00_Pg028_Marketingbudget_F_R_Die_Kommende_Periode.png]]
+![[pictures/markstrat/00/Lecture00_Pg028_Marketingbudget_F_R_Die_Kommende_Periode.webp]]
 
 <p class="image-caption">Das Marketingbudget: 20% des Vorjahres-EBT, zwischen 10 und 20 Mio. Die Abweichung vom Budget darf nicht negativ werden.</p>
 
@@ -286,11 +286,11 @@ Das Budget hängt von der Leistung in der vorherigen Periode ab: Es beträgt 20%
 
 ### G&V und Brand Contribution
 
-![[pictures/markstrat/00/Lecture00_Pg029_G_V_Und_Brand_Contribution.png]]
+![[pictures/markstrat/00/Lecture00_Pg029_G_V_Und_Brand_Contribution.webp]]
 
 <p class="image-caption">Die Gewinn-und-Verlust-Rechnung eines Unternehmens über drei Perioden, vom Umsatz bis zum Ergebnis vor Steuern.</p>
 
-![[pictures/markstrat/00/Lecture00_Pg030_G_V_Und_Brand_Contribution.png]]
+![[pictures/markstrat/00/Lecture00_Pg030_G_V_Und_Brand_Contribution.webp]]
 
 <p class="image-caption">Die Brand Contribution: dieselben Größen pro Marke, mit Umsatz- und Deckungsbeitragsanteilen.</p>
 
@@ -298,7 +298,7 @@ Die Gewinn-und-Verlust-Rechnung des Unternehmens zeigt pro Periode die Umsätze,
 
 ## 18. Der Spielablauf
 
-![[pictures/markstrat/00/Lecture00_Pg031_Der_Spielablauf.png]]
+![[pictures/markstrat/00/Lecture00_Pg031_Der_Spielablauf.webp]]
 
 <p class="image-caption">Der Spielablauf: in der ersten Runde keine größeren Änderungen, danach in jeder Periode Analyse, Entscheidung und Run.</p>
 
@@ -306,7 +306,7 @@ Machen Sie sich zuerst mit Markstrat und Ihren Teamkollegen vertraut, und nehmen
 
 ## 19. Prüfungsleistung
 
-![[pictures/markstrat/00/Lecture00_Pg032_Pr_Fungsleistung.png]]
+![[pictures/markstrat/00/Lecture00_Pg032_Pr_Fungsleistung.webp]]
 
 <p class="image-caption">Die Prüfungsleistung: Einstiegstest (10%), Strategiepapier (30%) und Abschlusspräsentation als Hauptversammlung (60%).</p>
 

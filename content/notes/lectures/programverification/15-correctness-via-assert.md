@@ -26,7 +26,7 @@ date: 2025-06-30
 
 ## The `assert` Statement
 
-![[pictures/programverification/15/Lecture15_Pg388_The_Assert_Statement.png]]
+![[pictures/programverification/15/Lecture15_Pg388_The_Assert_Statement.webp]]
 
 In Boogie and Boostan, `assert expr;` is a fundamental building block.
 
@@ -52,13 +52,13 @@ assert x >= 0;
 
 ## CFG with Error Locations
 
-![[pictures/programverification/15/Lecture15_Pg391_Cfg_With_Error_Locations.png]]
+![[pictures/programverification/15/Lecture15_Pg391_Cfg_With_Error_Locations.webp]]
 
 When we translate a program with asserts into a Control-Flow Graph (CFG), we add **Error Locations**.
 
 ### Translation of `assert expr;`
 
-![[pictures/programverification/15/Lecture15_Pg292_Translation_Of_Assert_Expr.png]]
+![[pictures/programverification/15/Lecture15_Pg292_Translation_Of_Assert_Expr.webp]]
 
 For a location $\ell_{init}$, an `assert expr;` creates two outgoing transitions:
 

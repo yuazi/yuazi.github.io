@@ -23,7 +23,7 @@ date: 2026-10-20
 
 ## 1. If AI Can Write Code, Why Study CS and AI?
 
-![[pictures/foundationmodels/01/Lecture01_Pg004_If_Ai_Can_Write_Code_Why.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg004_If_Ai_Can_Write_Code_Why.webp]]
 
 <p class="image-caption">Generated BFS code is only the start. You still have to understand the model, evaluate the result, improve the system and recognize its limits.</p>
 
@@ -40,7 +40,7 @@ The first session has three parts: foundation models (pretraining, adaptation, a
 
 ## 3. What Is a Foundation Model?
 
-![[pictures/foundationmodels/01/Lecture01_Pg007_What_Is_A_Foundation_Model.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg007_What_Is_A_Foundation_Model.webp]]
 
 <p class="image-caption">A foundation model is trained on broad data and adapted to many downstream tasks (Bommasani et al., 2021). The central idea is reuse.</p>
 
@@ -48,7 +48,7 @@ A foundation model is "a model trained on broad data that can serve as the basis
 
 ## 4. Pretraining: Learning from Available Structure
 
-![[pictures/foundationmodels/01/Lecture01_Pg008_Pretraining_Learning_From_Available_Structure.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg008_Pretraining_Learning_From_Available_Structure.webp]]
 
 <p class="image-caption">Three pretraining signals: next-token prediction, masked prediction and contrastive matching of paired examples.</p>
 
@@ -60,7 +60,7 @@ Pretraining needs a learning signal that does not require human labels. The lect
 
 ## 5. Adaptation after Pretraining
 
-![[pictures/foundationmodels/01/Lecture01_Pg009_Adaptation_After_Pretraining.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg009_Adaptation_After_Pretraining.webp]]
 
 <p class="image-caption">Adaptation either changes the model (fine-tuning, LoRA, instruction tuning, preference learning) or changes the context (prompts, examples, retrieved documents).</p>
 
@@ -73,7 +73,7 @@ One pretrained model can support many systems with different data, tools and eva
 
 ## 6. LLMs, VLMs, and VLAs
 
-![[pictures/foundationmodels/01/Lecture01_Pg010_Llms_Vlms_And_Vlas.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg010_Llms_Vlms_And_Vlas.webp]]
 
 <p class="image-caption">LLM, VLM and VLA name different input and output interfaces, from text in and text out to observations in and robot actions out.</p>
 
@@ -87,7 +87,7 @@ The three terms describe different input and output interfaces:
 
 ## 7. A Snapshot of Current Systems
 
-![[pictures/foundationmodels/01/Lecture01_Pg012_A_Snapshot_Of_Current_Systems.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg012_A_Snapshot_Of_Current_Systems.webp]]
 
 <p class="image-caption">A snapshot of autumn 2026 systems. Context made of text and images goes into a foundation model that acts through tools.</p>
 
@@ -95,7 +95,7 @@ The slide lists four systems from autumn 2026: GPT-6.1 Sol (September 2026; reas
 
 ## 8. Language Modeling
 
-![[pictures/foundationmodels/01/Lecture01_Pg013_Language_Modeling.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg013_Language_Modeling.webp]]
 
 <p class="image-caption">Language modeling: estimate P(next token | context), raise the probability of observed continuations in training, and generate one token at a time.</p>
 
@@ -106,7 +106,7 @@ A simple objective supports many tasks. Given "The capital of France is ...", th
 
 ## 9. Reasoning and Computation at Inference Time
 
-![[pictures/foundationmodels/01/Lecture01_Pg014_Reasoning_And_Computation_At_Inference_Time.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg014_Reasoning_And_Computation_At_Inference_Time.webp]]
 
 <p class="image-caption">Inference-time reasoning (DeepSeek-R1): train on verifiable outcomes and spend more computation on intermediate steps, search and checking.</p>
 
@@ -119,7 +119,7 @@ What should count as evidence of success? A correct final answer on held-out pro
 
 ## 10. Retrieval and Tool-Using Agents
 
-![[pictures/foundationmodels/01/Lecture01_Pg015_Retrieval_And_Tool_Using_Agents.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg015_Retrieval_And_Tool_Using_Agents.webp]]
 
 <p class="image-caption">A tool-using agent answers in four steps (retrieve, reason and act, check, respond), each with its own failure point.</p>
 
@@ -134,7 +134,7 @@ Example task: "Does the experiment support the paper's claim?" An agent answers 
 
 ## 11. Vision-Language Models
 
-![[pictures/foundationmodels/01/Lecture01_Pg016_Vision_Language_Models.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg016_Vision_Language_Models.webp]]
 
 <p class="image-caption">VLM questions about one image: which objects, which penguin is closest, locate every penguin. Where could perception be confused with inference?</p>
 
@@ -142,7 +142,7 @@ A VLM handles images and language in one task. For a photo of penguins you can a
 
 ## 12. CLIP: Connecting Images and Language
 
-![[pictures/foundationmodels/01/Lecture01_Pg017_Clip_Connecting_Images_And_Language.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg017_Clip_Connecting_Images_And_Language.webp]]
 
 <p class="image-caption">CLIP's contrastive image-text training enables zero-shot recognition: describe a category in language instead of training a new classifier.</p>
 
@@ -150,7 +150,7 @@ CLIP (Radford et al., 2021) trains an image encoder and a text encoder contrasti
 
 ## 13. Visual Foundation Models beyond Chat
 
-![[pictures/foundationmodels/01/Lecture01_Pg018_Visual_Foundation_Models_Beyond_Chat.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg018_Visual_Foundation_Models_Beyond_Chat.webp]]
 
 <p class="image-caption">Visual foundation models beyond chat: DINOv3 for self-supervised features and SAM 3 for prompt-driven detection, segmentation and tracking.</p>
 
@@ -163,7 +163,7 @@ Feature representations and task interfaces serve different roles.
 
 ## 14. Generative Models
 
-![[pictures/foundationmodels/01/Lecture01_Pg019_Generative_Models.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg019_Generative_Models.webp]]
 
 <p class="image-caption">Generative models learn a distribution of outputs, which raises new evaluation questions: faithfulness, consistency and physical plausibility.</p>
 
@@ -171,11 +171,11 @@ A generative model learns a distribution of possible outputs. In conditional gen
 
 ### Image Generation from 2023 to 2026
 
-![[pictures/foundationmodels/01/Lecture01_Pg020_Image_Generation_From_2023_To_2026.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg020_Image_Generation_From_2023_To_2026.webp]]
 
 <p class="image-caption">DALL-E 3 (2023) on the prompt "a professor in front of a class at the University of Stuttgart teaching Foundation Models".</p>
 
-![[pictures/foundationmodels/01/Lecture01_Pg023_Image_Generation_From_2023_To_2026.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg023_Image_Generation_From_2023_To_2026.webp]]
 
 <p class="image-caption">GPT-6.1 (2026) on the same prompt: a photorealistic lecture hall with the course title on the screen.</p>
 
@@ -183,7 +183,7 @@ The lecture runs the same prompt, a professor in front of a class at the Univers
 
 ## 15. Video Generation and World Modeling
 
-![[pictures/foundationmodels/01/Lecture01_Pg024_Video_Generation_And_World_Modeling.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg024_Video_Generation_And_World_Modeling.webp]]
 
 <p class="image-caption">Video generation and world modeling (Veo 3.1). A convincing video does not establish a reliable simulator.</p>
 
@@ -196,7 +196,7 @@ The slide's caveat: a convincing video does not establish a reliable simulator.
 
 ## 16. Vision-Language-Action Models
 
-![[pictures/foundationmodels/01/Lecture01_Pg025_Vision_Language_Action_Models.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg025_Vision_Language_Action_Models.webp]]
 
 <p class="image-caption">RT-2 as the starting point for VLAs: camera images and an instruction go in, de-tokenized robot actions come out.</p>
 
@@ -204,7 +204,7 @@ In a VLA the output controls a physical system. The inputs are camera observatio
 
 ## 17. Current Directions in Robot Foundation Models
 
-![[pictures/foundationmodels/01/Lecture01_Pg026_Current_Directions_In_Robot_Foundation_Models.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg026_Current_Directions_In_Robot_Foundation_Models.webp]]
 
 <p class="image-caption">Open questions in robot foundation models: whole-body action (Gemini Robotics 2), transfer to new homes (π0.5) and compact models (SmolVLA).</p>
 
@@ -216,7 +216,7 @@ Three systems stand for three open questions:
 
 ## 18. A Model Is Part of an Interactive System
 
-![[pictures/foundationmodels/01/Lecture01_Pg027_A_Model_Is_Part_Of_An.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg027_A_Model_Is_Part_Of_An.webp]]
 
 <p class="image-caption">"Put the red cup in the cupboard" needs perception and grounding, planning, feedback and control, and safety and oversight.</p>
 
@@ -229,7 +229,7 @@ Take the instruction "Put the red cup in the cupboard". The model is only one pi
 
 ## 19. Applications of Foundation Models
 
-![[pictures/foundationmodels/01/Lecture01_Pg029_Applications_Of_Foundation_Models.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg029_Applications_Of_Foundation_Models.webp]]
 
 <p class="image-caption">Each application needs evidence of a useful outcome: passing tests, experimental validation, learning without assistance, safe task success.</p>
 
@@ -244,7 +244,7 @@ Useful outputs need evidence of useful outcomes. For each domain the lecture pai
 
 ### Biomedicine: AlphaGenome
 
-![[pictures/foundationmodels/01/Lecture01_Pg030_Biomedicine_Alphagenome.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg030_Biomedicine_Alphagenome.webp]]
 
 <p class="image-caption">AlphaGenome predicts regulatory effects of DNA variation. The Atlas holds precomputed predictions that still need biological validation.</p>
 
@@ -252,7 +252,7 @@ AlphaGenome predicts regulatory effects, connecting DNA sequence to expression, 
 
 ### Education: Assistance and Learning
 
-![[pictures/foundationmodels/01/Lecture01_Pg031_Education_Assistance_And_Learning.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg031_Education_Assistance_And_Learning.webp]]
 
 <p class="image-caption">Tutoring example: why does attention divide by √dₖ? Assistance gives hints, but learning means deriving the argument yourself.</p>
 
@@ -260,7 +260,7 @@ The lecture's tutoring example is "Why does the attention mechanism divide by �
 
 ### Science and Engineering: Aurora
 
-![[pictures/foundationmodels/01/Lecture01_Pg032_Science_And_Engineering_Aurora.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg032_Science_And_Engineering_Aurora.webp]]
 
 <p class="image-caption">Aurora: shared pretraining on heterogeneous geophysical data, adapted to weather, air quality, ocean waves and cyclone tracks.</p>
 
@@ -277,7 +277,7 @@ Understanding the foundations lets us improve the systems. The directions named 
 
 ## 21. Societal Challenges
 
-![[pictures/foundationmodels/01/Lecture01_Pg034_Societal_Challenges.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg034_Societal_Challenges.webp]]
 
 <p class="image-caption">Societal challenges: reliability and inequity, misuse and deception, data rights, concentration and accountability.</p>
 
@@ -290,7 +290,7 @@ Four questions affect the design and deployment of any system, and technical cap
 
 ### Security When Models Use Tools
 
-![[pictures/foundationmodels/01/Lecture01_Pg035_Security_When_Models_Use_Tools.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg035_Security_When_Models_Use_Tools.webp]]
 
 <p class="image-caption">Prompt injection: text inside a document tries to redirect the assistant. Reading content must not give it authority over tools and private data.</p>
 
@@ -298,7 +298,7 @@ Prompt injection changes the security problem. The user asks the assistant to "s
 
 ### Computation and Environmental Cost
 
-![[pictures/foundationmodels/01/Lecture01_Pg036_Computation_And_Environmental_Cost.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg036_Computation_And_Environmental_Cost.webp]]
 
 <p class="image-caption">IEA scenario for global data-center electricity use: 415 TWh in 2024 and a projected 945 TWh in 2030.</p>
 
@@ -315,7 +315,7 @@ An IEA (2025) scenario estimates global data-center electricity use at 415 TWh i
 
 ## 22. Foundations This Course Assumes
 
-![[pictures/foundationmodels/01/Lecture01_Pg038_Foundations_This_Course_Assumes.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg038_Foundations_This_Course_Assumes.webp]]
 
 <p class="image-caption">The assumed foundations: linear algebra and calculus, probability and statistics, ML and optimization, and programming.</p>
 
@@ -366,7 +366,7 @@ Lectures are on Mondays, 11:30 to 13:00, in room V 38.01 (Universität 38); the 
 
 ## 26. The Weekly Exercise Rhythm
 
-![[pictures/foundationmodels/01/Lecture01_Pg045_The_Weekly_Exercise_Rhythm.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg045_The_Weekly_Exercise_Rhythm.webp]]
 
 <p class="image-caption">Weekly rhythm: a new sheet on Monday, individual submission by Sunday 23:59, and presentations in the tutorial.</p>
 
@@ -378,7 +378,7 @@ You can work in groups but must turn in the sheets individually.
 
 ## 27. Exam Eligibility and Valid Submissions
 
-![[pictures/foundationmodels/01/Lecture01_Pg046_Exam_Eligibility_And_Valid_Submissions.png]]
+![[pictures/foundationmodels/01/Lecture01_Pg046_Exam_Eligibility_And_Valid_Submissions.webp]]
 
 <p class="image-caption">Exam eligibility requires valid attempts on 8 of 11 sheets and at least one successful presentation.</p>
 
